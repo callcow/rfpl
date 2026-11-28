@@ -72,7 +72,7 @@
     {
       "id": 67456,
       "type": "EventAdded",
-      "action": "ShotOnTarget",
+      "action": "Shot",
       "time": 5,
       "extra": null,
       "player1": {
@@ -108,6 +108,32 @@
         "nickname": "",
         "keyword": "Keliano-Manuel",
         "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 702,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67458,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 6,
+      "extra": null,
+      "player1": {
+        "id": 26013,
+        "name": "Клисман",
+        "lastname": "Цаке",
+        "nickname": null,
+        "keyword": "Cake-Klisman",
+        "amplua": 1,
         "public_lastname": null,
         "public_name": null
       },
