@@ -1422,11 +1422,11 @@
       {
         "id": 16356,
         "date": "2026-11-28UTC19:00:00",
-        "status": 0,
+        "status": 1,
         "clubH": 444,
         "clubA": 702,
-        "goalH": null,
-        "goalA": null,
+        "goalH": 0,
+        "goalA": 0,
         "city": "Калининград",
         "stadium": "«Ростех Арена»"
       },
