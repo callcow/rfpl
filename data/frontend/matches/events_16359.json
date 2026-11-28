@@ -1,21 +1,21 @@
 {
   "protocol": [
     {
-      "id": 102502,
-      "type": 11,
+      "id": 102519,
+      "type": 1,
       "time": 20,
       "extra": null,
       "player1": {
-        "id": 25834,
-        "name": "Мохаммед",
-        "lastname": "Аззи",
+        "id": 21916,
+        "name": "Александр",
+        "lastname": "Соболев",
         "nickname": "",
-        "keyword": "Azzi-Mohammed",
-        "public_lastname": "",
-        "public_name": ""
+        "keyword": "Sobolev-Aleksandr-Sergeevich",
+        "public_lastname": null,
+        "public_name": null
       },
       "player2": null,
-      "club": 2,
+      "club": 3,
       "text": null,
       "htmlCustomEvent": null,
       "secondYellow": null,
@@ -23,7 +23,7 @@
       "ignore": null
     },
     {
-      "id": 102507,
+      "id": 102524,
       "type": 3,
       "time": 26,
       "extra": null,
@@ -45,7 +45,7 @@
       "ignore": false
     },
     {
-      "id": 102503,
+      "id": 102520,
       "type": 1,
       "time": 40,
       "extra": null,
@@ -67,7 +67,7 @@
       "ignore": null
     },
     {
-      "id": 102510,
+      "id": 102527,
       "type": 2,
       "time": 46,
       "extra": null,
@@ -97,7 +97,7 @@
       "ignore": false
     },
     {
-      "id": 102504,
+      "id": 102521,
       "type": 1,
       "time": 51,
       "extra": null,
@@ -119,7 +119,7 @@
       "ignore": null
     },
     {
-      "id": 102508,
+      "id": 102525,
       "type": 3,
       "time": 54,
       "extra": null,
@@ -141,7 +141,7 @@
       "ignore": false
     },
     {
-      "id": 102511,
+      "id": 102528,
       "type": 2,
       "time": 54,
       "extra": null,
@@ -171,7 +171,7 @@
       "ignore": false
     },
     {
-      "id": 102512,
+      "id": 102529,
       "type": 2,
       "time": 68,
       "extra": null,
@@ -201,7 +201,7 @@
       "ignore": false
     },
     {
-      "id": 102505,
+      "id": 102522,
       "type": 1,
       "time": 73,
       "extra": null,
@@ -223,7 +223,7 @@
       "ignore": null
     },
     {
-      "id": 102509,
+      "id": 102526,
       "type": 3,
       "time": 74,
       "extra": null,
@@ -245,7 +245,7 @@
       "ignore": false
     },
     {
-      "id": 102513,
+      "id": 102530,
       "type": 2,
       "time": 79,
       "extra": null,
@@ -275,7 +275,7 @@
       "ignore": false
     },
     {
-      "id": 102506,
+      "id": 102523,
       "type": 1,
       "time": 81,
       "extra": null,
@@ -297,7 +297,7 @@
       "ignore": null
     },
     {
-      "id": 102514,
+      "id": 102531,
       "type": 2,
       "time": 82,
       "extra": null,
@@ -327,7 +327,7 @@
       "ignore": false
     },
     {
-      "id": 102515,
+      "id": 102532,
       "type": 2,
       "time": 84,
       "extra": null,
@@ -357,7 +357,7 @@
       "ignore": false
     },
     {
-      "id": 102516,
+      "id": 102533,
       "type": 2,
       "time": 84,
       "extra": null,
@@ -387,7 +387,7 @@
       "ignore": false
     },
     {
-      "id": 102517,
+      "id": 102534,
       "type": 2,
       "time": 84,
       "extra": null,
@@ -417,7 +417,7 @@
       "ignore": false
     },
     {
-      "id": 102518,
+      "id": 102535,
       "type": 2,
       "time": 88,
       "extra": null,
@@ -445,6 +445,20 @@
       "secondYellow": null,
       "situation": null,
       "ignore": false
+    },
+    {
+      "id": 102536,
+      "type": 7,
+      "time": 90,
+      "extra": 4,
+      "player1": null,
+      "player2": null,
+      "club": null,
+      "text": null,
+      "htmlCustomEvent": null,
+      "secondYellow": null,
+      "situation": null,
+      "ignore": null
     }
   ],
   "broadcast": [

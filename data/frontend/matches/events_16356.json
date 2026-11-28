@@ -276,6 +276,32 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67464,
+      "type": "EventAdded",
+      "action": "Offside",
+      "time": 24,
+      "extra": null,
+      "player1": {
+        "id": 25904,
+        "name": "Келиано",
+        "lastname": "Мануэл",
+        "nickname": "",
+        "keyword": "Keliano-Manuel",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 702,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
   "clubId": 3,
   "season": "Сезон 2026/27",
-  "updatedAt": "2026-11-28T16:00:11.014029+00:00",
+  "updatedAt": "2026-11-28T16:27:09.298884+00:00",
   "matchesPlayed": 16,
   "corners": 85,
   "halves": {
-    "goals1": 16,
+    "goals1": 17,
     "goals2": 19,
     "conceded1": 8,
     "conceded2": 11,
@@ -995,7 +995,7 @@
       "matchesSubIn": 1,
       "minutesPlayed": 1202,
       "captainMatches": 0,
-      "goals": 10,
+      "goals": 11,
       "penaltyGoals": 3,
       "penaltyMissed": 1,
       "ownGoals": 0,
