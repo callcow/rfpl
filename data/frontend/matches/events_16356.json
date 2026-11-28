@@ -1846,6 +1846,84 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67523,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 90,
+      "extra": 3,
+      "player1": {
+        "id": 25897,
+        "name": "Брайан Александр",
+        "lastname": "Хиль Хуртадо",
+        "nickname": "",
+        "keyword": "Gil-Hurtado-Brayan-Alexander",
+        "amplua": 3,
+        "public_lastname": "Хиль",
+        "public_name": "Брайан"
+      },
+      "player2": null,
+      "club": 444,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67524,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 90,
+      "extra": 3,
+      "player1": {
+        "id": 25904,
+        "name": "Келиано",
+        "lastname": "Мануэл",
+        "nickname": "",
+        "keyword": "Keliano-Manuel",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 702,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67525,
+      "type": "EventAdded",
+      "action": "YellowCard",
+      "time": 90,
+      "extra": 3,
+      "player1": {
+        "id": 25904,
+        "name": "Келиано",
+        "lastname": "Мануэл",
+        "nickname": "",
+        "keyword": "Keliano-Manuel",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 702,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
