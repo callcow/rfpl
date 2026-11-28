@@ -1498,6 +1498,76 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67511,
+      "type": "EventAdded",
+      "action": "Substitution",
+      "time": 76,
+      "extra": null,
+      "player1": {
+        "id": 23612,
+        "name": "Константин",
+        "lastname": "Шильцов",
+        "nickname": "",
+        "keyword": "Shilcov-Konstantin",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": {
+        "id": 25885,
+        "name": "Элдар",
+        "lastname": "Чивич",
+        "nickname": "",
+        "keyword": "Civic-Eldar",
+        "amplua": 1,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "club": 444,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67512,
+      "type": "EventAdded",
+      "action": "Substitution",
+      "time": 76,
+      "extra": null,
+      "player1": {
+        "id": 25945,
+        "name": "Фахд",
+        "lastname": "Муфи",
+        "nickname": null,
+        "keyword": "Moufi-Fahd",
+        "amplua": 1,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": {
+        "id": 22821,
+        "name": "Максим",
+        "lastname": "Петров",
+        "nickname": null,
+        "keyword": "Petrov-Maksim-Vyacheslavovich",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "club": 444,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
