@@ -17,6 +17,40 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67453,
+      "type": "EventAdded",
+      "action": "Corner",
+      "time": 3,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": 702,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67454,
+      "type": "EventAdded",
+      "action": "Corner",
+      "time": 3,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": 702,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
