@@ -132,6 +132,28 @@
     ]
   },
   {
+    "clubId": 444,
+    "club": "Балтика",
+    "played": 16,
+    "won": 6,
+    "drawn": 5,
+    "lost": 5,
+    "goalsFor": 20,
+    "goalsAgainst": 15,
+    "points": 23,
+    "maxPoints": 48,
+    "position": 7,
+    "goalDiff": 5,
+    "pointsPercent": 47.9,
+    "form": [
+      "d",
+      "w",
+      "l",
+      "w",
+      "w"
+    ]
+  },
+  {
     "clubId": 11,
     "club": "Ростов",
     "played": 15,
@@ -142,7 +164,7 @@
     "goalsAgainst": 19,
     "points": 22,
     "maxPoints": 45,
-    "position": 7,
+    "position": 8,
     "goalDiff": 2,
     "pointsPercent": 48.9,
     "form": [
@@ -150,28 +172,6 @@
       "w",
       "w",
       "d",
-      "w"
-    ]
-  },
-  {
-    "clubId": 444,
-    "club": "Балтика",
-    "played": 15,
-    "won": 5,
-    "drawn": 5,
-    "lost": 5,
-    "goalsFor": 19,
-    "goalsAgainst": 15,
-    "points": 20,
-    "maxPoints": 45,
-    "position": 8,
-    "goalDiff": 4,
-    "pointsPercent": 44.4,
-    "form": [
-      "d",
-      "d",
-      "w",
-      "l",
       "w"
     ]
   },
@@ -222,23 +222,23 @@
   {
     "clubId": 702,
     "club": "Ахмат",
-    "played": 15,
+    "played": 16,
     "won": 4,
     "drawn": 5,
-    "lost": 6,
+    "lost": 7,
     "goalsFor": 18,
-    "goalsAgainst": 20,
+    "goalsAgainst": 21,
     "points": 17,
-    "maxPoints": 45,
+    "maxPoints": 48,
     "position": 11,
-    "goalDiff": -2,
-    "pointsPercent": 37.8,
+    "goalDiff": -3,
+    "pointsPercent": 35.4,
     "form": [
       "l",
       "l",
-      "l",
       "w",
-      "w"
+      "w",
+      "l"
     ]
   },
   {

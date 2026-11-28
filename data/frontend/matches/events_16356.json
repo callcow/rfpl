@@ -1802,12 +1802,12 @@
       "time": 89,
       "extra": null,
       "player1": {
-        "id": 25223,
-        "name": "Михаил",
-        "lastname": "Рядно",
-        "nickname": "",
-        "keyword": "Ryadno-Mihail",
-        "amplua": 1,
+        "id": 22821,
+        "name": "Максим",
+        "lastname": "Петров",
+        "nickname": null,
+        "keyword": "Petrov-Maksim-Vyacheslavovich",
+        "amplua": 2,
         "public_lastname": null,
         "public_name": null
       },
