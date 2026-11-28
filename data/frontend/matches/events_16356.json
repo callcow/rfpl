@@ -795,6 +795,49 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67485,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 47,
+      "extra": null,
+      "player1": {
+        "id": 21256,
+        "name": "Мингиян",
+        "lastname": "Бевеев",
+        "nickname": "",
+        "keyword": "Beveev-Mingiyan",
+        "amplua": 1,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 444,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67486,
+      "type": "EventAdded",
+      "action": "Corner",
+      "time": 48,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": 444,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
