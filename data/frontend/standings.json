@@ -24,22 +24,22 @@
   {
     "clubId": 7,
     "club": "Динамо М",
-    "played": 15,
+    "played": 16,
     "won": 10,
-    "drawn": 2,
+    "drawn": 3,
     "lost": 3,
     "goalsFor": 24,
     "goalsAgainst": 14,
-    "points": 32,
-    "maxPoints": 45,
+    "points": 33,
+    "maxPoints": 48,
     "position": 2,
     "goalDiff": 10,
-    "pointsPercent": 71.1,
+    "pointsPercent": 68.8,
     "form": [
-      "w",
       "l",
       "w",
       "w",
+      "d",
       "d"
     ]
   },
@@ -178,23 +178,23 @@
   {
     "clubId": 10,
     "club": "Крылья Советов",
-    "played": 15,
+    "played": 16,
     "won": 4,
-    "drawn": 6,
+    "drawn": 7,
     "lost": 5,
     "goalsFor": 19,
     "goalsAgainst": 23,
-    "points": 18,
-    "maxPoints": 45,
+    "points": 19,
+    "maxPoints": 48,
     "position": 9,
     "goalDiff": -4,
-    "pointsPercent": 40.0,
+    "pointsPercent": 39.6,
     "form": [
-      "l",
       "w",
       "l",
       "w",
-      "l"
+      "l",
+      "d"
     ]
   },
   {
