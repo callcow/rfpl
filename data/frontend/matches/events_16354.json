@@ -1546,6 +1546,58 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67773,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 76,
+      "extra": null,
+      "player1": {
+        "id": 24817,
+        "name": "Фернандо",
+        "lastname": "Пейшоту Костанза",
+        "nickname": "",
+        "keyword": "Peyshotu-Kostanza-Fernando",
+        "amplua": 2,
+        "public_lastname": "Костанца",
+        "public_name": "Фернандо"
+      },
+      "player2": null,
+      "club": 10,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67774,
+      "type": "EventAdded",
+      "action": "ShotOnTarget",
+      "time": 76,
+      "extra": null,
+      "player1": {
+        "id": 26143,
+        "name": "Ислам",
+        "lastname": "Чесноков",
+        "nickname": "",
+        "keyword": "Chesnokov-Islam",
+        "amplua": 2,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 10,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
