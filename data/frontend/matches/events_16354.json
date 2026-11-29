@@ -1,9 +1,9 @@
 {
   "protocol": [
     {
-      "id": 105063,
+      "id": 105076,
       "type": 3,
-      "time": 51,
+      "time": 50,
       "extra": null,
       "player1": {
         "id": 25847,
@@ -20,10 +20,10 @@
       "htmlCustomEvent": null,
       "secondYellow": null,
       "situation": null,
-      "ignore": false
+      "ignore": true
     },
     {
-      "id": 105067,
+      "id": 105080,
       "type": 4,
       "time": 58,
       "extra": null,
@@ -45,9 +45,9 @@
       "ignore": false
     },
     {
-      "id": 105068,
+      "id": 105081,
       "type": 2,
-      "time": 61,
+      "time": 62,
       "extra": null,
       "player1": {
         "id": 24062,
@@ -75,7 +75,7 @@
       "ignore": false
     },
     {
-      "id": 105069,
+      "id": 105082,
       "type": 2,
       "time": 62,
       "extra": null,
@@ -105,7 +105,7 @@
       "ignore": false
     },
     {
-      "id": 105064,
+      "id": 105077,
       "type": 3,
       "time": 62,
       "extra": null,
@@ -127,7 +127,7 @@
       "ignore": false
     },
     {
-      "id": 105070,
+      "id": 105083,
       "type": 2,
       "time": 64,
       "extra": null,
@@ -157,7 +157,7 @@
       "ignore": false
     },
     {
-      "id": 105071,
+      "id": 105084,
       "type": 2,
       "time": 64,
       "extra": null,
@@ -187,7 +187,7 @@
       "ignore": false
     },
     {
-      "id": 105065,
+      "id": 105078,
       "type": 3,
       "time": 84,
       "extra": null,
@@ -209,9 +209,9 @@
       "ignore": false
     },
     {
-      "id": 105072,
+      "id": 105085,
       "type": 2,
-      "time": 84,
+      "time": 85,
       "extra": null,
       "player1": {
         "id": 23973,
@@ -239,7 +239,7 @@
       "ignore": false
     },
     {
-      "id": 105073,
+      "id": 105086,
       "type": 2,
       "time": 85,
       "extra": null,
@@ -269,7 +269,7 @@
       "ignore": false
     },
     {
-      "id": 105074,
+      "id": 105087,
       "type": 2,
       "time": 85,
       "extra": null,
@@ -299,7 +299,7 @@
       "ignore": false
     },
     {
-      "id": 105066,
+      "id": 105079,
       "type": 3,
       "time": 86,
       "extra": null,
@@ -321,7 +321,7 @@
       "ignore": false
     },
     {
-      "id": 105075,
+      "id": 105088,
       "type": 2,
       "time": 89,
       "extra": null,
@@ -349,6 +349,20 @@
       "secondYellow": null,
       "situation": null,
       "ignore": false
+    },
+    {
+      "id": 105089,
+      "type": 7,
+      "time": 90,
+      "extra": 4,
+      "player1": null,
+      "player2": null,
+      "club": null,
+      "text": null,
+      "htmlCustomEvent": null,
+      "secondYellow": null,
+      "situation": null,
+      "ignore": null
     }
   ],
   "broadcast": [
