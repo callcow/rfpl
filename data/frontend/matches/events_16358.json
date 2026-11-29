@@ -1381,6 +1381,67 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67852,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 63,
+      "extra": null,
+      "player1": {
+        "id": 21530,
+        "name": "Александр",
+        "lastname": "Руденко",
+        "nickname": "",
+        "keyword": "Rudenko-Aleksandr-Aleksandrovich",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 5,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67853,
+      "type": "EventAdded",
+      "action": "Substitution",
+      "time": 63,
+      "extra": null,
+      "player1": {
+        "id": 16532,
+        "name": "Далер",
+        "lastname": "Кузяев",
+        "nickname": "",
+        "keyword": "Kuzyaev-Daler",
+        "amplua": 2,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": {
+        "id": 24642,
+        "name": "Егор",
+        "lastname": "Смелов",
+        "nickname": "",
+        "keyword": "Smelov-Egor",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "club": 125,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
