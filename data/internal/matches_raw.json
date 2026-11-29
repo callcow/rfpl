@@ -2973,9 +2973,9 @@
         "videoReviewLink": "",
         "ticketsLink": "https://pfcks.ru/tickets/",
         "winline": {
-          "outcome1": 3.95,
-          "outcome2": 3.85,
-          "outcome3": 1.94,
+          "outcome1": 4,
+          "outcome2": 3.9,
+          "outcome3": 1.91,
           "link": "https://winline.ru/plus/17123949",
           "erid": "2W5zFFxstDY"
         },
@@ -3068,7 +3068,7 @@
         "tvChannel2": 0,
         "countVideos": null,
         "winlineMatchTour": false,
-        "fairplayClub1": 0,
+        "fairplayClub1": 1,
         "fairplayClub2": 1
       },
       {
