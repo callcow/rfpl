@@ -396,7 +396,16 @@
       "action": "Foul",
       "time": 24,
       "extra": null,
-      "player1": null,
+      "player1": {
+        "id": 25746,
+        "name": "Артур",
+        "lastname": "Гомес Лоуренсо",
+        "nickname": "",
+        "keyword": "Gomes-Lourenko-Artur",
+        "amplua": 3,
+        "public_lastname": "Гомес",
+        "public_name": "Артур"
+      },
       "player2": null,
       "club": 7,
       "gameStateNumber": null,
