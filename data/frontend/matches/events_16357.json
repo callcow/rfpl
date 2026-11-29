@@ -676,6 +676,28 @@
       "deleted": null
     },
     {
+      "id": 161,
+      "type": "Photo",
+      "action": null,
+      "time": 41,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": null,
+      "gameStateNumber": null,
+      "periodNumber": null,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": {
+        "id": 161,
+        "title": "",
+        "description": "",
+        "author": "«Оренбург»"
+      },
+      "deleted": null
+    },
+    {
       "id": 67565,
       "type": "EventAdded",
       "action": "Foul",
