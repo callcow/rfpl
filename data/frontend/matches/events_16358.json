@@ -1837,6 +1837,102 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67868,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 82,
+      "extra": null,
+      "player1": {
+        "id": 24642,
+        "name": "Егор",
+        "lastname": "Смелов",
+        "nickname": "",
+        "keyword": "Smelov-Egor",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 125,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67869,
+      "type": "EventAdded",
+      "action": "Substitution",
+      "time": 82,
+      "extra": null,
+      "player1": {
+        "id": 23305,
+        "name": "Сергей",
+        "lastname": "Пиняев",
+        "nickname": "",
+        "keyword": "Pinyaev-Sergey",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": {
+        "id": 17559,
+        "name": "Зелимхан",
+        "lastname": "Бакаев",
+        "nickname": "",
+        "keyword": "Bakaev-Zelimhan",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "club": 5,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67870,
+      "type": "EventAdded",
+      "action": "Substitution",
+      "time": 83,
+      "extra": null,
+      "player1": {
+        "id": 26150,
+        "name": "Махмуджон",
+        "lastname": "Махамаджонов",
+        "nickname": "",
+        "keyword": "Makhamadjonov-Makhmudjon",
+        "amplua": 1,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": {
+        "id": 22592,
+        "name": "Ражаб",
+        "lastname": "Магомедов",
+        "nickname": "",
+        "keyword": "Magomedov-Razhab",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "club": 125,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
