@@ -1768,6 +1768,49 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67684,
+      "type": "EventAdded",
+      "action": "Corner",
+      "time": 74,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": 11,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67685,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 75,
+      "extra": null,
+      "player1": {
+        "id": 25381,
+        "name": "Роналдо Сезар",
+        "lastname": "Соарес дос Сантос",
+        "nickname": "Роналдо",
+        "keyword": "Soaresh-dos-Santos-Ronaldo-Sesar",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 11,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
