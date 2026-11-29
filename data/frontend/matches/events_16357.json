@@ -138,6 +138,84 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67536,
+      "type": "EventAdded",
+      "action": "ShotOnTarget",
+      "time": 8,
+      "extra": null,
+      "player1": {
+        "id": 26049,
+        "name": "Дамиан Ариэль",
+        "lastname": "Пуэбла",
+        "nickname": "",
+        "keyword": "Puebla-Damian-Ariel",
+        "amplua": 2,
+        "public_lastname": "Пуэбла",
+        "public_name": "Дамиан"
+      },
+      "player2": null,
+      "club": 504,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67537,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 9,
+      "extra": null,
+      "player1": {
+        "id": 26049,
+        "name": "Дамиан Ариэль",
+        "lastname": "Пуэбла",
+        "nickname": "",
+        "keyword": "Puebla-Damian-Ariel",
+        "amplua": 2,
+        "public_lastname": "Пуэбла",
+        "public_name": "Дамиан"
+      },
+      "player2": null,
+      "club": 504,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67538,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 9,
+      "extra": null,
+      "player1": {
+        "id": 26123,
+        "name": "Максим Джеймс",
+        "lastname": "Сивис",
+        "nickname": "",
+        "keyword": "Sivis-Maxime-James",
+        "amplua": 1,
+        "public_lastname": "Сивис",
+        "public_name": "Максим"
+      },
+      "player2": null,
+      "club": 504,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
