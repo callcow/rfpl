@@ -1002,32 +1002,6 @@
       "deleted": null
     },
     {
-      "id": 67653,
-      "type": "EventAdded",
-      "action": "Shot",
-      "time": 43,
-      "extra": null,
-      "player1": {
-        "id": 26099,
-        "name": "Кристиан Роберто",
-        "lastname": "Алвес Кардозо",
-        "nickname": "Кристиан",
-        "keyword": "Christian",
-        "amplua": 2,
-        "public_lastname": "",
-        "public_name": ""
-      },
-      "player2": null,
-      "club": 584,
-      "gameStateNumber": null,
-      "periodNumber": 1,
-      "timeSlot": "FirstHalf",
-      "isPenaltyRealized": null,
-      "varCode": null,
-      "photo": null,
-      "deleted": null
-    },
-    {
       "id": 67654,
       "type": "EventAdded",
       "action": "Foul",
