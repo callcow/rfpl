@@ -2322,14 +2322,14 @@
       "time": 89,
       "extra": null,
       "player1": {
-        "id": 25347,
-        "name": "Жоао Пауло",
-        "lastname": "де Соуза Марес",
-        "nickname": "Бителло",
-        "keyword": "de-Souza-Mares-Zhoao-Paulo",
-        "amplua": 2,
-        "public_lastname": "",
-        "public_name": ""
+        "id": 25056,
+        "name": "Роберто",
+        "lastname": "Фернандес Урбиета",
+        "nickname": "",
+        "keyword": "Fernandes-Urbieta-Roberto",
+        "amplua": 1,
+        "public_lastname": "Фернандес",
+        "public_name": "Роберто"
       },
       "player2": null,
       "club": 7,
