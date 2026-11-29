@@ -1728,6 +1728,111 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67780,
+      "type": "EventAdded",
+      "action": "Substitution",
+      "time": 84,
+      "extra": null,
+      "player1": {
+        "id": 23973,
+        "name": "Никита",
+        "lastname": "Салтыков",
+        "nickname": "",
+        "keyword": "Saltykov-Nikita",
+        "amplua": 2,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": {
+        "id": 25704,
+        "name": "Даниэль",
+        "lastname": "Фернандес Фернандес",
+        "nickname": "",
+        "keyword": "Fernandes-Fernandes-Daniel",
+        "amplua": 1,
+        "public_lastname": "Фернандес",
+        "public_name": "Дани"
+      },
+      "club": 10,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67781,
+      "type": "EventAdded",
+      "action": "Substitution",
+      "time": 85,
+      "extra": null,
+      "player1": {
+        "id": 26143,
+        "name": "Ислам",
+        "lastname": "Чесноков",
+        "nickname": "",
+        "keyword": "Chesnokov-Islam",
+        "amplua": 2,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": {
+        "id": 23722,
+        "name": "Владислав",
+        "lastname": "Шитов",
+        "nickname": null,
+        "keyword": "Shitov-Vladislav",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "club": 10,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67782,
+      "type": "EventAdded",
+      "action": "Substitution",
+      "time": 85,
+      "extra": null,
+      "player1": {
+        "id": 24022,
+        "name": "Ярослав",
+        "lastname": "Гладышев",
+        "nickname": null,
+        "keyword": "Gladyshev-Yaroslav",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": {
+        "id": 24394,
+        "name": "Виктор",
+        "lastname": "Окишор",
+        "nickname": "",
+        "keyword": "Okishor-Viktor",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "club": 7,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
