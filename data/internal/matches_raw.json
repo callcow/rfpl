@@ -2973,9 +2973,9 @@
         "videoReviewLink": "",
         "ticketsLink": "https://pfcks.ru/tickets/",
         "winline": {
-          "outcome1": 3.9,
-          "outcome2": 3.75,
-          "outcome3": 1.9,
+          "outcome1": 3.8,
+          "outcome2": 3.7,
+          "outcome3": 1.94,
           "link": "https://winline.ru/plus/17123949",
           "erid": "2W5zFFxstDY"
         },
@@ -3003,9 +3003,9 @@
         "videoReviewLink": "",
         "ticketsLink": "https://tickets.fc-rostov.ru/?utm_source=premierliga&utm_medium=button&utm_campaign=site&utm_content=clubpage",
         "winline": {
-          "outcome1": 3.05,
-          "outcome2": 3.35,
-          "outcome3": 2.37,
+          "outcome1": 3.15,
+          "outcome2": 3.2,
+          "outcome3": 2.4,
           "link": "https://winline.ru/plus/17123948",
           "erid": "2W5zFK7E2Q2"
         },
@@ -3029,14 +3029,14 @@
         "dateStartStatus": "2026-11-28UTC20:55:07",
         "city": "Калининград",
         "stadium": "«Ростех Арена»",
-        "broadcastLink": "https://video.matchtv.ru/iframe/feed/start/na_93990e753b96e6117f23f21bdd06d9e8_hd/17_1043257/e8b569c012eda1e9edf8baebf77de25e/4951559305?type_id=6&sr=13&width=100%25&height=100%25&disable_share=1",
+        "broadcastLink": "https://video.matchtv.ru/iframe/feed/start/na_93990e753b96e6117f23f21bdd06d9e8_hd/17_1043257/df12ef2c3de95a71f82b36ccf195292d/4951565468?type_id=6&sr=13&width=100%25&height=100%25&disable_share=1",
         "videoReviewLink": "",
         "ticketsLink": "https://tickets.fc-baltika.ru/",
         "winline": null,
         "comments": "",
         "tvChannel1": 2,
         "tvChannel2": 0,
-        "countVideos": null,
+        "countVideos": 1,
         "winlineMatchTour": false,
         "fairplayClub1": 5,
         "fairplayClub2": 5
@@ -3057,9 +3057,9 @@
         "videoReviewLink": "",
         "ticketsLink": "https://tickets.fcorenburg.ru/ru/",
         "winline": {
-          "outcome1": 1.98,
-          "outcome2": 3.6,
-          "outcome3": 3.75,
+          "outcome1": 1.95,
+          "outcome2": 3.65,
+          "outcome3": 3.8,
           "link": "https://winline.ru/plus/17123947",
           "erid": "2W5zFJst8rv"
         },
@@ -3087,9 +3087,9 @@
         "videoReviewLink": "",
         "ticketsLink": "https://www.fclm.ru/tickets/",
         "winline": {
-          "outcome1": 1.94,
-          "outcome2": 3.6,
-          "outcome3": 3.95,
+          "outcome1": 2.14,
+          "outcome2": 3.4,
+          "outcome3": 3.45,
           "link": "https://winline.ru/plus/17123950",
           "erid": "2W5zFG6HpdG"
         },
@@ -3120,7 +3120,7 @@
         "comments": "",
         "tvChannel1": 1,
         "tvChannel2": 2,
-        "countVideos": null,
+        "countVideos": 1,
         "winlineMatchTour": true,
         "fairplayClub1": 2,
         "fairplayClub2": 1
@@ -3144,7 +3144,7 @@
         "comments": "",
         "tvChannel1": 2,
         "tvChannel2": 0,
-        "countVideos": null,
+        "countVideos": 1,
         "winlineMatchTour": false,
         "fairplayClub1": 1,
         "fairplayClub2": 2
