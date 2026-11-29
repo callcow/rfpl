@@ -1403,6 +1403,41 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67589,
+      "type": "EventAdded",
+      "action": "Substitution",
+      "time": 72,
+      "extra": null,
+      "player1": {
+        "id": 26049,
+        "name": "Дамиан Ариэль",
+        "lastname": "Пуэбла",
+        "nickname": "",
+        "keyword": "Puebla-Damian-Ariel",
+        "amplua": 2,
+        "public_lastname": "Пуэбла",
+        "public_name": "Дамиан"
+      },
+      "player2": {
+        "id": 25249,
+        "name": "Ренат",
+        "lastname": "Голыбин",
+        "nickname": "",
+        "keyword": "Golybin-Renat",
+        "amplua": 2,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "club": 504,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
