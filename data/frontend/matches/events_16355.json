@@ -948,6 +948,75 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67651,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 40,
+      "extra": null,
+      "player1": {
+        "id": 25894,
+        "name": "Жубал",
+        "lastname": "Роша Мендес Жуниор",
+        "nickname": "Жубал",
+        "keyword": "Rocha-Mendes-Junior-Jubal",
+        "amplua": 1,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 584,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67652,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 41,
+      "extra": null,
+      "player1": {
+        "id": 25894,
+        "name": "Жубал",
+        "lastname": "Роша Мендес Жуниор",
+        "nickname": "Жубал",
+        "keyword": "Rocha-Mendes-Junior-Jubal",
+        "amplua": 1,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 584,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67653,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 43,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": 584,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
