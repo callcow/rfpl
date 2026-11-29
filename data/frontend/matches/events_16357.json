@@ -36,32 +36,6 @@
       "deleted": null
     },
     {
-      "id": 67532,
-      "type": "EventAdded",
-      "action": "Shot",
-      "time": 4,
-      "extra": null,
-      "player1": {
-        "id": 26049,
-        "name": "Дамиан Ариэль",
-        "lastname": "Пуэбла",
-        "nickname": "",
-        "keyword": "Puebla-Damian-Ariel",
-        "amplua": 2,
-        "public_lastname": "Пуэбла",
-        "public_name": "Дамиан"
-      },
-      "player2": null,
-      "club": 504,
-      "gameStateNumber": null,
-      "periodNumber": 1,
-      "timeSlot": "FirstHalf",
-      "isPenaltyRealized": null,
-      "varCode": null,
-      "photo": null,
-      "deleted": null
-    },
-    {
       "id": 67533,
       "type": "EventAdded",
       "action": "Shot",
@@ -501,14 +475,14 @@
       "time": 23,
       "extra": null,
       "player1": {
-        "id": 26049,
-        "name": "Дамиан Ариэль",
-        "lastname": "Пуэбла",
+        "id": 21270,
+        "name": "Дмитрий",
+        "lastname": "Рыбчинский",
         "nickname": "",
-        "keyword": "Puebla-Damian-Ariel",
+        "keyword": "Rybchinskiy-Dmitriy",
         "amplua": 2,
-        "public_lastname": "Пуэбла",
-        "public_name": "Дамиан"
+        "public_lastname": "",
+        "public_name": ""
       },
       "player2": null,
       "club": 504,
@@ -586,6 +560,32 @@
         "amplua": 1,
         "public_lastname": "Ценов",
         "public_name": "Эмил"
+      },
+      "player2": null,
+      "club": 504,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67555,
+      "type": "EventAdded",
+      "action": "ShotOnTarget",
+      "time": 33,
+      "extra": null,
+      "player1": {
+        "id": 21270,
+        "name": "Дмитрий",
+        "lastname": "Рыбчинский",
+        "nickname": "",
+        "keyword": "Rybchinskiy-Dmitriy",
+        "amplua": 2,
+        "public_lastname": "",
+        "public_name": ""
       },
       "player2": null,
       "club": 504,
