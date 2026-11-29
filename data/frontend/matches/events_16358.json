@@ -1286,6 +1286,49 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67848,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 59,
+      "extra": null,
+      "player1": {
+        "id": 22620,
+        "name": "Никита",
+        "lastname": "Глушков",
+        "nickname": null,
+        "keyword": "Glushkov-Nikita-Sergeevich",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 125,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67849,
+      "type": "EventAdded",
+      "action": "Corner",
+      "time": 59,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": 125,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
