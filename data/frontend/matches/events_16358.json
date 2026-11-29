@@ -1776,6 +1776,67 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67866,
+      "type": "EventAdded",
+      "action": "Substitution",
+      "time": 81,
+      "extra": null,
+      "player1": {
+        "id": 21458,
+        "name": "Максим",
+        "lastname": "Ненахов",
+        "nickname": "",
+        "keyword": "Nenahov-Maksim",
+        "amplua": 1,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": {
+        "id": 25481,
+        "name": "Жерзино Кемтчу",
+        "lastname": "Ньямси",
+        "nickname": "",
+        "keyword": "Niamsi-Gerzino-Kemtchou",
+        "amplua": 1,
+        "public_lastname": "Ньямси",
+        "public_name": "Жерзино"
+      },
+      "club": 5,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67867,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 81,
+      "extra": null,
+      "player1": {
+        "id": 21530,
+        "name": "Александр",
+        "lastname": "Руденко",
+        "nickname": "",
+        "keyword": "Rudenko-Aleksandr-Aleksandrovich",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 5,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
