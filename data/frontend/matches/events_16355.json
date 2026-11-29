@@ -1993,6 +1993,32 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67693,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 82,
+      "extra": null,
+      "player1": {
+        "id": 21945,
+        "name": "Александр",
+        "lastname": "Черников",
+        "nickname": "",
+        "keyword": "Chernikov-Aleksandr-Evgenevich",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 584,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
