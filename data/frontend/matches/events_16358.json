@@ -2,6 +2,28 @@
   "protocol": [],
   "broadcast": [
     {
+      "id": 167,
+      "type": "Photo",
+      "action": null,
+      "time": null,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": null,
+      "gameStateNumber": null,
+      "periodNumber": null,
+      "timeSlot": "BeforeMatch",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": {
+        "id": 167,
+        "title": "Овчинников против Евсеева",
+        "description": "Двукратные чемпионы РПЛ в составе &laquo;Локомотива&raquo; впервые встречаются как главные тренеры",
+        "author": "«Локомотив»"
+      },
+      "deleted": null
+    },
+    {
       "id": 67798,
       "type": "GamePeriodOpen",
       "action": null,
@@ -537,6 +559,32 @@
         "public_lastname": null,
         "public_name": null
       },
+      "club": 5,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67820,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 34,
+      "extra": null,
+      "player1": {
+        "id": 23107,
+        "name": "Евгений",
+        "lastname": "Морозов",
+        "nickname": null,
+        "keyword": "Morozov-Evgeniy",
+        "amplua": 1,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
       "club": 5,
       "gameStateNumber": null,
       "periodNumber": 1,
