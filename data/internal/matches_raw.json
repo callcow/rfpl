@@ -2961,12 +2961,12 @@
         "id": 16354,
         "clubH": 10,
         "clubA": 7,
-        "goalH": null,
-        "goalA": null,
+        "goalH": 0,
+        "goalA": 0,
         "date": "2026-11-29UTC17:30:00",
         "matchDateStatus": true,
-        "status": 0,
-        "dateStartStatus": "-0001-11-30UTC00:00:00",
+        "status": 1,
+        "dateStartStatus": "2026-11-29UTC17:35:00",
         "city": "Самара",
         "stadium": "«Солидарность Самара Арена»",
         "broadcastLink": "https://video.matchtv.ru/iframe/feed/start/na_dae25e04c8d9cefce432e41728b09809_hd/17_1043306/0d03adeadc8a8ad8eea6c2782b7c5ef3/4951379960?type_id=6&sr=13&width=100%25&height=100%25&disable_share=1",
@@ -2984,8 +2984,8 @@
         "tvChannel2": 2,
         "countVideos": null,
         "winlineMatchTour": false,
-        "fairplayClub1": null,
-        "fairplayClub2": null
+        "fairplayClub1": 0,
+        "fairplayClub2": 0
       },
       {
         "id": 16355,
