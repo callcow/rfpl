@@ -415,6 +415,32 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67815,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 21,
+      "extra": null,
+      "player1": {
+        "id": 25001,
+        "name": "Лукас",
+        "lastname": "Фассон дос Сантос",
+        "nickname": "Лукас Фассон",
+        "keyword": "Fasson-Dos-Santos-Lukas",
+        "amplua": 1,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 5,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
