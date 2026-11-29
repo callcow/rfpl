@@ -17,6 +17,58 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67708,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 3,
+      "extra": null,
+      "player1": {
+        "id": 24062,
+        "name": "Кирилл",
+        "lastname": "Столбов",
+        "nickname": "",
+        "keyword": "Stolbov-Kirill",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 10,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67709,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 4,
+      "extra": null,
+      "player1": {
+        "id": 25847,
+        "name": "Хуан Хосе",
+        "lastname": "Касерес",
+        "nickname": "",
+        "keyword": "Caceres-Juan-Jose",
+        "amplua": 1,
+        "public_lastname": "Касерес",
+        "public_name": "Хуан"
+      },
+      "player2": null,
+      "club": 7,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
