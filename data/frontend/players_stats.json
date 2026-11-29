@@ -55012,11 +55012,11 @@
   "22666": {
     "id": 22666,
     "total": {
-      "matchesInSquad": 15,
-      "matchesPlayed": 15,
-      "matchesStarted": 15,
+      "matchesInSquad": 16,
+      "matchesPlayed": 16,
+      "matchesStarted": 16,
       "matchesSubIn": 0,
-      "minutesPlayed": 1209,
+      "minutesPlayed": 1305,
       "captainMatches": 1,
       "goals": 3,
       "penaltyGoals": 0,
@@ -55026,9 +55026,9 @@
       "yellowCards": 2,
       "redCards": 0,
       "secondYellowCards": 0,
-      "shots": 18,
-      "shotsOnTarget": 7,
-      "fouls": 25,
+      "shots": 19,
+      "shotsOnTarget": 9,
+      "fouls": 26,
       "corners": 0,
       "offsides": 12,
       "gkMatches": 0,
@@ -55037,11 +55037,11 @@
     },
     "clubs": {
       "11": {
-        "matchesInSquad": 15,
-        "matchesPlayed": 15,
-        "matchesStarted": 15,
+        "matchesInSquad": 16,
+        "matchesPlayed": 16,
+        "matchesStarted": 16,
         "matchesSubIn": 0,
-        "minutesPlayed": 1209,
+        "minutesPlayed": 1305,
         "captainMatches": 1,
         "goals": 3,
         "penaltyGoals": 0,
@@ -55051,16 +55051,16 @@
         "yellowCards": 2,
         "redCards": 0,
         "secondYellowCards": 0,
-        "shots": 18,
-        "shotsOnTarget": 7,
-        "fouls": 25,
+        "shots": 19,
+        "shotsOnTarget": 9,
+        "fouls": 26,
         "corners": 0,
         "offsides": 12,
         "gkMatches": 0,
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-20"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -55345,6 +55345,26 @@
         "redCards": 0
       },
       {
+        "matchId": 16355,
+        "clubId": 11,
+        "minutes": 96,
+        "started": true,
+        "played": true,
+        "in_squad": true,
+        "from": 1,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
         "matchId": 16371,
         "clubId": 11,
         "minutes": 94,
@@ -55384,7 +55404,7 @@
   "24216": {
     "id": 24216,
     "total": {
-      "matchesInSquad": 3,
+      "matchesInSquad": 4,
       "matchesPlayed": 0,
       "matchesStarted": 0,
       "matchesSubIn": 0,
@@ -55409,7 +55429,7 @@
     },
     "clubs": {
       "11": {
-        "matchesInSquad": 3,
+        "matchesInSquad": 4,
         "matchesPlayed": 0,
         "matchesStarted": 0,
         "matchesSubIn": 0,
@@ -55432,7 +55452,7 @@
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-11-01",
-        "to": "2026-11-20"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -55495,6 +55515,26 @@
         "assists": 0,
         "yellowCards": 0,
         "redCards": 0
+      },
+      {
+        "matchId": 16355,
+        "clubId": 11,
+        "minutes": 0,
+        "started": false,
+        "played": false,
+        "in_squad": true,
+        "from": null,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
       }
     ],
     "identity": {
@@ -55516,7 +55556,7 @@
   "23965": {
     "id": 23965,
     "total": {
-      "matchesInSquad": 15,
+      "matchesInSquad": 16,
       "matchesPlayed": 10,
       "matchesStarted": 4,
       "matchesSubIn": 6,
@@ -55541,7 +55581,7 @@
     },
     "clubs": {
       "11": {
-        "matchesInSquad": 15,
+        "matchesInSquad": 16,
         "matchesPlayed": 10,
         "matchesStarted": 4,
         "matchesSubIn": 6,
@@ -55564,7 +55604,7 @@
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-20"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -55849,6 +55889,26 @@
         "redCards": 0
       },
       {
+        "matchId": 16355,
+        "clubId": 11,
+        "minutes": 0,
+        "started": false,
+        "played": false,
+        "in_squad": true,
+        "from": null,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
         "matchId": 16371,
         "clubId": 11,
         "minutes": 34,
@@ -55957,7 +56017,7 @@
   "24739": {
     "id": 24739,
     "total": {
-      "matchesInSquad": 15,
+      "matchesInSquad": 16,
       "matchesPlayed": 5,
       "matchesStarted": 2,
       "matchesSubIn": 3,
@@ -55982,7 +56042,7 @@
     },
     "clubs": {
       "11": {
-        "matchesInSquad": 15,
+        "matchesInSquad": 16,
         "matchesPlayed": 5,
         "matchesStarted": 2,
         "matchesSubIn": 3,
@@ -56005,7 +56065,7 @@
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-20"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -56290,6 +56350,26 @@
         "redCards": 0
       },
       {
+        "matchId": 16355,
+        "clubId": 11,
+        "minutes": 0,
+        "started": false,
+        "played": false,
+        "in_squad": true,
+        "from": null,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
         "matchId": 16371,
         "clubId": 11,
         "minutes": 60,
@@ -56329,7 +56409,7 @@
   "23077": {
     "id": 23077,
     "total": {
-      "matchesInSquad": 15,
+      "matchesInSquad": 16,
       "matchesPlayed": 15,
       "matchesStarted": 13,
       "matchesSubIn": 2,
@@ -56345,7 +56425,7 @@
       "secondYellowCards": 0,
       "shots": 16,
       "shotsOnTarget": 9,
-      "fouls": 11,
+      "fouls": 13,
       "corners": 0,
       "offsides": 1,
       "gkMatches": 0,
@@ -56354,7 +56434,7 @@
     },
     "clubs": {
       "11": {
-        "matchesInSquad": 15,
+        "matchesInSquad": 16,
         "matchesPlayed": 15,
         "matchesStarted": 13,
         "matchesSubIn": 2,
@@ -56370,14 +56450,14 @@
         "secondYellowCards": 0,
         "shots": 16,
         "shotsOnTarget": 9,
-        "fouls": 11,
+        "fouls": 13,
         "corners": 0,
         "offsides": 1,
         "gkMatches": 0,
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-20"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -56662,6 +56742,26 @@
         "redCards": 0
       },
       {
+        "matchId": 16355,
+        "clubId": 11,
+        "minutes": 0,
+        "started": false,
+        "played": false,
+        "in_squad": true,
+        "from": null,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
         "matchId": 16371,
         "clubId": 11,
         "minutes": 79,
@@ -56701,11 +56801,11 @@
   "25381": {
     "id": 25381,
     "total": {
-      "matchesInSquad": 13,
-      "matchesPlayed": 12,
-      "matchesStarted": 8,
+      "matchesInSquad": 14,
+      "matchesPlayed": 13,
+      "matchesStarted": 9,
       "matchesSubIn": 4,
-      "minutesPlayed": 889,
+      "minutesPlayed": 985,
       "captainMatches": 0,
       "goals": 1,
       "penaltyGoals": 0,
@@ -56715,9 +56815,9 @@
       "yellowCards": 1,
       "redCards": 0,
       "secondYellowCards": 0,
-      "shots": 8,
+      "shots": 10,
       "shotsOnTarget": 4,
-      "fouls": 15,
+      "fouls": 17,
       "corners": 0,
       "offsides": 6,
       "gkMatches": 0,
@@ -56726,11 +56826,11 @@
     },
     "clubs": {
       "11": {
-        "matchesInSquad": 13,
-        "matchesPlayed": 12,
-        "matchesStarted": 8,
+        "matchesInSquad": 14,
+        "matchesPlayed": 13,
+        "matchesStarted": 9,
         "matchesSubIn": 4,
-        "minutesPlayed": 889,
+        "minutesPlayed": 985,
         "captainMatches": 0,
         "goals": 1,
         "penaltyGoals": 0,
@@ -56740,16 +56840,16 @@
         "yellowCards": 1,
         "redCards": 0,
         "secondYellowCards": 0,
-        "shots": 8,
+        "shots": 10,
         "shotsOnTarget": 4,
-        "fouls": 15,
+        "fouls": 17,
         "corners": 0,
         "offsides": 6,
         "gkMatches": 0,
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-20"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -57034,6 +57134,26 @@
         "redCards": 0
       },
       {
+        "matchId": 16355,
+        "clubId": 11,
+        "minutes": 96,
+        "started": true,
+        "played": true,
+        "in_squad": true,
+        "from": 1,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
         "matchId": 16371,
         "clubId": 11,
         "minutes": 79,
@@ -57073,11 +57193,11 @@
   "25382": {
     "id": 25382,
     "total": {
-      "matchesInSquad": 14,
-      "matchesPlayed": 14,
-      "matchesStarted": 14,
+      "matchesInSquad": 15,
+      "matchesPlayed": 15,
+      "matchesStarted": 15,
       "matchesSubIn": 0,
-      "minutesPlayed": 1327,
+      "minutesPlayed": 1423,
       "captainMatches": 0,
       "goals": 1,
       "penaltyGoals": 0,
@@ -57089,7 +57209,7 @@
       "secondYellowCards": 0,
       "shots": 9,
       "shotsOnTarget": 3,
-      "fouls": 24,
+      "fouls": 26,
       "corners": 0,
       "offsides": 2,
       "gkMatches": 0,
@@ -57098,11 +57218,11 @@
     },
     "clubs": {
       "11": {
-        "matchesInSquad": 14,
-        "matchesPlayed": 14,
-        "matchesStarted": 14,
+        "matchesInSquad": 15,
+        "matchesPlayed": 15,
+        "matchesStarted": 15,
         "matchesSubIn": 0,
-        "minutesPlayed": 1327,
+        "minutesPlayed": 1423,
         "captainMatches": 0,
         "goals": 1,
         "penaltyGoals": 0,
@@ -57114,14 +57234,14 @@
         "secondYellowCards": 0,
         "shots": 9,
         "shotsOnTarget": 3,
-        "fouls": 24,
+        "fouls": 26,
         "corners": 0,
         "offsides": 2,
         "gkMatches": 0,
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-20"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -57406,6 +57526,26 @@
         "redCards": 0
       },
       {
+        "matchId": 16355,
+        "clubId": 11,
+        "minutes": 96,
+        "started": true,
+        "played": true,
+        "in_squad": true,
+        "from": 1,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
         "matchId": 16371,
         "clubId": 11,
         "minutes": 94,
@@ -57514,7 +57654,7 @@
   "25517": {
     "id": 25517,
     "total": {
-      "matchesInSquad": 0,
+      "matchesInSquad": 1,
       "matchesPlayed": 0,
       "matchesStarted": 0,
       "matchesSubIn": 0,
@@ -57539,7 +57679,7 @@
     },
     "clubs": {
       "11": {
-        "matchesInSquad": 0,
+        "matchesInSquad": 1,
         "matchesPlayed": 0,
         "matchesStarted": 0,
         "matchesSubIn": 0,
@@ -57560,10 +57700,33 @@
         "offsides": 0,
         "gkMatches": 0,
         "gkConceded": 0,
-        "cleanSheets": 0
+        "cleanSheets": 0,
+        "from": "2026-11-29",
+        "to": "2026-11-29"
       }
     },
-    "matches": [],
+    "matches": [
+      {
+        "matchId": 16355,
+        "clubId": 11,
+        "minutes": 0,
+        "started": false,
+        "played": false,
+        "in_squad": true,
+        "from": null,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      }
+    ],
     "identity": {
       "id": 25517,
       "name": "Максим",
@@ -58211,11 +58374,11 @@
   "16820": {
     "id": 16820,
     "total": {
-      "matchesInSquad": 7,
-      "matchesPlayed": 2,
-      "matchesStarted": 1,
+      "matchesInSquad": 8,
+      "matchesPlayed": 3,
+      "matchesStarted": 2,
       "matchesSubIn": 1,
-      "minutesPlayed": 106,
+      "minutesPlayed": 202,
       "captainMatches": 0,
       "goals": 0,
       "penaltyGoals": 0,
@@ -58227,7 +58390,7 @@
       "secondYellowCards": 0,
       "shots": 0,
       "shotsOnTarget": 0,
-      "fouls": 2,
+      "fouls": 5,
       "corners": 0,
       "offsides": 0,
       "gkMatches": 0,
@@ -58236,11 +58399,11 @@
     },
     "clubs": {
       "11": {
-        "matchesInSquad": 7,
-        "matchesPlayed": 2,
-        "matchesStarted": 1,
+        "matchesInSquad": 8,
+        "matchesPlayed": 3,
+        "matchesStarted": 2,
         "matchesSubIn": 1,
-        "minutesPlayed": 106,
+        "minutesPlayed": 202,
         "captainMatches": 0,
         "goals": 0,
         "penaltyGoals": 0,
@@ -58252,14 +58415,14 @@
         "secondYellowCards": 0,
         "shots": 0,
         "shotsOnTarget": 0,
-        "fouls": 2,
+        "fouls": 5,
         "corners": 0,
         "offsides": 0,
         "gkMatches": 0,
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-09-17",
-        "to": "2026-11-20"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -58384,6 +58547,26 @@
         "redCards": 0
       },
       {
+        "matchId": 16355,
+        "clubId": 11,
+        "minutes": 96,
+        "started": true,
+        "played": true,
+        "in_squad": true,
+        "from": 1,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
         "matchId": 16371,
         "clubId": 11,
         "minutes": 0,
@@ -58423,7 +58606,7 @@
   "24629": {
     "id": 24629,
     "total": {
-      "matchesInSquad": 15,
+      "matchesInSquad": 16,
       "matchesPlayed": 0,
       "matchesStarted": 0,
       "matchesSubIn": 0,
@@ -58448,7 +58631,7 @@
     },
     "clubs": {
       "11": {
-        "matchesInSquad": 15,
+        "matchesInSquad": 16,
         "matchesPlayed": 0,
         "matchesStarted": 0,
         "matchesSubIn": 0,
@@ -58471,7 +58654,7 @@
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-20"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -58750,6 +58933,26 @@
         "awayId": 10,
         "goalH": 3,
         "goalA": 0,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
+        "matchId": 16355,
+        "clubId": 11,
+        "minutes": 0,
+        "started": false,
+        "played": false,
+        "in_squad": true,
+        "from": null,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
         "goals": 0,
         "assists": 0,
         "yellowCards": 0,
@@ -59225,7 +59428,7 @@
   "24380": {
     "id": 24380,
     "total": {
-      "matchesInSquad": 15,
+      "matchesInSquad": 16,
       "matchesPlayed": 10,
       "matchesStarted": 0,
       "matchesSubIn": 10,
@@ -59250,7 +59453,7 @@
     },
     "clubs": {
       "11": {
-        "matchesInSquad": 15,
+        "matchesInSquad": 16,
         "matchesPlayed": 10,
         "matchesStarted": 0,
         "matchesSubIn": 10,
@@ -59273,7 +59476,7 @@
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-20"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -59558,6 +59761,26 @@
         "redCards": 0
       },
       {
+        "matchId": 16355,
+        "clubId": 11,
+        "minutes": 0,
+        "started": false,
+        "played": false,
+        "in_squad": true,
+        "from": null,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
         "matchId": 16371,
         "clubId": 11,
         "minutes": 27,
@@ -59666,11 +59889,11 @@
   "22597": {
     "id": 22597,
     "total": {
-      "matchesInSquad": 14,
-      "matchesPlayed": 11,
-      "matchesStarted": 7,
+      "matchesInSquad": 15,
+      "matchesPlayed": 12,
+      "matchesStarted": 8,
       "matchesSubIn": 4,
-      "minutesPlayed": 711,
+      "minutesPlayed": 807,
       "captainMatches": 0,
       "goals": 0,
       "penaltyGoals": 0,
@@ -59680,9 +59903,9 @@
       "yellowCards": 4,
       "redCards": 0,
       "secondYellowCards": 0,
-      "shots": 8,
+      "shots": 9,
       "shotsOnTarget": 2,
-      "fouls": 17,
+      "fouls": 21,
       "corners": 0,
       "offsides": 0,
       "gkMatches": 0,
@@ -59691,11 +59914,11 @@
     },
     "clubs": {
       "11": {
-        "matchesInSquad": 14,
-        "matchesPlayed": 11,
-        "matchesStarted": 7,
+        "matchesInSquad": 15,
+        "matchesPlayed": 12,
+        "matchesStarted": 8,
         "matchesSubIn": 4,
-        "minutesPlayed": 711,
+        "minutesPlayed": 807,
         "captainMatches": 0,
         "goals": 0,
         "penaltyGoals": 0,
@@ -59705,16 +59928,16 @@
         "yellowCards": 4,
         "redCards": 0,
         "secondYellowCards": 0,
-        "shots": 8,
+        "shots": 9,
         "shotsOnTarget": 2,
-        "fouls": 17,
+        "fouls": 21,
         "corners": 0,
         "offsides": 0,
         "gkMatches": 0,
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-08"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -59979,6 +60202,46 @@
         "redCards": 0
       },
       {
+        "matchId": 16348,
+        "clubId": 11,
+        "minutes": 0,
+        "started": false,
+        "played": false,
+        "in_squad": false,
+        "from": null,
+        "to": 95,
+        "date": "2026-11-20UTC19:30:00",
+        "tour": "Тур 15",
+        "homeId": 11,
+        "awayId": 10,
+        "goalH": 3,
+        "goalA": 0,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
+        "matchId": 16355,
+        "clubId": 11,
+        "minutes": 96,
+        "started": true,
+        "played": true,
+        "in_squad": true,
+        "from": 1,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
         "matchId": 16371,
         "clubId": 11,
         "minutes": 94,
@@ -60018,7 +60281,7 @@
   "25160": {
     "id": 25160,
     "total": {
-      "matchesInSquad": 8,
+      "matchesInSquad": 9,
       "matchesPlayed": 1,
       "matchesStarted": 1,
       "matchesSubIn": 0,
@@ -60043,7 +60306,7 @@
     },
     "clubs": {
       "11": {
-        "matchesInSquad": 8,
+        "matchesInSquad": 9,
         "matchesPlayed": 1,
         "matchesStarted": 1,
         "matchesSubIn": 0,
@@ -60066,7 +60329,7 @@
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-31",
-        "to": "2026-11-20"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -60331,6 +60594,26 @@
         "redCards": 0
       },
       {
+        "matchId": 16355,
+        "clubId": 11,
+        "minutes": 0,
+        "started": false,
+        "played": false,
+        "in_squad": true,
+        "from": null,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
         "matchId": 16371,
         "clubId": 11,
         "minutes": 0,
@@ -60370,11 +60653,11 @@
   "24266": {
     "id": 24266,
     "total": {
-      "matchesInSquad": 13,
-      "matchesPlayed": 13,
-      "matchesStarted": 13,
+      "matchesInSquad": 14,
+      "matchesPlayed": 14,
+      "matchesStarted": 14,
       "matchesSubIn": 0,
-      "minutesPlayed": 1174,
+      "minutesPlayed": 1270,
       "captainMatches": 0,
       "goals": 1,
       "penaltyGoals": 0,
@@ -60384,9 +60667,9 @@
       "yellowCards": 4,
       "redCards": 0,
       "secondYellowCards": 0,
-      "shots": 5,
+      "shots": 7,
       "shotsOnTarget": 2,
-      "fouls": 17,
+      "fouls": 20,
       "corners": 0,
       "offsides": 0,
       "gkMatches": 0,
@@ -60395,11 +60678,11 @@
     },
     "clubs": {
       "11": {
-        "matchesInSquad": 13,
-        "matchesPlayed": 13,
-        "matchesStarted": 13,
+        "matchesInSquad": 14,
+        "matchesPlayed": 14,
+        "matchesStarted": 14,
         "matchesSubIn": 0,
-        "minutesPlayed": 1174,
+        "minutesPlayed": 1270,
         "captainMatches": 0,
         "goals": 1,
         "penaltyGoals": 0,
@@ -60409,16 +60692,16 @@
         "yellowCards": 4,
         "redCards": 0,
         "secondYellowCards": 0,
-        "shots": 5,
+        "shots": 7,
         "shotsOnTarget": 2,
-        "fouls": 17,
+        "fouls": 20,
         "corners": 0,
         "offsides": 0,
         "gkMatches": 0,
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-08"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -60683,6 +60966,46 @@
         "redCards": 0
       },
       {
+        "matchId": 16348,
+        "clubId": 11,
+        "minutes": 0,
+        "started": false,
+        "played": false,
+        "in_squad": false,
+        "from": null,
+        "to": 95,
+        "date": "2026-11-20UTC19:30:00",
+        "tour": "Тур 15",
+        "homeId": 11,
+        "awayId": 10,
+        "goalH": 3,
+        "goalA": 0,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
+        "matchId": 16355,
+        "clubId": 11,
+        "minutes": 96,
+        "started": true,
+        "played": true,
+        "in_squad": true,
+        "from": 1,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
         "matchId": 16371,
         "clubId": 11,
         "minutes": 94,
@@ -60791,11 +61114,11 @@
   "21327": {
     "id": 21327,
     "total": {
-      "matchesInSquad": 13,
-      "matchesPlayed": 13,
-      "matchesStarted": 13,
+      "matchesInSquad": 14,
+      "matchesPlayed": 14,
+      "matchesStarted": 14,
       "matchesSubIn": 0,
-      "minutesPlayed": 1144,
+      "minutesPlayed": 1240,
       "captainMatches": 0,
       "goals": 2,
       "penaltyGoals": 0,
@@ -60816,11 +61139,11 @@
     },
     "clubs": {
       "11": {
-        "matchesInSquad": 13,
-        "matchesPlayed": 13,
-        "matchesStarted": 13,
+        "matchesInSquad": 14,
+        "matchesPlayed": 14,
+        "matchesStarted": 14,
         "matchesSubIn": 0,
-        "minutesPlayed": 1144,
+        "minutesPlayed": 1240,
         "captainMatches": 0,
         "goals": 2,
         "penaltyGoals": 0,
@@ -60839,7 +61162,7 @@
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-20"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -61124,6 +61447,26 @@
         "redCards": 0
       },
       {
+        "matchId": 16355,
+        "clubId": 11,
+        "minutes": 96,
+        "started": true,
+        "played": true,
+        "in_squad": true,
+        "from": 1,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
         "matchId": 16371,
         "clubId": 11,
         "minutes": 0,
@@ -61163,7 +61506,7 @@
   "25044": {
     "id": 25044,
     "total": {
-      "matchesInSquad": 15,
+      "matchesInSquad": 16,
       "matchesPlayed": 8,
       "matchesStarted": 0,
       "matchesSubIn": 8,
@@ -61188,7 +61531,7 @@
     },
     "clubs": {
       "11": {
-        "matchesInSquad": 15,
+        "matchesInSquad": 16,
         "matchesPlayed": 8,
         "matchesStarted": 0,
         "matchesSubIn": 8,
@@ -61211,7 +61554,7 @@
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-20"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -61490,6 +61833,26 @@
         "awayId": 10,
         "goalH": 3,
         "goalA": 0,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
+        "matchId": 16355,
+        "clubId": 11,
+        "minutes": 0,
+        "started": false,
+        "played": false,
+        "in_squad": true,
+        "from": null,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
         "goals": 0,
         "assists": 0,
         "yellowCards": 0,
@@ -61825,11 +62188,11 @@
   "26086": {
     "id": 26086,
     "total": {
-      "matchesInSquad": 15,
-      "matchesPlayed": 10,
-      "matchesStarted": 10,
+      "matchesInSquad": 16,
+      "matchesPlayed": 11,
+      "matchesStarted": 11,
       "matchesSubIn": 0,
-      "minutesPlayed": 953,
+      "minutesPlayed": 1049,
       "captainMatches": 0,
       "goals": 0,
       "penaltyGoals": 0,
@@ -61844,17 +62207,17 @@
       "fouls": 0,
       "corners": 0,
       "offsides": 0,
-      "gkMatches": 10,
-      "gkConceded": 10,
+      "gkMatches": 11,
+      "gkConceded": 11,
       "cleanSheets": 5
     },
     "clubs": {
       "11": {
-        "matchesInSquad": 15,
-        "matchesPlayed": 10,
-        "matchesStarted": 10,
+        "matchesInSquad": 16,
+        "matchesPlayed": 11,
+        "matchesStarted": 11,
         "matchesSubIn": 0,
-        "minutesPlayed": 953,
+        "minutesPlayed": 1049,
         "captainMatches": 0,
         "goals": 0,
         "penaltyGoals": 0,
@@ -61869,11 +62232,11 @@
         "fouls": 0,
         "corners": 0,
         "offsides": 0,
-        "gkMatches": 10,
-        "gkConceded": 10,
+        "gkMatches": 11,
+        "gkConceded": 11,
         "cleanSheets": 5,
         "from": "2026-07-26",
-        "to": "2026-11-20"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -62152,6 +62515,26 @@
         "awayId": 10,
         "goalH": 3,
         "goalA": 0,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
+        "matchId": 16355,
+        "clubId": 11,
+        "minutes": 96,
+        "started": true,
+        "played": true,
+        "in_squad": true,
+        "from": 1,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
         "goals": 0,
         "assists": 0,
         "yellowCards": 0,
@@ -62801,7 +63184,7 @@
   "25196": {
     "id": 25196,
     "total": {
-      "matchesInSquad": 14,
+      "matchesInSquad": 15,
       "matchesPlayed": 7,
       "matchesStarted": 0,
       "matchesSubIn": 7,
@@ -62826,7 +63209,7 @@
     },
     "clubs": {
       "11": {
-        "matchesInSquad": 14,
+        "matchesInSquad": 15,
         "matchesPlayed": 7,
         "matchesStarted": 0,
         "matchesSubIn": 7,
@@ -62849,7 +63232,7 @@
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-20"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -63134,6 +63517,26 @@
         "redCards": 0
       },
       {
+        "matchId": 16355,
+        "clubId": 11,
+        "minutes": 0,
+        "started": false,
+        "played": false,
+        "in_squad": true,
+        "from": null,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
         "matchId": 16371,
         "clubId": 11,
         "minutes": 15,
@@ -63173,12 +63576,12 @@
   "21491": {
     "id": 21491,
     "total": {
-      "matchesInSquad": 14,
-      "matchesPlayed": 14,
-      "matchesStarted": 14,
+      "matchesInSquad": 15,
+      "matchesPlayed": 15,
+      "matchesStarted": 15,
       "matchesSubIn": 0,
-      "minutesPlayed": 1186,
-      "captainMatches": 14,
+      "minutesPlayed": 1282,
+      "captainMatches": 15,
       "goals": 2,
       "penaltyGoals": 0,
       "penaltyMissed": 0,
@@ -63187,23 +63590,23 @@
       "yellowCards": 4,
       "redCards": 1,
       "secondYellowCards": 1,
-      "shots": 9,
+      "shots": 10,
       "shotsOnTarget": 2,
       "fouls": 19,
       "corners": 0,
-      "offsides": 0,
+      "offsides": 1,
       "gkMatches": 0,
       "gkConceded": 0,
       "cleanSheets": 0
     },
     "clubs": {
       "11": {
-        "matchesInSquad": 14,
-        "matchesPlayed": 14,
-        "matchesStarted": 14,
+        "matchesInSquad": 15,
+        "matchesPlayed": 15,
+        "matchesStarted": 15,
         "matchesSubIn": 0,
-        "minutesPlayed": 1186,
-        "captainMatches": 14,
+        "minutesPlayed": 1282,
+        "captainMatches": 15,
         "goals": 2,
         "penaltyGoals": 0,
         "penaltyMissed": 0,
@@ -63212,16 +63615,16 @@
         "yellowCards": 4,
         "redCards": 1,
         "secondYellowCards": 1,
-        "shots": 9,
+        "shots": 10,
         "shotsOnTarget": 2,
         "fouls": 19,
         "corners": 0,
-        "offsides": 0,
+        "offsides": 1,
         "gkMatches": 0,
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-20"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -63506,6 +63909,26 @@
         "redCards": 0
       },
       {
+        "matchId": 16355,
+        "clubId": 11,
+        "minutes": 96,
+        "started": true,
+        "played": true,
+        "in_squad": true,
+        "from": 1,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
         "matchId": 16371,
         "clubId": 11,
         "minutes": 0,
@@ -63545,7 +63968,7 @@
   "22771": {
     "id": 22771,
     "total": {
-      "matchesInSquad": 11,
+      "matchesInSquad": 12,
       "matchesPlayed": 7,
       "matchesStarted": 4,
       "matchesSubIn": 3,
@@ -63570,7 +63993,7 @@
     },
     "clubs": {
       "11": {
-        "matchesInSquad": 11,
+        "matchesInSquad": 12,
         "matchesPlayed": 7,
         "matchesStarted": 4,
         "matchesSubIn": 3,
@@ -63593,7 +64016,7 @@
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-20"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -63878,6 +64301,26 @@
         "redCards": 0
       },
       {
+        "matchId": 16355,
+        "clubId": 11,
+        "minutes": 0,
+        "started": false,
+        "played": false,
+        "in_squad": true,
+        "from": null,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
         "matchId": 16371,
         "clubId": 11,
         "minutes": 67,
@@ -63917,7 +64360,7 @@
   "21749": {
     "id": 21749,
     "total": {
-      "matchesInSquad": 13,
+      "matchesInSquad": 14,
       "matchesPlayed": 5,
       "matchesStarted": 5,
       "matchesSubIn": 0,
@@ -63942,7 +64385,7 @@
     },
     "clubs": {
       "11": {
-        "matchesInSquad": 13,
+        "matchesInSquad": 14,
         "matchesPlayed": 5,
         "matchesStarted": 5,
         "matchesSubIn": 0,
@@ -63965,7 +64408,7 @@
         "gkConceded": 9,
         "cleanSheets": 1,
         "from": "2026-07-26",
-        "to": "2026-11-20"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -64244,6 +64687,26 @@
         "awayId": 10,
         "goalH": 3,
         "goalA": 0,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
+        "matchId": 16355,
+        "clubId": 11,
+        "minutes": 0,
+        "started": false,
+        "played": false,
+        "in_squad": true,
+        "from": null,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
         "goals": 0,
         "assists": 0,
         "yellowCards": 0,
@@ -64358,23 +64821,23 @@
   "22521": {
     "id": 22521,
     "total": {
-      "matchesInSquad": 15,
-      "matchesPlayed": 15,
-      "matchesStarted": 15,
+      "matchesInSquad": 16,
+      "matchesPlayed": 16,
+      "matchesStarted": 16,
       "matchesSubIn": 0,
-      "minutesPlayed": 1405,
+      "minutesPlayed": 1501,
       "captainMatches": 0,
       "goals": 2,
       "penaltyGoals": 0,
       "penaltyMissed": 0,
       "ownGoals": 0,
-      "assists": 4,
+      "assists": 5,
       "yellowCards": 2,
       "redCards": 0,
       "secondYellowCards": 0,
-      "shots": 5,
+      "shots": 6,
       "shotsOnTarget": 4,
-      "fouls": 15,
+      "fouls": 16,
       "corners": 0,
       "offsides": 0,
       "gkMatches": 0,
@@ -64383,30 +64846,30 @@
     },
     "clubs": {
       "11": {
-        "matchesInSquad": 15,
-        "matchesPlayed": 15,
-        "matchesStarted": 15,
+        "matchesInSquad": 16,
+        "matchesPlayed": 16,
+        "matchesStarted": 16,
         "matchesSubIn": 0,
-        "minutesPlayed": 1405,
+        "minutesPlayed": 1501,
         "captainMatches": 0,
         "goals": 2,
         "penaltyGoals": 0,
         "penaltyMissed": 0,
         "ownGoals": 0,
-        "assists": 4,
+        "assists": 5,
         "yellowCards": 2,
         "redCards": 0,
         "secondYellowCards": 0,
-        "shots": 5,
+        "shots": 6,
         "shotsOnTarget": 4,
-        "fouls": 15,
+        "fouls": 16,
         "corners": 0,
         "offsides": 0,
         "gkMatches": 0,
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-20"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -64691,6 +65154,26 @@
         "redCards": 0
       },
       {
+        "matchId": 16355,
+        "clubId": 11,
+        "minutes": 96,
+        "started": true,
+        "played": true,
+        "in_squad": true,
+        "from": 1,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 1,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
         "matchId": 16371,
         "clubId": 11,
         "minutes": 94,
@@ -64730,11 +65213,11 @@
   "24700": {
     "id": 24700,
     "total": {
-      "matchesInSquad": 15,
-      "matchesPlayed": 15,
-      "matchesStarted": 12,
+      "matchesInSquad": 16,
+      "matchesPlayed": 16,
+      "matchesStarted": 13,
       "matchesSubIn": 3,
-      "minutesPlayed": 1146,
+      "minutesPlayed": 1242,
       "captainMatches": 0,
       "goals": 2,
       "penaltyGoals": 0,
@@ -64744,9 +65227,9 @@
       "yellowCards": 2,
       "redCards": 0,
       "secondYellowCards": 0,
-      "shots": 18,
+      "shots": 21,
       "shotsOnTarget": 10,
-      "fouls": 20,
+      "fouls": 21,
       "corners": 0,
       "offsides": 6,
       "gkMatches": 0,
@@ -64755,11 +65238,11 @@
     },
     "clubs": {
       "11": {
-        "matchesInSquad": 15,
-        "matchesPlayed": 15,
-        "matchesStarted": 12,
+        "matchesInSquad": 16,
+        "matchesPlayed": 16,
+        "matchesStarted": 13,
         "matchesSubIn": 3,
-        "minutesPlayed": 1146,
+        "minutesPlayed": 1242,
         "captainMatches": 0,
         "goals": 2,
         "penaltyGoals": 0,
@@ -64769,16 +65252,16 @@
         "yellowCards": 2,
         "redCards": 0,
         "secondYellowCards": 0,
-        "shots": 18,
+        "shots": 21,
         "shotsOnTarget": 10,
-        "fouls": 20,
+        "fouls": 21,
         "corners": 0,
         "offsides": 6,
         "gkMatches": 0,
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-20"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -65059,6 +65542,26 @@
         "goalA": 0,
         "goals": 1,
         "assists": 1,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
+        "matchId": 16355,
+        "clubId": 11,
+        "minutes": 96,
+        "started": true,
+        "played": true,
+        "in_squad": true,
+        "from": 1,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
         "yellowCards": 0,
         "redCards": 0
       },
@@ -116267,7 +116770,7 @@
   "23430": {
     "id": 23430,
     "total": {
-      "matchesInSquad": 15,
+      "matchesInSquad": 16,
       "matchesPlayed": 0,
       "matchesStarted": 0,
       "matchesSubIn": 0,
@@ -116292,7 +116795,7 @@
     },
     "clubs": {
       "584": {
-        "matchesInSquad": 15,
+        "matchesInSquad": 16,
         "matchesPlayed": 0,
         "matchesStarted": 0,
         "matchesSubIn": 0,
@@ -116315,7 +116818,7 @@
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-22"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -116580,6 +117083,26 @@
         "redCards": 0
       },
       {
+        "matchId": 16355,
+        "clubId": 584,
+        "minutes": 0,
+        "started": false,
+        "played": false,
+        "in_squad": true,
+        "from": null,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
         "matchId": 16381,
         "clubId": 584,
         "minutes": 0,
@@ -116639,11 +117162,11 @@
   "21519": {
     "id": 21519,
     "total": {
-      "matchesInSquad": 15,
-      "matchesPlayed": 14,
-      "matchesStarted": 6,
+      "matchesInSquad": 16,
+      "matchesPlayed": 15,
+      "matchesStarted": 7,
       "matchesSubIn": 8,
-      "minutesPlayed": 629,
+      "minutesPlayed": 725,
       "captainMatches": 0,
       "goals": 1,
       "penaltyGoals": 0,
@@ -116653,9 +117176,9 @@
       "yellowCards": 2,
       "redCards": 0,
       "secondYellowCards": 0,
-      "shots": 7,
+      "shots": 9,
       "shotsOnTarget": 11,
-      "fouls": 7,
+      "fouls": 10,
       "corners": 0,
       "offsides": 0,
       "gkMatches": 0,
@@ -116664,11 +117187,11 @@
     },
     "clubs": {
       "584": {
-        "matchesInSquad": 15,
-        "matchesPlayed": 14,
-        "matchesStarted": 6,
+        "matchesInSquad": 16,
+        "matchesPlayed": 15,
+        "matchesStarted": 7,
         "matchesSubIn": 8,
-        "minutesPlayed": 629,
+        "minutesPlayed": 725,
         "captainMatches": 0,
         "goals": 1,
         "penaltyGoals": 0,
@@ -116678,16 +117201,16 @@
         "yellowCards": 2,
         "redCards": 0,
         "secondYellowCards": 0,
-        "shots": 7,
+        "shots": 9,
         "shotsOnTarget": 11,
-        "fouls": 7,
+        "fouls": 10,
         "corners": 0,
         "offsides": 0,
         "gkMatches": 0,
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-22"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -116947,6 +117470,26 @@
         "goalH": 4,
         "goalA": 2,
         "goals": 1,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
+        "matchId": 16355,
+        "clubId": 584,
+        "minutes": 96,
+        "started": true,
+        "played": true,
+        "in_squad": true,
+        "from": 1,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
         "assists": 0,
         "yellowCards": 0,
         "redCards": 0
@@ -117996,7 +118539,7 @@
   "26138": {
     "id": 26138,
     "total": {
-      "matchesInSquad": 1,
+      "matchesInSquad": 2,
       "matchesPlayed": 0,
       "matchesStarted": 0,
       "matchesSubIn": 0,
@@ -118021,7 +118564,7 @@
     },
     "clubs": {
       "584": {
-        "matchesInSquad": 1,
+        "matchesInSquad": 2,
         "matchesPlayed": 0,
         "matchesStarted": 0,
         "matchesSubIn": 0,
@@ -118044,10 +118587,30 @@
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-11-22",
-        "to": "2026-11-22"
+        "to": "2026-11-29"
       }
     },
     "matches": [
+      {
+        "matchId": 16355,
+        "clubId": 584,
+        "minutes": 0,
+        "started": false,
+        "played": false,
+        "in_squad": true,
+        "from": null,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
       {
         "matchId": 16481,
         "clubId": 584,
@@ -118364,11 +118927,11 @@
   "25894": {
     "id": 25894,
     "total": {
-      "matchesInSquad": 15,
-      "matchesPlayed": 15,
-      "matchesStarted": 15,
+      "matchesInSquad": 16,
+      "matchesPlayed": 16,
+      "matchesStarted": 16,
       "matchesSubIn": 0,
-      "minutesPlayed": 1389,
+      "minutesPlayed": 1485,
       "captainMatches": 0,
       "goals": 3,
       "penaltyGoals": 0,
@@ -118378,9 +118941,9 @@
       "yellowCards": 3,
       "redCards": 0,
       "secondYellowCards": 0,
-      "shots": 8,
+      "shots": 9,
       "shotsOnTarget": 4,
-      "fouls": 13,
+      "fouls": 15,
       "corners": 0,
       "offsides": 0,
       "gkMatches": 0,
@@ -118389,11 +118952,11 @@
     },
     "clubs": {
       "584": {
-        "matchesInSquad": 15,
-        "matchesPlayed": 15,
-        "matchesStarted": 15,
+        "matchesInSquad": 16,
+        "matchesPlayed": 16,
+        "matchesStarted": 16,
         "matchesSubIn": 0,
-        "minutesPlayed": 1389,
+        "minutesPlayed": 1485,
         "captainMatches": 0,
         "goals": 3,
         "penaltyGoals": 0,
@@ -118403,16 +118966,16 @@
         "yellowCards": 3,
         "redCards": 0,
         "secondYellowCards": 0,
-        "shots": 8,
+        "shots": 9,
         "shotsOnTarget": 4,
-        "fouls": 13,
+        "fouls": 15,
         "corners": 0,
         "offsides": 0,
         "gkMatches": 0,
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-22"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -118671,6 +119234,26 @@
         "awayId": 2,
         "goalH": 4,
         "goalA": 2,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
+        "matchId": 16355,
+        "clubId": 584,
+        "minutes": 96,
+        "started": true,
+        "played": true,
+        "in_squad": true,
+        "from": 1,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
         "goals": 0,
         "assists": 0,
         "yellowCards": 0,
@@ -118943,11 +119526,11 @@
   "26151": {
     "id": 26151,
     "total": {
-      "matchesInSquad": 8,
-      "matchesPlayed": 4,
-      "matchesStarted": 3,
+      "matchesInSquad": 9,
+      "matchesPlayed": 5,
+      "matchesStarted": 4,
       "matchesSubIn": 1,
-      "minutesPlayed": 300,
+      "minutesPlayed": 396,
       "captainMatches": 0,
       "goals": 0,
       "penaltyGoals": 0,
@@ -118968,11 +119551,11 @@
     },
     "clubs": {
       "584": {
-        "matchesInSquad": 8,
-        "matchesPlayed": 4,
-        "matchesStarted": 3,
+        "matchesInSquad": 9,
+        "matchesPlayed": 5,
+        "matchesStarted": 4,
         "matchesSubIn": 1,
-        "minutesPlayed": 300,
+        "minutesPlayed": 396,
         "captainMatches": 0,
         "goals": 0,
         "penaltyGoals": 0,
@@ -118991,7 +119574,7 @@
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-09-13",
-        "to": "2026-11-22"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -119116,6 +119699,26 @@
         "redCards": 0
       },
       {
+        "matchId": 16355,
+        "clubId": 584,
+        "minutes": 96,
+        "started": true,
+        "played": true,
+        "in_squad": true,
+        "from": 1,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
         "matchId": 16381,
         "clubId": 584,
         "minutes": 0,
@@ -119175,7 +119778,7 @@
   "11062": {
     "id": 11062,
     "total": {
-      "matchesInSquad": 11,
+      "matchesInSquad": 12,
       "matchesPlayed": 6,
       "matchesStarted": 1,
       "matchesSubIn": 5,
@@ -119200,7 +119803,7 @@
     },
     "clubs": {
       "584": {
-        "matchesInSquad": 11,
+        "matchesInSquad": 12,
         "matchesPlayed": 6,
         "matchesStarted": 1,
         "matchesSubIn": 5,
@@ -119223,7 +119826,7 @@
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-08-23",
-        "to": "2026-11-22"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -119408,6 +120011,26 @@
         "redCards": 0
       },
       {
+        "matchId": 16355,
+        "clubId": 584,
+        "minutes": 0,
+        "started": false,
+        "played": false,
+        "in_squad": true,
+        "from": null,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
         "matchId": 16381,
         "clubId": 584,
         "minutes": 0,
@@ -119536,11 +120159,11 @@
   "22841": {
     "id": 22841,
     "total": {
-      "matchesInSquad": 15,
-      "matchesPlayed": 15,
-      "matchesStarted": 15,
+      "matchesInSquad": 16,
+      "matchesPlayed": 16,
+      "matchesStarted": 16,
       "matchesSubIn": 0,
-      "minutesPlayed": 1444,
+      "minutesPlayed": 1540,
       "captainMatches": 5,
       "goals": 0,
       "penaltyGoals": 0,
@@ -119555,17 +120178,17 @@
       "fouls": 0,
       "corners": 0,
       "offsides": 0,
-      "gkMatches": 15,
-      "gkConceded": 19,
+      "gkMatches": 16,
+      "gkConceded": 20,
       "cleanSheets": 4
     },
     "clubs": {
       "584": {
-        "matchesInSquad": 15,
-        "matchesPlayed": 15,
-        "matchesStarted": 15,
+        "matchesInSquad": 16,
+        "matchesPlayed": 16,
+        "matchesStarted": 16,
         "matchesSubIn": 0,
-        "minutesPlayed": 1444,
+        "minutesPlayed": 1540,
         "captainMatches": 5,
         "goals": 0,
         "penaltyGoals": 0,
@@ -119580,11 +120203,11 @@
         "fouls": 0,
         "corners": 0,
         "offsides": 0,
-        "gkMatches": 15,
-        "gkConceded": 19,
+        "gkMatches": 16,
+        "gkConceded": 20,
         "cleanSheets": 4,
         "from": "2026-07-26",
-        "to": "2026-11-22"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -119843,6 +120466,26 @@
         "awayId": 2,
         "goalH": 4,
         "goalA": 2,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
+        "matchId": 16355,
+        "clubId": 584,
+        "minutes": 96,
+        "started": true,
+        "played": true,
+        "in_squad": true,
+        "from": 1,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
         "goals": 0,
         "assists": 0,
         "yellowCards": 0,
@@ -120280,7 +120923,7 @@
   "22971": {
     "id": 22971,
     "total": {
-      "matchesInSquad": 15,
+      "matchesInSquad": 16,
       "matchesPlayed": 10,
       "matchesStarted": 2,
       "matchesSubIn": 8,
@@ -120294,7 +120937,7 @@
       "yellowCards": 2,
       "redCards": 0,
       "secondYellowCards": 0,
-      "shots": 2,
+      "shots": 3,
       "shotsOnTarget": 0,
       "fouls": 5,
       "corners": 0,
@@ -120305,7 +120948,7 @@
     },
     "clubs": {
       "584": {
-        "matchesInSquad": 15,
+        "matchesInSquad": 16,
         "matchesPlayed": 10,
         "matchesStarted": 2,
         "matchesSubIn": 8,
@@ -120319,7 +120962,7 @@
         "yellowCards": 2,
         "redCards": 0,
         "secondYellowCards": 0,
-        "shots": 2,
+        "shots": 3,
         "shotsOnTarget": 0,
         "fouls": 5,
         "corners": 0,
@@ -120328,7 +120971,7 @@
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-22"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -120593,6 +121236,26 @@
         "redCards": 0
       },
       {
+        "matchId": 16355,
+        "clubId": 584,
+        "minutes": 0,
+        "started": false,
+        "played": false,
+        "in_squad": true,
+        "from": null,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
         "matchId": 16381,
         "clubId": 584,
         "minutes": 13,
@@ -120721,7 +121384,7 @@
   "21945": {
     "id": 21945,
     "total": {
-      "matchesInSquad": 14,
+      "matchesInSquad": 15,
       "matchesPlayed": 14,
       "matchesStarted": 14,
       "matchesSubIn": 0,
@@ -120737,7 +121400,7 @@
       "secondYellowCards": 0,
       "shots": 10,
       "shotsOnTarget": 5,
-      "fouls": 25,
+      "fouls": 26,
       "corners": 0,
       "offsides": 2,
       "gkMatches": 0,
@@ -120746,7 +121409,7 @@
     },
     "clubs": {
       "584": {
-        "matchesInSquad": 14,
+        "matchesInSquad": 15,
         "matchesPlayed": 14,
         "matchesStarted": 14,
         "matchesSubIn": 0,
@@ -120762,14 +121425,14 @@
         "secondYellowCards": 0,
         "shots": 10,
         "shotsOnTarget": 5,
-        "fouls": 25,
+        "fouls": 26,
         "corners": 0,
         "offsides": 2,
         "gkMatches": 0,
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-22"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -121034,6 +121697,26 @@
         "redCards": 0
       },
       {
+        "matchId": 16355,
+        "clubId": 584,
+        "minutes": 0,
+        "started": false,
+        "played": false,
+        "in_squad": true,
+        "from": null,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
         "matchId": 16381,
         "clubId": 584,
         "minutes": 82,
@@ -121093,7 +121776,7 @@
   "24767": {
     "id": 24767,
     "total": {
-      "matchesInSquad": 5,
+      "matchesInSquad": 6,
       "matchesPlayed": 1,
       "matchesStarted": 0,
       "matchesSubIn": 1,
@@ -121118,7 +121801,7 @@
     },
     "clubs": {
       "584": {
-        "matchesInSquad": 5,
+        "matchesInSquad": 6,
         "matchesPlayed": 1,
         "matchesStarted": 0,
         "matchesSubIn": 1,
@@ -121141,7 +121824,7 @@
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-10-17",
-        "to": "2026-11-22"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -121220,6 +121903,26 @@
         "awayId": 2,
         "goalH": 4,
         "goalA": 2,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
+        "matchId": 16355,
+        "clubId": 584,
+        "minutes": 0,
+        "started": false,
+        "played": false,
+        "in_squad": true,
+        "from": null,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
         "goals": 0,
         "assists": 0,
         "yellowCards": 0,
@@ -121334,7 +122037,7 @@
   "9921": {
     "id": 9921,
     "total": {
-      "matchesInSquad": 15,
+      "matchesInSquad": 16,
       "matchesPlayed": 14,
       "matchesStarted": 0,
       "matchesSubIn": 14,
@@ -121348,7 +122051,7 @@
       "yellowCards": 1,
       "redCards": 0,
       "secondYellowCards": 0,
-      "shots": 1,
+      "shots": 2,
       "shotsOnTarget": 3,
       "fouls": 2,
       "corners": 0,
@@ -121359,7 +122062,7 @@
     },
     "clubs": {
       "584": {
-        "matchesInSquad": 15,
+        "matchesInSquad": 16,
         "matchesPlayed": 14,
         "matchesStarted": 0,
         "matchesSubIn": 14,
@@ -121373,7 +122076,7 @@
         "yellowCards": 1,
         "redCards": 0,
         "secondYellowCards": 0,
-        "shots": 1,
+        "shots": 2,
         "shotsOnTarget": 3,
         "fouls": 2,
         "corners": 0,
@@ -121382,7 +122085,7 @@
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-22"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -121647,6 +122350,26 @@
         "redCards": 0
       },
       {
+        "matchId": 16355,
+        "clubId": 584,
+        "minutes": 0,
+        "started": false,
+        "played": false,
+        "in_squad": true,
+        "from": null,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
         "matchId": 16381,
         "clubId": 584,
         "minutes": 29,
@@ -121706,12 +122429,12 @@
   "24645": {
     "id": 24645,
     "total": {
-      "matchesInSquad": 11,
-      "matchesPlayed": 11,
-      "matchesStarted": 10,
+      "matchesInSquad": 12,
+      "matchesPlayed": 12,
+      "matchesStarted": 11,
       "matchesSubIn": 1,
-      "minutesPlayed": 996,
-      "captainMatches": 10,
+      "minutesPlayed": 1092,
+      "captainMatches": 11,
       "goals": 7,
       "penaltyGoals": 0,
       "penaltyMissed": 0,
@@ -121720,9 +122443,9 @@
       "yellowCards": 3,
       "redCards": 0,
       "secondYellowCards": 0,
-      "shots": 18,
+      "shots": 19,
       "shotsOnTarget": 7,
-      "fouls": 29,
+      "fouls": 33,
       "corners": 0,
       "offsides": 20,
       "gkMatches": 0,
@@ -121731,12 +122454,12 @@
     },
     "clubs": {
       "584": {
-        "matchesInSquad": 11,
-        "matchesPlayed": 11,
-        "matchesStarted": 10,
+        "matchesInSquad": 12,
+        "matchesPlayed": 12,
+        "matchesStarted": 11,
         "matchesSubIn": 1,
-        "minutesPlayed": 996,
-        "captainMatches": 10,
+        "minutesPlayed": 1092,
+        "captainMatches": 11,
         "goals": 7,
         "penaltyGoals": 0,
         "penaltyMissed": 0,
@@ -121745,16 +122468,16 @@
         "yellowCards": 3,
         "redCards": 0,
         "secondYellowCards": 0,
-        "shots": 18,
+        "shots": 19,
         "shotsOnTarget": 7,
-        "fouls": 29,
+        "fouls": 33,
         "corners": 0,
         "offsides": 20,
         "gkMatches": 0,
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-08-23",
-        "to": "2026-11-22"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -121934,6 +122657,26 @@
         "goalH": 4,
         "goalA": 2,
         "goals": 2,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
+        "matchId": 16355,
+        "clubId": 584,
+        "minutes": 96,
+        "started": true,
+        "played": true,
+        "in_squad": true,
+        "from": 1,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
         "assists": 0,
         "yellowCards": 0,
         "redCards": 0
@@ -122136,11 +122879,11 @@
   "25288": {
     "id": 25288,
     "total": {
-      "matchesInSquad": 14,
-      "matchesPlayed": 14,
-      "matchesStarted": 14,
+      "matchesInSquad": 15,
+      "matchesPlayed": 15,
+      "matchesStarted": 15,
       "matchesSubIn": 0,
-      "minutesPlayed": 1308,
+      "minutesPlayed": 1404,
       "captainMatches": 0,
       "goals": 2,
       "penaltyGoals": 0,
@@ -122150,9 +122893,9 @@
       "yellowCards": 4,
       "redCards": 0,
       "secondYellowCards": 0,
-      "shots": 9,
+      "shots": 10,
       "shotsOnTarget": 1,
-      "fouls": 12,
+      "fouls": 14,
       "corners": 0,
       "offsides": 2,
       "gkMatches": 0,
@@ -122161,11 +122904,11 @@
     },
     "clubs": {
       "584": {
-        "matchesInSquad": 14,
-        "matchesPlayed": 14,
-        "matchesStarted": 14,
+        "matchesInSquad": 15,
+        "matchesPlayed": 15,
+        "matchesStarted": 15,
         "matchesSubIn": 0,
-        "minutesPlayed": 1308,
+        "minutesPlayed": 1404,
         "captainMatches": 0,
         "goals": 2,
         "penaltyGoals": 0,
@@ -122175,16 +122918,16 @@
         "yellowCards": 4,
         "redCards": 0,
         "secondYellowCards": 0,
-        "shots": 9,
+        "shots": 10,
         "shotsOnTarget": 1,
-        "fouls": 12,
+        "fouls": 14,
         "corners": 0,
         "offsides": 2,
         "gkMatches": 0,
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-22"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -122443,6 +123186,26 @@
         "awayId": 2,
         "goalH": 4,
         "goalA": 2,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
+        "matchId": 16355,
+        "clubId": 584,
+        "minutes": 96,
+        "started": true,
+        "played": true,
+        "in_squad": true,
+        "from": 1,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
         "goals": 0,
         "assists": 0,
         "yellowCards": 0,
@@ -122715,7 +123478,7 @@
   "24784": {
     "id": 24784,
     "total": {
-      "matchesInSquad": 1,
+      "matchesInSquad": 2,
       "matchesPlayed": 0,
       "matchesStarted": 0,
       "matchesSubIn": 0,
@@ -122740,7 +123503,7 @@
     },
     "clubs": {
       "584": {
-        "matchesInSquad": 1,
+        "matchesInSquad": 2,
         "matchesPlayed": 0,
         "matchesStarted": 0,
         "matchesSubIn": 0,
@@ -122763,10 +123526,30 @@
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-11-22",
-        "to": "2026-11-22"
+        "to": "2026-11-29"
       }
     },
     "matches": [
+      {
+        "matchId": 16355,
+        "clubId": 584,
+        "minutes": 0,
+        "started": false,
+        "played": false,
+        "in_squad": true,
+        "from": null,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
       {
         "matchId": 16481,
         "clubId": 584,
@@ -122807,11 +123590,11 @@
   "22612": {
     "id": 22612,
     "total": {
-      "matchesInSquad": 14,
-      "matchesPlayed": 14,
-      "matchesStarted": 13,
+      "matchesInSquad": 15,
+      "matchesPlayed": 15,
+      "matchesStarted": 14,
       "matchesSubIn": 1,
-      "minutesPlayed": 1146,
+      "minutesPlayed": 1242,
       "captainMatches": 0,
       "goals": 0,
       "penaltyGoals": 0,
@@ -122823,7 +123606,7 @@
       "secondYellowCards": 0,
       "shots": 1,
       "shotsOnTarget": 0,
-      "fouls": 21,
+      "fouls": 23,
       "corners": 0,
       "offsides": 0,
       "gkMatches": 0,
@@ -122832,11 +123615,11 @@
     },
     "clubs": {
       "584": {
-        "matchesInSquad": 14,
-        "matchesPlayed": 14,
-        "matchesStarted": 13,
+        "matchesInSquad": 15,
+        "matchesPlayed": 15,
+        "matchesStarted": 14,
         "matchesSubIn": 1,
-        "minutesPlayed": 1146,
+        "minutesPlayed": 1242,
         "captainMatches": 0,
         "goals": 0,
         "penaltyGoals": 0,
@@ -122848,14 +123631,14 @@
         "secondYellowCards": 0,
         "shots": 1,
         "shotsOnTarget": 0,
-        "fouls": 21,
+        "fouls": 23,
         "corners": 0,
         "offsides": 0,
         "gkMatches": 0,
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-22"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -123120,6 +123903,26 @@
         "redCards": 0
       },
       {
+        "matchId": 16355,
+        "clubId": 584,
+        "minutes": 96,
+        "started": true,
+        "played": true,
+        "in_squad": true,
+        "from": 1,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
         "matchId": 16381,
         "clubId": 584,
         "minutes": 82,
@@ -123371,7 +124174,7 @@
   "25313": {
     "id": 25313,
     "total": {
-      "matchesInSquad": 14,
+      "matchesInSquad": 15,
       "matchesPlayed": 12,
       "matchesStarted": 12,
       "matchesSubIn": 0,
@@ -123396,7 +124199,7 @@
     },
     "clubs": {
       "584": {
-        "matchesInSquad": 14,
+        "matchesInSquad": 15,
         "matchesPlayed": 12,
         "matchesStarted": 12,
         "matchesSubIn": 0,
@@ -123419,7 +124222,7 @@
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-22"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -123678,6 +124481,26 @@
         "awayId": 2,
         "goalH": 4,
         "goalA": 2,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
+        "matchId": 16355,
+        "clubId": 584,
+        "minutes": 0,
+        "started": false,
+        "played": false,
+        "in_squad": true,
+        "from": null,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
         "goals": 0,
         "assists": 0,
         "yellowCards": 0,
@@ -124033,11 +124856,11 @@
   "26099": {
     "id": 26099,
     "total": {
-      "matchesInSquad": 13,
-      "matchesPlayed": 13,
-      "matchesStarted": 12,
+      "matchesInSquad": 14,
+      "matchesPlayed": 14,
+      "matchesStarted": 13,
       "matchesSubIn": 1,
-      "minutesPlayed": 1007,
+      "minutesPlayed": 1103,
       "captainMatches": 0,
       "goals": 3,
       "penaltyGoals": 0,
@@ -124047,22 +124870,22 @@
       "yellowCards": 3,
       "redCards": 0,
       "secondYellowCards": 0,
-      "shots": 10,
+      "shots": 11,
       "shotsOnTarget": 4,
-      "fouls": 19,
+      "fouls": 21,
       "corners": 0,
-      "offsides": 5,
+      "offsides": 6,
       "gkMatches": 0,
       "gkConceded": 0,
       "cleanSheets": 0
     },
     "clubs": {
       "584": {
-        "matchesInSquad": 13,
-        "matchesPlayed": 13,
-        "matchesStarted": 12,
+        "matchesInSquad": 14,
+        "matchesPlayed": 14,
+        "matchesStarted": 13,
         "matchesSubIn": 1,
-        "minutesPlayed": 1007,
+        "minutesPlayed": 1103,
         "captainMatches": 0,
         "goals": 3,
         "penaltyGoals": 0,
@@ -124072,16 +124895,16 @@
         "yellowCards": 3,
         "redCards": 0,
         "secondYellowCards": 0,
-        "shots": 10,
+        "shots": 11,
         "shotsOnTarget": 4,
-        "fouls": 19,
+        "fouls": 21,
         "corners": 0,
-        "offsides": 5,
+        "offsides": 6,
         "gkMatches": 0,
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-22"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -124342,6 +125165,26 @@
         "goalA": 2,
         "goals": 0,
         "assists": 2,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
+        "matchId": 16355,
+        "clubId": 584,
+        "minutes": 96,
+        "started": true,
+        "played": true,
+        "in_squad": true,
+        "from": 1,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
         "yellowCards": 0,
         "redCards": 0
       },
@@ -124757,11 +125600,11 @@
   "25084": {
     "id": 25084,
     "total": {
-      "matchesInSquad": 15,
-      "matchesPlayed": 15,
-      "matchesStarted": 14,
+      "matchesInSquad": 16,
+      "matchesPlayed": 16,
+      "matchesStarted": 15,
       "matchesSubIn": 1,
-      "minutesPlayed": 1292,
+      "minutesPlayed": 1388,
       "captainMatches": 0,
       "goals": 5,
       "penaltyGoals": 0,
@@ -124771,9 +125614,9 @@
       "yellowCards": 3,
       "redCards": 0,
       "secondYellowCards": 0,
-      "shots": 11,
-      "shotsOnTarget": 4,
-      "fouls": 4,
+      "shots": 12,
+      "shotsOnTarget": 5,
+      "fouls": 5,
       "corners": 0,
       "offsides": 7,
       "gkMatches": 0,
@@ -124782,11 +125625,11 @@
     },
     "clubs": {
       "584": {
-        "matchesInSquad": 15,
-        "matchesPlayed": 15,
-        "matchesStarted": 14,
+        "matchesInSquad": 16,
+        "matchesPlayed": 16,
+        "matchesStarted": 15,
         "matchesSubIn": 1,
-        "minutesPlayed": 1292,
+        "minutesPlayed": 1388,
         "captainMatches": 0,
         "goals": 5,
         "penaltyGoals": 0,
@@ -124796,16 +125639,16 @@
         "yellowCards": 3,
         "redCards": 0,
         "secondYellowCards": 0,
-        "shots": 11,
-        "shotsOnTarget": 4,
-        "fouls": 4,
+        "shots": 12,
+        "shotsOnTarget": 5,
+        "fouls": 5,
         "corners": 0,
         "offsides": 7,
         "gkMatches": 0,
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-22"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -125070,6 +125913,26 @@
         "redCards": 0
       },
       {
+        "matchId": 16355,
+        "clubId": 584,
+        "minutes": 96,
+        "started": true,
+        "played": true,
+        "in_squad": true,
+        "from": 1,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
         "matchId": 16381,
         "clubId": 584,
         "minutes": 95,
@@ -125129,11 +125992,11 @@
   "17789": {
     "id": 17789,
     "total": {
-      "matchesInSquad": 15,
-      "matchesPlayed": 13,
-      "matchesStarted": 10,
+      "matchesInSquad": 16,
+      "matchesPlayed": 14,
+      "matchesStarted": 11,
       "matchesSubIn": 3,
-      "minutesPlayed": 799,
+      "minutesPlayed": 895,
       "captainMatches": 0,
       "goals": 0,
       "penaltyGoals": 0,
@@ -125145,7 +126008,7 @@
       "secondYellowCards": 0,
       "shots": 12,
       "shotsOnTarget": 7,
-      "fouls": 11,
+      "fouls": 12,
       "corners": 0,
       "offsides": 5,
       "gkMatches": 0,
@@ -125154,11 +126017,11 @@
     },
     "clubs": {
       "584": {
-        "matchesInSquad": 15,
-        "matchesPlayed": 13,
-        "matchesStarted": 10,
+        "matchesInSquad": 16,
+        "matchesPlayed": 14,
+        "matchesStarted": 11,
         "matchesSubIn": 3,
-        "minutesPlayed": 799,
+        "minutesPlayed": 895,
         "captainMatches": 0,
         "goals": 0,
         "penaltyGoals": 0,
@@ -125170,14 +126033,14 @@
         "secondYellowCards": 0,
         "shots": 12,
         "shotsOnTarget": 7,
-        "fouls": 11,
+        "fouls": 12,
         "corners": 0,
         "offsides": 5,
         "gkMatches": 0,
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-22"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -125442,6 +126305,26 @@
         "redCards": 0
       },
       {
+        "matchId": 16355,
+        "clubId": 584,
+        "minutes": 96,
+        "started": true,
+        "played": true,
+        "in_squad": true,
+        "from": 1,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
+      },
+      {
         "matchId": 16381,
         "clubId": 584,
         "minutes": 33,
@@ -125501,11 +126384,11 @@
   "25087": {
     "id": 25087,
     "total": {
-      "matchesInSquad": 15,
-      "matchesPlayed": 14,
-      "matchesStarted": 6,
+      "matchesInSquad": 16,
+      "matchesPlayed": 15,
+      "matchesStarted": 7,
       "matchesSubIn": 8,
-      "minutesPlayed": 728,
+      "minutesPlayed": 824,
       "captainMatches": 0,
       "goals": 0,
       "penaltyGoals": 0,
@@ -125515,9 +126398,9 @@
       "yellowCards": 1,
       "redCards": 0,
       "secondYellowCards": 0,
-      "shots": 11,
+      "shots": 13,
       "shotsOnTarget": 3,
-      "fouls": 14,
+      "fouls": 15,
       "corners": 0,
       "offsides": 0,
       "gkMatches": 0,
@@ -125526,11 +126409,11 @@
     },
     "clubs": {
       "584": {
-        "matchesInSquad": 15,
-        "matchesPlayed": 14,
-        "matchesStarted": 6,
+        "matchesInSquad": 16,
+        "matchesPlayed": 15,
+        "matchesStarted": 7,
         "matchesSubIn": 8,
-        "minutesPlayed": 728,
+        "minutesPlayed": 824,
         "captainMatches": 0,
         "goals": 0,
         "penaltyGoals": 0,
@@ -125540,16 +126423,16 @@
         "yellowCards": 1,
         "redCards": 0,
         "secondYellowCards": 0,
-        "shots": 11,
+        "shots": 13,
         "shotsOnTarget": 3,
-        "fouls": 14,
+        "fouls": 15,
         "corners": 0,
         "offsides": 0,
         "gkMatches": 0,
         "gkConceded": 0,
         "cleanSheets": 0,
         "from": "2026-07-26",
-        "to": "2026-11-22"
+        "to": "2026-11-29"
       }
     },
     "matches": [
@@ -125811,6 +126694,26 @@
         "goals": 0,
         "assists": 0,
         "yellowCards": 1,
+        "redCards": 0
+      },
+      {
+        "matchId": 16355,
+        "clubId": 584,
+        "minutes": 96,
+        "started": true,
+        "played": true,
+        "in_squad": true,
+        "from": 1,
+        "to": 96,
+        "date": "2026-11-29UTC15:15:00",
+        "tour": "Тур 16",
+        "homeId": 11,
+        "awayId": 584,
+        "goalH": 1,
+        "goalA": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
         "redCards": 0
       },
       {

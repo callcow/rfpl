@@ -68,22 +68,22 @@
   {
     "clubId": 584,
     "club": "Краснодар",
-    "played": 15,
+    "played": 16,
     "won": 7,
-    "drawn": 6,
+    "drawn": 7,
     "lost": 2,
-    "goalsFor": 26,
-    "goalsAgainst": 19,
-    "points": 27,
-    "maxPoints": 45,
+    "goalsFor": 27,
+    "goalsAgainst": 20,
+    "points": 28,
+    "maxPoints": 48,
     "position": 4,
     "goalDiff": 7,
-    "pointsPercent": 60.0,
+    "pointsPercent": 58.3,
     "form": [
-      "d",
       "d",
       "l",
       "w",
+      "d",
       "d"
     ]
   },
@@ -156,23 +156,23 @@
   {
     "clubId": 11,
     "club": "Ростов",
-    "played": 15,
+    "played": 16,
     "won": 6,
-    "drawn": 4,
+    "drawn": 5,
     "lost": 5,
-    "goalsFor": 21,
-    "goalsAgainst": 19,
-    "points": 22,
-    "maxPoints": 45,
+    "goalsFor": 22,
+    "goalsAgainst": 20,
+    "points": 23,
+    "maxPoints": 48,
     "position": 8,
     "goalDiff": 2,
-    "pointsPercent": 48.9,
+    "pointsPercent": 47.9,
     "form": [
-      "d",
       "w",
       "w",
       "d",
-      "w"
+      "w",
+      "d"
     ]
   },
   {
