@@ -1170,9 +1170,9 @@
       "deleted": null
     },
     {
-      "id": 67580,
+      "id": 67581,
       "type": "EventAdded",
-      "action": "Goal",
+      "action": "Offside",
       "time": 59,
       "extra": null,
       "player1": {
@@ -1187,6 +1187,32 @@
       },
       "player2": null,
       "club": 504,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67582,
+      "type": "EventAdded",
+      "action": "ShotOnTarget",
+      "time": 60,
+      "extra": null,
+      "player1": {
+        "id": 25691,
+        "name": "Иван",
+        "lastname": "Тимошенко",
+        "nickname": "",
+        "keyword": "Timoshenko-Ivan",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 808,
       "gameStateNumber": null,
       "periodNumber": 2,
       "timeSlot": "SecondHalf",
