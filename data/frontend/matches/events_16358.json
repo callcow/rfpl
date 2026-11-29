@@ -917,6 +917,28 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 169,
+      "type": "Photo",
+      "action": null,
+      "time": null,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": null,
+      "gameStateNumber": null,
+      "periodNumber": null,
+      "timeSlot": "HalfTime",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": {
+        "id": 169,
+        "title": "",
+        "description": "",
+        "author": "«Локомотив»"
+      },
+      "deleted": null
     }
   ]
 }
