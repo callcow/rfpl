@@ -175,5 +175,12 @@
     "lastname": "Биджиев",
     "citizenship": null,
     "club": null
+  },
+  "5703": {
+    "id": 5703,
+    "name": "Сергей",
+    "lastname": "Овчинников",
+    "citizenship": null,
+    "club": null
   }
 }
