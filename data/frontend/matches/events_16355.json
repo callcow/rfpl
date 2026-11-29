@@ -1123,6 +1123,28 @@
       "deleted": null
     },
     {
+      "id": 163,
+      "type": "Photo",
+      "action": null,
+      "time": null,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": null,
+      "gameStateNumber": null,
+      "periodNumber": null,
+      "timeSlot": "HalfTime",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": {
+        "id": 163,
+        "title": "",
+        "description": "",
+        "author": "«Ростов»"
+      },
+      "deleted": null
+    },
+    {
       "id": 67660,
       "type": "GamePeriodOpen",
       "action": null,
@@ -1154,6 +1176,58 @@
         "amplua": 1,
         "public_lastname": null,
         "public_name": null
+      },
+      "player2": null,
+      "club": 584,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67662,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 48,
+      "extra": null,
+      "player1": {
+        "id": 25381,
+        "name": "Роналдо Сезар",
+        "lastname": "Соарес дос Сантос",
+        "nickname": "Роналдо",
+        "keyword": "Soaresh-dos-Santos-Ronaldo-Sesar",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 11,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67663,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 49,
+      "extra": null,
+      "player1": {
+        "id": 26099,
+        "name": "Кристиан Роберто",
+        "lastname": "Алвес Кардозо",
+        "nickname": "Кристиан",
+        "keyword": "Christian",
+        "amplua": 2,
+        "public_lastname": "",
+        "public_name": ""
       },
       "player2": null,
       "club": 584,
