@@ -498,6 +498,66 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67633,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 20,
+      "extra": null,
+      "player1": {
+        "id": 21519,
+        "name": "Даниил",
+        "lastname": "Уткин",
+        "nickname": "",
+        "keyword": "Utkin-Daniil",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 584,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67634,
+      "type": "EventAdded",
+      "action": "Corner",
+      "time": 20,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": 584,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67635,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 21,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": 584,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
