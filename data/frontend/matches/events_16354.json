@@ -415,6 +415,66 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67725,
+      "type": "EventAdded",
+      "action": "ShotOnTarget",
+      "time": 25,
+      "extra": null,
+      "player1": {
+        "id": 23295,
+        "name": "Юрий",
+        "lastname": "Горшков",
+        "nickname": "",
+        "keyword": "Gorshkov-Yuriy",
+        "amplua": 1,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 10,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67726,
+      "type": "EventAdded",
+      "action": "Corner",
+      "time": 25,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": 10,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67727,
+      "type": "EventAdded",
+      "action": "Corner",
+      "time": 25,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": 10,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
