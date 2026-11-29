@@ -493,6 +493,66 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67550,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 23,
+      "extra": null,
+      "player1": {
+        "id": 26049,
+        "name": "Дамиан Ариэль",
+        "lastname": "Пуэбла",
+        "nickname": "",
+        "keyword": "Puebla-Damian-Ariel",
+        "amplua": 2,
+        "public_lastname": "Пуэбла",
+        "public_name": "Дамиан"
+      },
+      "player2": null,
+      "club": 504,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67551,
+      "type": "EventAdded",
+      "action": "Corner",
+      "time": 24,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": 504,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67552,
+      "type": "EventAdded",
+      "action": "Corner",
+      "time": 24,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": 504,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
