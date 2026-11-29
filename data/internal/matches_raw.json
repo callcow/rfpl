@@ -3045,12 +3045,12 @@
         "id": 16357,
         "clubH": 504,
         "clubA": 808,
-        "goalH": null,
-        "goalA": null,
+        "goalH": 0,
+        "goalA": 0,
         "date": "2026-11-29UTC13:00:00",
         "matchDateStatus": true,
-        "status": 0,
-        "dateStartStatus": "-0001-11-30UTC00:00:00",
+        "status": 1,
+        "dateStartStatus": "2026-11-29UTC13:04:06",
         "city": "Оренбург",
         "stadium": "«Газовик»",
         "broadcastLink": "https://video.matchtv.ru/iframe/feed/start/na_4b3c344d8ec22dec7e8827ed91b81252_hd/17_1043275/08376df57b75abe62736de097d8a2c3b/4951379983?type_id=6&sr=13&width=100%25&height=100%25&disable_share=1",
@@ -3068,8 +3068,8 @@
         "tvChannel2": 0,
         "countVideos": null,
         "winlineMatchTour": false,
-        "fairplayClub1": null,
-        "fairplayClub2": null
+        "fairplayClub1": 0,
+        "fairplayClub2": 0
       },
       {
         "id": 16358,
