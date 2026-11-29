@@ -469,6 +469,23 @@
       "deleted": null
     },
     {
+      "id": 67551,
+      "type": "EventAdded",
+      "action": "Corner",
+      "time": 23,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": 504,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
       "id": 67550,
       "type": "EventAdded",
       "action": "Shot",
@@ -484,23 +501,6 @@
         "public_lastname": "",
         "public_name": ""
       },
-      "player2": null,
-      "club": 504,
-      "gameStateNumber": null,
-      "periodNumber": 1,
-      "timeSlot": "FirstHalf",
-      "isPenaltyRealized": null,
-      "varCode": null,
-      "photo": null,
-      "deleted": null
-    },
-    {
-      "id": 67551,
-      "type": "EventAdded",
-      "action": "Corner",
-      "time": 24,
-      "extra": null,
-      "player1": null,
       "player2": null,
       "club": 504,
       "gameStateNumber": null,
@@ -820,6 +820,28 @@
       "isPenaltyRealized": null,
       "varCode": null,
       "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 160,
+      "type": "Photo",
+      "action": null,
+      "time": null,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": null,
+      "gameStateNumber": null,
+      "periodNumber": null,
+      "timeSlot": "HalfTime",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": {
+        "id": 160,
+        "title": "",
+        "description": "",
+        "author": "«Оренбург»"
+      },
       "deleted": null
     }
   ]
