@@ -1603,6 +1603,41 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67598,
+      "type": "EventAdded",
+      "action": "Goal",
+      "time": 85,
+      "extra": null,
+      "player1": {
+        "id": 22694,
+        "name": "Герман",
+        "lastname": "Онугха",
+        "nickname": "",
+        "keyword": "Onugha-German",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": {
+        "id": 26175,
+        "name": "Игор",
+        "lastname": "Силва де Алмейда",
+        "nickname": "Игор Силва",
+        "keyword": "Igor-Silva",
+        "amplua": 1,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "club": 808,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
