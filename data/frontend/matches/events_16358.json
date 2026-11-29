@@ -1199,6 +1199,58 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67845,
+      "type": "EventAdded",
+      "action": "ShotOnTarget",
+      "time": 55,
+      "extra": null,
+      "player1": {
+        "id": 16532,
+        "name": "Далер",
+        "lastname": "Кузяев",
+        "nickname": "",
+        "keyword": "Kuzyaev-Daler",
+        "amplua": 2,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 125,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67846,
+      "type": "EventAdded",
+      "action": "Offside",
+      "time": 55,
+      "extra": null,
+      "player1": {
+        "id": 25995,
+        "name": "Валдемиру Пинту",
+        "lastname": "Домингуш",
+        "nickname": "Миро",
+        "keyword": "Miro",
+        "amplua": 3,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 125,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
