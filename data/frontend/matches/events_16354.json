@@ -865,6 +865,49 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67743,
+      "type": "EventAdded",
+      "action": "ShotOnTarget",
+      "time": 44,
+      "extra": null,
+      "player1": {
+        "id": 25847,
+        "name": "Хуан Хосе",
+        "lastname": "Касерес",
+        "nickname": "",
+        "keyword": "Caceres-Juan-Jose",
+        "amplua": 1,
+        "public_lastname": "Касерес",
+        "public_name": "Хуан"
+      },
+      "player2": null,
+      "club": 7,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67744,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 44,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": 10,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
