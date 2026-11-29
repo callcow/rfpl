@@ -1624,6 +1624,32 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67776,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 79,
+      "extra": null,
+      "player1": {
+        "id": 23636,
+        "name": "Леон",
+        "lastname": "Зайдензаль",
+        "nickname": "",
+        "keyword": "Zaydenzal-Leon",
+        "amplua": 1,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 7,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
