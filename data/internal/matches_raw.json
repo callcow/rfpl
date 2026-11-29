@@ -3057,12 +3057,12 @@
         "id": 16358,
         "clubH": 5,
         "clubA": 125,
-        "goalH": null,
-        "goalA": null,
+        "goalH": 0,
+        "goalA": 0,
         "date": "2026-11-29UTC19:45:00",
         "matchDateStatus": true,
-        "status": 0,
-        "dateStartStatus": "-0001-11-30UTC00:00:00",
+        "status": 1,
+        "dateStartStatus": "2026-11-29UTC19:48:07",
         "city": "Москва",
         "stadium": "«РЖД Арена»",
         "broadcastLink": "https://video.matchtv.ru/iframe/feed/start/na_d64257b77536a06e01d25468c85efe9d_hd/17_1043312/cc7b03b0d2e1b08d031215715b5352fc/4951379954?type_id=6&sr=13&width=100%25&height=100%25&disable_share=1",
@@ -3080,8 +3080,8 @@
         "tvChannel2": 0,
         "countVideos": null,
         "winlineMatchTour": false,
-        "fairplayClub1": null,
-        "fairplayClub2": null
+        "fairplayClub1": 0,
+        "fairplayClub2": 0
       },
       {
         "id": 16359,
