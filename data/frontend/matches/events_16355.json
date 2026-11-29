@@ -17,6 +17,32 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67615,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 2,
+      "extra": null,
+      "player1": {
+        "id": 25288,
+        "name": "Лукас Рене",
+        "lastname": "Оласа Катрофе",
+        "nickname": "",
+        "keyword": "Olasa-Katrofe-Lukas-Rene",
+        "amplua": 1,
+        "public_lastname": "Оласа",
+        "public_name": "Лукас"
+      },
+      "player2": null,
+      "club": 584,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
