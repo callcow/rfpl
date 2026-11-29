@@ -433,7 +433,7 @@
     {
       "id": 67630,
       "type": "EventAdded",
-      "action": "Shot",
+      "action": "ShotOnTarget",
       "time": 19,
       "extra": null,
       "player1": {
@@ -584,6 +584,49 @@
         "public_lastname": "",
         "public_name": ""
       },
+      "player2": null,
+      "club": 584,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67637,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 24,
+      "extra": null,
+      "player1": {
+        "id": 24700,
+        "name": "Олакунле Джуниор",
+        "lastname": "Олусегун",
+        "nickname": "",
+        "keyword": "Olusegun-Olakunle-Dzhunior",
+        "amplua": 3,
+        "public_lastname": "Олусегун",
+        "public_name": "Олакунле"
+      },
+      "player2": null,
+      "club": 11,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67638,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 24,
+      "extra": null,
+      "player1": null,
       "player2": null,
       "club": 584,
       "gameStateNumber": null,
