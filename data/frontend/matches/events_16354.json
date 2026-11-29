@@ -1079,6 +1079,32 @@
       "deleted": null
     },
     {
+      "id": 67757,
+      "type": "EventAdded",
+      "action": "YellowCard",
+      "time": 51,
+      "extra": null,
+      "player1": {
+        "id": 25847,
+        "name": "Хуан Хосе",
+        "lastname": "Касерес",
+        "nickname": "",
+        "keyword": "Caceres-Juan-Jose",
+        "amplua": 1,
+        "public_lastname": "Касерес",
+        "public_name": "Хуан"
+      },
+      "player2": null,
+      "club": 7,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
       "id": 67753,
       "type": "EventAdded",
       "action": "Foul",
@@ -1133,7 +1159,7 @@
     {
       "id": 67756,
       "type": "EventAdded",
-      "action": "RedCard",
+      "action": "RedYellowCard",
       "time": 58,
       "extra": null,
       "player1": {
