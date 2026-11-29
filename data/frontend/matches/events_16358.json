@@ -2004,6 +2004,32 @@
       "deleted": null
     },
     {
+      "id": 67883,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 86,
+      "extra": null,
+      "player1": {
+        "id": 25995,
+        "name": "Валдемиру Пинту",
+        "lastname": "Домингуш",
+        "nickname": "Миро",
+        "keyword": "Miro",
+        "amplua": 3,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 125,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
       "id": 67874,
       "type": "EventAdded",
       "action": "Corner",
