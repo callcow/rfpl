@@ -598,6 +598,32 @@
       "deleted": null
     },
     {
+      "id": 67567,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 38,
+      "extra": null,
+      "player1": {
+        "id": 25981,
+        "name": "Эмил Иванов",
+        "lastname": "Ценов",
+        "nickname": "",
+        "keyword": "Tsenov-Emil-Ivanov",
+        "amplua": 1,
+        "public_lastname": "Ценов",
+        "public_name": "Эмил"
+      },
+      "player2": null,
+      "club": 504,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
       "id": 67558,
       "type": "EventAdded",
       "action": "Foul",
@@ -764,32 +790,6 @@
         "amplua": 2,
         "public_lastname": "Пуэбла",
         "public_name": "Дамиан"
-      },
-      "player2": null,
-      "club": 504,
-      "gameStateNumber": null,
-      "periodNumber": 1,
-      "timeSlot": "FirstHalf",
-      "isPenaltyRealized": null,
-      "varCode": null,
-      "photo": null,
-      "deleted": null
-    },
-    {
-      "id": 67566,
-      "type": "EventAdded",
-      "action": "Foul",
-      "time": 45,
-      "extra": 1,
-      "player1": {
-        "id": 24076,
-        "name": "Егор",
-        "lastname": "Назаренко",
-        "nickname": "",
-        "keyword": "Nazarenko-Egor",
-        "amplua": 2,
-        "public_lastname": "",
-        "public_name": ""
       },
       "player2": null,
       "club": 504,
