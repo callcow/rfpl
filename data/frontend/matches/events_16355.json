@@ -1,5 +1,376 @@
 {
-  "protocol": [],
+  "protocol": [
+    {
+      "id": 105034,
+      "type": 3,
+      "time": 8,
+      "extra": null,
+      "player1": {
+        "id": 25382,
+        "name": "Умар",
+        "lastname": "Сако",
+        "nickname": "",
+        "keyword": "Sako-Umar",
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 11,
+      "text": null,
+      "htmlCustomEvent": null,
+      "secondYellow": null,
+      "situation": null,
+      "ignore": false
+    },
+    {
+      "id": 105035,
+      "type": 3,
+      "time": 37,
+      "extra": null,
+      "player1": {
+        "id": 17789,
+        "name": "Дмитрий",
+        "lastname": "Воробьёв",
+        "nickname": "",
+        "keyword": "Vorobev-Dmitriy",
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 584,
+      "text": null,
+      "htmlCustomEvent": null,
+      "secondYellow": null,
+      "situation": null,
+      "ignore": false
+    },
+    {
+      "id": 105036,
+      "type": 3,
+      "time": 39,
+      "extra": null,
+      "player1": {
+        "id": 16820,
+        "name": "Дмитрий",
+        "lastname": "Чистяков",
+        "nickname": "",
+        "keyword": "Chistyakov-Dmitrii",
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 11,
+      "text": null,
+      "htmlCustomEvent": null,
+      "secondYellow": null,
+      "situation": null,
+      "ignore": false
+    },
+    {
+      "id": 105037,
+      "type": 3,
+      "time": 45,
+      "extra": null,
+      "player1": {
+        "id": 22666,
+        "name": "Тимур",
+        "lastname": "Сулейманов",
+        "nickname": "",
+        "keyword": "Suleymanov-Timur-Igramutdinovich",
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 11,
+      "text": null,
+      "htmlCustomEvent": null,
+      "secondYellow": null,
+      "situation": null,
+      "ignore": false
+    },
+    {
+      "id": 105038,
+      "type": 3,
+      "time": 45,
+      "extra": null,
+      "player1": {
+        "id": 26099,
+        "name": "Кристиан Роберто",
+        "lastname": "Алвес Кардозо",
+        "nickname": "Кристиан",
+        "keyword": "Christian",
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 584,
+      "text": null,
+      "htmlCustomEvent": null,
+      "secondYellow": null,
+      "situation": null,
+      "ignore": false
+    },
+    {
+      "id": 105042,
+      "type": 2,
+      "time": 55,
+      "extra": null,
+      "player1": {
+        "id": 17789,
+        "name": "Дмитрий",
+        "lastname": "Воробьёв",
+        "nickname": "",
+        "keyword": "Vorobev-Dmitriy",
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": {
+        "id": 21945,
+        "name": "Александр",
+        "lastname": "Черников",
+        "nickname": "",
+        "keyword": "Chernikov-Aleksandr-Evgenevich",
+        "public_lastname": null,
+        "public_name": null
+      },
+      "club": 584,
+      "text": null,
+      "htmlCustomEvent": null,
+      "secondYellow": null,
+      "situation": null,
+      "ignore": false
+    },
+    {
+      "id": 105043,
+      "type": 2,
+      "time": 55,
+      "extra": null,
+      "player1": {
+        "id": 22612,
+        "name": "Илья",
+        "lastname": "Вахания",
+        "nickname": "",
+        "keyword": "Vahaniya-Ilya",
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": {
+        "id": 22971,
+        "name": "Валентин",
+        "lastname": "Пальцев",
+        "nickname": "",
+        "keyword": "Palcev-Valentin",
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "club": 584,
+      "text": null,
+      "htmlCustomEvent": null,
+      "secondYellow": null,
+      "situation": null,
+      "ignore": false
+    },
+    {
+      "id": 105044,
+      "type": 2,
+      "time": 55,
+      "extra": null,
+      "player1": {
+        "id": 21519,
+        "name": "Даниил",
+        "lastname": "Уткин",
+        "nickname": "",
+        "keyword": "Utkin-Daniil",
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": {
+        "id": 9921,
+        "name": "Магомед",
+        "lastname": "Оздоев",
+        "nickname": "",
+        "keyword": "Ozdoev-Magomed",
+        "public_lastname": null,
+        "public_name": null
+      },
+      "club": 584,
+      "text": null,
+      "htmlCustomEvent": null,
+      "secondYellow": null,
+      "situation": null,
+      "ignore": false
+    },
+    {
+      "id": 105032,
+      "type": 1,
+      "time": 62,
+      "extra": null,
+      "player1": {
+        "id": 24700,
+        "name": "Олакунле Джуниор",
+        "lastname": "Олусегун",
+        "nickname": "",
+        "keyword": "Olusegun-Olakunle-Dzhunior",
+        "public_lastname": "Олусегун",
+        "public_name": "Олакунле"
+      },
+      "player2": null,
+      "club": 11,
+      "text": null,
+      "htmlCustomEvent": null,
+      "secondYellow": null,
+      "situation": null,
+      "ignore": null
+    },
+    {
+      "id": 105045,
+      "type": 2,
+      "time": 70,
+      "extra": null,
+      "player1": {
+        "id": 22666,
+        "name": "Тимур",
+        "lastname": "Сулейманов",
+        "nickname": "",
+        "keyword": "Suleymanov-Timur-Igramutdinovich",
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": {
+        "id": 23077,
+        "name": "Иван",
+        "lastname": "Комаров",
+        "nickname": "",
+        "keyword": "Komarov-Ivan",
+        "public_lastname": null,
+        "public_name": null
+      },
+      "club": 11,
+      "text": null,
+      "htmlCustomEvent": null,
+      "secondYellow": null,
+      "situation": null,
+      "ignore": false
+    },
+    {
+      "id": 105033,
+      "type": 10,
+      "time": 71,
+      "extra": null,
+      "player1": {
+        "id": 25288,
+        "name": "Лукас Рене",
+        "lastname": "Оласа Катрофе",
+        "nickname": "",
+        "keyword": "Olasa-Katrofe-Lukas-Rene",
+        "public_lastname": "Оласа",
+        "public_name": "Лукас"
+      },
+      "player2": null,
+      "club": 584,
+      "text": null,
+      "htmlCustomEvent": null,
+      "secondYellow": null,
+      "situation": null,
+      "ignore": null
+    },
+    {
+      "id": 105046,
+      "type": 2,
+      "time": 79,
+      "extra": null,
+      "player1": {
+        "id": 26099,
+        "name": "Кристиан Роберто",
+        "lastname": "Алвес Кардозо",
+        "nickname": "Кристиан",
+        "keyword": "Christian",
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": {
+        "id": 11062,
+        "name": "Сергей",
+        "lastname": "Петров",
+        "nickname": "",
+        "keyword": "Petrov-Sergey",
+        "public_lastname": null,
+        "public_name": null
+      },
+      "club": 584,
+      "text": null,
+      "htmlCustomEvent": null,
+      "secondYellow": null,
+      "situation": null,
+      "ignore": false
+    },
+    {
+      "id": 105039,
+      "type": 3,
+      "time": 80,
+      "extra": null,
+      "player1": {
+        "id": 22597,
+        "name": "Данила",
+        "lastname": "Прохин",
+        "nickname": "",
+        "keyword": "Prohin-Danila",
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 11,
+      "text": null,
+      "htmlCustomEvent": null,
+      "secondYellow": null,
+      "situation": null,
+      "ignore": false
+    },
+    {
+      "id": 105040,
+      "type": 3,
+      "time": 84,
+      "extra": null,
+      "player1": {
+        "id": 24266,
+        "name": "Виктор",
+        "lastname": "Мелёхин",
+        "nickname": null,
+        "keyword": "Melehin-Viktor",
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 11,
+      "text": null,
+      "htmlCustomEvent": null,
+      "secondYellow": null,
+      "situation": null,
+      "ignore": false
+    },
+    {
+      "id": 105041,
+      "type": 3,
+      "time": 90,
+      "extra": 1,
+      "player1": {
+        "id": 25288,
+        "name": "Лукас Рене",
+        "lastname": "Оласа Катрофе",
+        "nickname": "",
+        "keyword": "Olasa-Katrofe-Lukas-Rene",
+        "public_lastname": "Оласа",
+        "public_name": "Лукас"
+      },
+      "player2": null,
+      "club": 584,
+      "text": null,
+      "htmlCustomEvent": null,
+      "secondYellow": null,
+      "situation": null,
+      "ignore": false
+    }
+  ],
   "broadcast": [
     {
       "id": 162,
@@ -1605,6 +1976,28 @@
       "deleted": null
     },
     {
+      "id": 164,
+      "type": "Photo",
+      "action": null,
+      "time": 62,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": null,
+      "gameStateNumber": null,
+      "periodNumber": null,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": {
+        "id": 164,
+        "title": "",
+        "description": "",
+        "author": "«Ростов»"
+      },
+      "deleted": null
+    },
+    {
       "id": 67678,
       "type": "EventAdded",
       "action": "Foul",
@@ -1741,6 +2134,28 @@
       "isPenaltyRealized": true,
       "varCode": null,
       "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 165,
+      "type": "Photo",
+      "action": null,
+      "time": 71,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": null,
+      "gameStateNumber": null,
+      "periodNumber": null,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": {
+        "id": 165,
+        "title": "",
+        "description": "",
+        "author": "Андрей Шрамко / «Краснодар»"
+      },
       "deleted": null
     },
     {
