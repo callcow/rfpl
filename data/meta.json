@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T17:56:54.250712+00:00",
+  "last_updated": "2026-11-29T17:57:58.102066+00:00",
   "import_status": {
     "api_ok": true,
     "from_archive": [],
@@ -10,10 +10,10 @@
       "Матч 16356: нет ['winline', 'ticketsLink', 'broadcastLink']",
       "Матч 16357: нет ['winline', 'ticketsLink', 'broadcastLink']",
       "Матч 16358: нет ['winline', 'ticketsLink', 'broadcastLink']",
-      "Матч 16359: нет ['winline', 'ticketsLink', 'broadcastLink']",
+      "Матч 16359: getFullDataMatch не ответил",
       "Матч 16360: нет ['winline', 'ticketsLink', 'broadcastLink']",
       "Матч 16361: нет ['winline', 'ticketsLink', 'broadcastLink']",
-      "Матч 16361: составы пустые (clubH: 0, clubA: 0)"
+      "Матч 16361: getLineups не ответил"
     ],
     "current_season": "Сезон 2026/27"
   }
