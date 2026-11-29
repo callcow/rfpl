@@ -57,15 +57,15 @@
     {
       "id": 16358,
       "date": "2026-11-29UTC19:45:00",
-      "status": 3,
+      "status": 4,
       "clubH": 5,
       "clubA": 125,
       "goalH": 2,
       "goalA": 1,
       "city": "Москва",
       "stadium": "«РЖД Арена»",
-      "wid": 17123950,
-      "stream": "aHR0cHM6Ly9ibC52aWRlby5tYXRjaHR2LnJ1L21lZGlhL3BsYXlsaXN0L2ZyZWVfZDY0MjU3Yjc3NTM2YTA2ZTAxZDI1NDY4Yzg1ZWZlOWQvMTdfMTA0MzMxMi8xMDgwcDUwZnBzLzgyOWQ3YWEyOGQzYTFkMjc2NDcwMmUxMGJmNDU0MWZjLzQ5NTE2NTA2MDIubTN1OD90eXBlX2lkPTYmc3I9MjYmd2lkdGg9MTAwJTI1JmhlaWdodD0xMDAlMjUmZGlzYWJsZV9zaGFyZT0xJmxpdmU9MTUmb2w9MSZib29rbWFrZXI9MSZzPTFlMDgwZDdjN2E2ZDkxOTlhNDNlMWI2ZDIwNjIzYTBh"
+      "wid": null,
+      "stream": null
     },
     {
       "id": 16359,
