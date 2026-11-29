@@ -1516,6 +1516,32 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67856,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 69,
+      "extra": null,
+      "player1": {
+        "id": 25670,
+        "name": "Абдулпаша",
+        "lastname": "Джабраилов",
+        "nickname": "",
+        "keyword": "Dzhabrailov-Abdulpasha",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 125,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
