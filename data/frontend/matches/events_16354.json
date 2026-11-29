@@ -1650,6 +1650,84 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67777,
+      "type": "EventAdded",
+      "action": "ShotOnTarget",
+      "time": 81,
+      "extra": null,
+      "player1": {
+        "id": 17502,
+        "name": "Даниил",
+        "lastname": "Фомин",
+        "nickname": "",
+        "keyword": "Fomin-Daniil",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 7,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67778,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 84,
+      "extra": null,
+      "player1": {
+        "id": 23293,
+        "name": "Максим",
+        "lastname": "Витюгов",
+        "nickname": null,
+        "keyword": "Vityugov-Maksim",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 10,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67779,
+      "type": "EventAdded",
+      "action": "YellowCard",
+      "time": 84,
+      "extra": null,
+      "player1": {
+        "id": 23293,
+        "name": "Максим",
+        "lastname": "Витюгов",
+        "nickname": null,
+        "keyword": "Vityugov-Maksim",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 10,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
