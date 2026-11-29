@@ -817,7 +817,7 @@
     {
       "id": 67741,
       "type": "EventAdded",
-      "action": "Shot",
+      "action": "ShotOnTarget",
       "time": 40,
       "extra": null,
       "player1": {
