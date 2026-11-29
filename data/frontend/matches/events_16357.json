@@ -1377,6 +1377,32 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67588,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 72,
+      "extra": null,
+      "player1": {
+        "id": 25181,
+        "name": "Гедеон",
+        "lastname": "Гузина",
+        "nickname": "",
+        "keyword": "Guzina-Gedeon",
+        "amplua": 3,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 504,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
