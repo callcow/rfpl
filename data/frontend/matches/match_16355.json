@@ -70,10 +70,9 @@
   "comments": "",
   "weather": "-1.3°C, Пасмурно",
   "documents": {
-    "protocol": null,
     "report": null,
     "preview": null
   },
-  "protocol": false,
+  "protocol": true,
   "countVideos": null
 }
