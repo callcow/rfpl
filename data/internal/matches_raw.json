@@ -2985,7 +2985,7 @@
         "countVideos": null,
         "winlineMatchTour": false,
         "fairplayClub1": 2,
-        "fairplayClub2": 3
+        "fairplayClub2": 4
       },
       {
         "id": 16355,
@@ -3075,9 +3075,9 @@
         "videoReviewLink": "",
         "ticketsLink": "https://www.fclm.ru/tickets/",
         "winline": {
-          "outcome1": 2.22,
-          "outcome2": 3.4,
-          "outcome3": 3.3,
+          "outcome1": 2.16,
+          "outcome2": 3.45,
+          "outcome3": 3.35,
           "link": "https://winline.ru/plus/17123950",
           "erid": "2W5zFG6HpdG"
         },
