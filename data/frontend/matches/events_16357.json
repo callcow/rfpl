@@ -1029,6 +1029,84 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67575,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 51,
+      "extra": null,
+      "player1": {
+        "id": 26103,
+        "name": "Икер",
+        "lastname": "Посо Ла Роса",
+        "nickname": "",
+        "keyword": "Pozo-La-Rosa-Iker",
+        "amplua": 2,
+        "public_lastname": "Посо",
+        "public_name": "Икер"
+      },
+      "player2": null,
+      "club": 808,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67576,
+      "type": "EventAdded",
+      "action": "YellowCard",
+      "time": 51,
+      "extra": null,
+      "player1": {
+        "id": 26103,
+        "name": "Икер",
+        "lastname": "Посо Ла Роса",
+        "nickname": "",
+        "keyword": "Pozo-La-Rosa-Iker",
+        "amplua": 2,
+        "public_lastname": "Посо",
+        "public_name": "Икер"
+      },
+      "player2": null,
+      "club": 808,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67577,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 53,
+      "extra": null,
+      "player1": {
+        "id": 26169,
+        "name": "Дейвер",
+        "lastname": "Мачадо Мена",
+        "nickname": "",
+        "keyword": "Machado-Mena-Deiver",
+        "amplua": 1,
+        "public_lastname": "Мачадо",
+        "public_name": "Дейвер"
+      },
+      "player2": null,
+      "club": 808,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
