@@ -1438,6 +1438,58 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67590,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 74,
+      "extra": null,
+      "player1": {
+        "id": 25981,
+        "name": "Эмил Иванов",
+        "lastname": "Ценов",
+        "nickname": "",
+        "keyword": "Tsenov-Emil-Ivanov",
+        "amplua": 1,
+        "public_lastname": "Ценов",
+        "public_name": "Эмил"
+      },
+      "player2": null,
+      "club": 504,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67591,
+      "type": "EventAdded",
+      "action": "Offside",
+      "time": 74,
+      "extra": null,
+      "player1": {
+        "id": 24076,
+        "name": "Егор",
+        "lastname": "Назаренко",
+        "nickname": "",
+        "keyword": "Nazarenko-Egor",
+        "amplua": 2,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 504,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
