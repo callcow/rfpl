@@ -596,6 +596,84 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67556,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 36,
+      "extra": null,
+      "player1": {
+        "id": 26103,
+        "name": "Икер",
+        "lastname": "Посо Ла Роса",
+        "nickname": "",
+        "keyword": "Pozo-La-Rosa-Iker",
+        "amplua": 2,
+        "public_lastname": "Посо",
+        "public_name": "Икер"
+      },
+      "player2": null,
+      "club": 808,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67557,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 38,
+      "extra": null,
+      "player1": {
+        "id": 25981,
+        "name": "Эмил Иванов",
+        "lastname": "Ценов",
+        "nickname": "",
+        "keyword": "Tsenov-Emil-Ivanov",
+        "amplua": 1,
+        "public_lastname": "Ценов",
+        "public_name": "Эмил"
+      },
+      "player2": null,
+      "club": 504,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67558,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 40,
+      "extra": null,
+      "player1": {
+        "id": 22541,
+        "name": "Андрей",
+        "lastname": "Егорычев",
+        "nickname": "",
+        "keyword": "Egorychev-Andrey",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 808,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
