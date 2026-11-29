@@ -249,7 +249,16 @@
       "action": "Foul",
       "time": 11,
       "extra": null,
-      "player1": null,
+      "player1": {
+        "id": 17502,
+        "name": "Даниил",
+        "lastname": "Фомин",
+        "nickname": "",
+        "keyword": "Fomin-Daniil",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
       "player2": null,
       "club": 7,
       "gameStateNumber": null,
