@@ -2969,7 +2969,7 @@
         "dateStartStatus": "2026-11-29UTC18:37:14",
         "city": "Самара",
         "stadium": "«Солидарность Самара Арена»",
-        "broadcastLink": "https://video.matchtv.ru/iframe/feed/start/na_dae25e04c8d9cefce432e41728b09809_hd/17_1043306/0d03adeadc8a8ad8eea6c2782b7c5ef3/4951379960?type_id=6&sr=13&width=100%25&height=100%25&disable_share=1",
+        "broadcastLink": "https://video.matchtv.ru/iframe/feed/start/na_dae25e04c8d9cefce432e41728b09809_hd/17_1043306/a78d8bce3f789fc1481aa32a4d2f0937/4951640409?type_id=6&sr=13&width=100%25&height=100%25&disable_share=1",
         "videoReviewLink": "",
         "ticketsLink": "https://pfcks.ru/tickets/",
         "winline": {
@@ -2984,7 +2984,7 @@
         "tvChannel2": 2,
         "countVideos": null,
         "winlineMatchTour": false,
-        "fairplayClub1": 0,
+        "fairplayClub1": 1,
         "fairplayClub2": 0
       },
       {
