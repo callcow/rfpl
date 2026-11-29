@@ -1655,6 +1655,67 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67680,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 70,
+      "extra": null,
+      "player1": {
+        "id": 25382,
+        "name": "Умар",
+        "lastname": "Сако",
+        "nickname": "",
+        "keyword": "Sako-Umar",
+        "amplua": 1,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 11,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67681,
+      "type": "EventAdded",
+      "action": "Substitution",
+      "time": 70,
+      "extra": null,
+      "player1": {
+        "id": 22666,
+        "name": "Тимур",
+        "lastname": "Сулейманов",
+        "nickname": "",
+        "keyword": "Suleymanov-Timur-Igramutdinovich",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": {
+        "id": 23077,
+        "name": "Иван",
+        "lastname": "Комаров",
+        "nickname": "",
+        "keyword": "Komarov-Ivan",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "club": 11,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
