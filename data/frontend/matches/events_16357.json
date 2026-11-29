@@ -674,6 +674,58 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67559,
+      "type": "EventAdded",
+      "action": "YellowCard",
+      "time": 40,
+      "extra": null,
+      "player1": {
+        "id": 22541,
+        "name": "Андрей",
+        "lastname": "Егорычев",
+        "nickname": "",
+        "keyword": "Egorychev-Andrey",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 808,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67560,
+      "type": "EventAdded",
+      "action": "AppointedPenalty",
+      "time": 41,
+      "extra": null,
+      "player1": {
+        "id": 25550,
+        "name": "Хорди Эдуардо",
+        "lastname": "Томпсон Давила",
+        "nickname": "",
+        "keyword": "Tompson-Davila-Dzhordi-Eduardo",
+        "amplua": 3,
+        "public_lastname": "Томпсон",
+        "public_name": "Хорди"
+      },
+      "player2": null,
+      "club": 504,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": true,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
