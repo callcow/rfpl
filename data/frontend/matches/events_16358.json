@@ -1542,6 +1542,49 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67857,
+      "type": "EventAdded",
+      "action": "Corner",
+      "time": 71,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": 5,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67858,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 72,
+      "extra": null,
+      "player1": {
+        "id": 25756,
+        "name": "Сесар Хасиб",
+        "lastname": "Монтес Кастро",
+        "nickname": "",
+        "keyword": "Montes-Kastro-Sesar-Hasib",
+        "amplua": 1,
+        "public_lastname": "Монтес",
+        "public_name": "Сесар"
+      },
+      "player2": null,
+      "club": 5,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
