@@ -2999,7 +2999,7 @@
         "dateStartStatus": "2026-11-29UTC15:18:50",
         "city": "Ростов-на-Дону",
         "stadium": "«Ростов Арена»",
-        "broadcastLink": "https://video.matchtv.ru/iframe/feed/start/na_1f98459c0987ef7269607c139f414961_hd/17_1043292/35ff0905af10188910f7319368501655/4951380040?type_id=6&sr=13&width=100%25&height=100%25&disable_share=1",
+        "broadcastLink": "https://video.matchtv.ru/iframe/feed/start/na_1f98459c0987ef7269607c139f414961_hd/17_1043292/3a71e8dfccc07961762772024053922e/4951630984?type_id=6&sr=13&width=100%25&height=100%25&disable_share=1",
         "videoReviewLink": "",
         "ticketsLink": "https://tickets.fc-rostov.ru/?utm_source=premierliga&utm_medium=button&utm_campaign=site&utm_content=clubpage",
         "winline": {
@@ -3014,8 +3014,8 @@
         "tvChannel2": 0,
         "countVideos": null,
         "winlineMatchTour": false,
-        "fairplayClub1": 2,
-        "fairplayClub2": 1
+        "fairplayClub1": 3,
+        "fairplayClub2": 2
       },
       {
         "id": 16356,
