@@ -1411,11 +1411,11 @@
       {
         "id": 16355,
         "date": "2026-11-29UTC15:15:00",
-        "status": 0,
+        "status": 1,
         "clubH": 11,
         "clubA": 584,
-        "goalH": null,
-        "goalA": null,
+        "goalH": 0,
+        "goalA": 0,
         "city": "Ростов-на-Дону",
         "stadium": "«Ростов Арена»"
       },
