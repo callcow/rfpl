@@ -571,6 +571,67 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67908,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 41,
+      "extra": null,
+      "player1": {
+        "id": 16238,
+        "name": "Равиль",
+        "lastname": "Нетфуллин",
+        "nickname": null,
+        "keyword": "Netfullin-Ravil",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 264,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67909,
+      "type": "EventAdded",
+      "action": "Substitution",
+      "time": 41,
+      "extra": null,
+      "player1": {
+        "id": 23060,
+        "name": "Наиль",
+        "lastname": "Умяров",
+        "nickname": "",
+        "keyword": "Umyarov-Nail",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": {
+        "id": 23306,
+        "name": "Данил",
+        "lastname": "Пруцев",
+        "nickname": null,
+        "keyword": "Prucev-Danil",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "club": 1,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
