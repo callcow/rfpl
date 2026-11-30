@@ -96,15 +96,15 @@
     {
       "id": 16361,
       "date": "2026-11-30UTC19:30:00",
-      "status": 0,
+      "status": 1,
       "clubH": 264,
       "clubA": 1,
-      "goalH": null,
-      "goalA": null,
+      "goalH": 0,
+      "goalA": 0,
       "city": "Воронеж",
       "stadium": "«Факел»",
       "wid": 17123951,
-      "stream": "aHR0cHM6Ly9ibC52aWRlby5tYXRjaHR2LnJ1L21lZGlhL3BsYXlsaXN0L2ZyZWVfZDU3NTBmNGM4MGM3MTcwODBlNjExZmM5YjMyMGFmNzMvMTdfMTA0NDE4My8xMDgwcDUwZnBzLzRjMGJlYzU1ZjkzNTc1YjRlNjViMDU5ZTk4ZGQ2NWZhLzQ5NTE3Mjg5MDIubTN1OD90eXBlX2lkPTYmc3I9MjYmd2lkdGg9MTAwJTI1JmhlaWdodD0xMDAlMjUmZGlzYWJsZV9zaGFyZT0xJmxpdmU9MTUmb2w9MSZib29rbWFrZXI9MSZzPWFhNTA5NWE3NTM3NWRjNjQyNzQ0N2FiODk0MWIwYjNm"
+      "stream": "aHR0cHM6Ly9ibC52aWRlby5tYXRjaHR2LnJ1L21lZGlhL3BsYXlsaXN0L2ZyZWVfZDU3NTBmNGM4MGM3MTcwODBlNjExZmM5YjMyMGFmNzMvMTdfMTA0NDE4My8xMDgwcDUwZnBzL2U0NTA1NDJmZDRjZjM5MzAwNTc2YWFjZmRiMGIwNTk1LzQ5NTE3Mjk4MDEubTN1OD90eXBlX2lkPTYmc3I9MjYmd2lkdGg9MTAwJTI1JmhlaWdodD0xMDAlMjUmZGlzYWJsZV9zaGFyZT0xJmxpdmU9MTUmb2w9MSZib29rbWFrZXI9MSZzPWJjOWE2ZDI2MTJlYjc3MDE1YWJlZDIxMWFjNTllYzcz"
     }
   ]
 }

@@ -1477,11 +1477,11 @@
       {
         "id": 16361,
         "date": "2026-11-30UTC19:30:00",
-        "status": 0,
+        "status": 1,
         "clubH": 264,
         "clubA": 1,
-        "goalH": null,
-        "goalA": null,
+        "goalH": 0,
+        "goalA": 0,
         "city": "Воронеж",
         "stadium": "«Факел»"
       }
