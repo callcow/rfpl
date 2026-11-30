@@ -1825,6 +1825,58 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67956,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 90,
+      "extra": null,
+      "player1": {
+        "id": 16586,
+        "name": "Игорь",
+        "lastname": "Юрганов",
+        "nickname": "",
+        "keyword": "Urganov-Igor",
+        "amplua": 1,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 264,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67957,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 90,
+      "extra": 2,
+      "player1": {
+        "id": 22653,
+        "name": "Максим",
+        "lastname": "Турищев",
+        "nickname": "",
+        "keyword": "Turischev-Maksim",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 264,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
