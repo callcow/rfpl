@@ -46,22 +46,22 @@
   {
     "clubId": 1,
     "club": "Спартак",
-    "played": 15,
+    "played": 16,
     "won": 9,
-    "drawn": 3,
+    "drawn": 4,
     "lost": 3,
     "goalsFor": 28,
     "goalsAgainst": 12,
-    "points": 30,
-    "maxPoints": 45,
+    "points": 31,
+    "maxPoints": 48,
     "position": 3,
     "goalDiff": 16,
-    "pointsPercent": 66.7,
+    "pointsPercent": 64.6,
     "form": [
-      "w",
       "l",
       "w",
       "w",
+      "d",
       "d"
     ]
   },
@@ -332,23 +332,23 @@
   {
     "clubId": 264,
     "club": "Факел",
-    "played": 15,
+    "played": 16,
     "won": 2,
-    "drawn": 3,
+    "drawn": 4,
     "lost": 10,
     "goalsFor": 11,
     "goalsAgainst": 23,
-    "points": 9,
-    "maxPoints": 45,
+    "points": 10,
+    "maxPoints": 48,
     "position": 16,
     "goalDiff": -12,
-    "pointsPercent": 20.0,
+    "pointsPercent": 20.8,
     "form": [
+      "l",
+      "l",
+      "l",
       "w",
-      "l",
-      "l",
-      "l",
-      "w"
+      "d"
     ]
   }
 ]

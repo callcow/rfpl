@@ -1,4 +1,13 @@
 {
+  "matchOfficials": [
+    {
+      "id": 761,
+      "photo": "",
+      "position": "Делегат",
+      "name": "Алексей",
+      "lastname": "Попов"
+    }
+  ],
   "id": 16367,
   "tournament": 724,
   "stage": 2978,
@@ -9,13 +18,13 @@
   "goalA": null,
   "date": "2026-12-05UTC15:15:00",
   "status": 0,
-  "dateStartStatus": null,
+  "dateStartStatus": "-0001-11-30UTC00:00:00",
   "city": "Химки",
   "stadium": "«Арена Химки»",
   "stadiumLink": "",
   "attendance": null,
-  "comments": null,
-  "weather": "",
+  "comments": "",
+  "weather": "-3.9°C, Пасмурно, небольшой снег",
   "documents": {
     "protocol": null,
     "report": null,
