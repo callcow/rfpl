@@ -24,7 +24,16 @@
       "action": "Foul",
       "time": 3,
       "extra": null,
-      "player1": null,
+      "player1": {
+        "id": 26089,
+        "name": "Виктор",
+        "lastname": "Парада Гонсалес",
+        "nickname": "",
+        "keyword": "Parada-Gonzalez-Victor",
+        "amplua": 1,
+        "public_lastname": "Парада",
+        "public_name": "Виктор"
+      },
       "player2": null,
       "club": 1,
       "gameStateNumber": null,
