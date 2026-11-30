@@ -805,6 +805,58 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67917,
+      "type": "GamePeriodOpen",
+      "action": null,
+      "time": 45,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": null,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67918,
+      "type": "EventAdded",
+      "action": "Substitution",
+      "time": 45,
+      "extra": null,
+      "player1": {
+        "id": 25311,
+        "name": "Срджан",
+        "lastname": "Бабич",
+        "nickname": "",
+        "keyword": "Babich-Srdzhan",
+        "amplua": 1,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": {
+        "id": 23447,
+        "name": "Даниил",
+        "lastname": "Денисов",
+        "nickname": null,
+        "keyword": "Denisov-Daniil",
+        "amplua": 1,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "club": 1,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
