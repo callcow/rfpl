@@ -658,6 +658,58 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67911,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 43,
+      "extra": null,
+      "player1": {
+        "id": 25780,
+        "name": "Альберт",
+        "lastname": "Габараев",
+        "nickname": "",
+        "keyword": "Gabaraev-Albert",
+        "amplua": 1,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 264,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67912,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 44,
+      "extra": null,
+      "player1": {
+        "id": 25939,
+        "name": "Жедсон",
+        "lastname": "Карвалью Фернандеш",
+        "nickname": "",
+        "keyword": "Carvalho-Fernandes-Gedson",
+        "amplua": 2,
+        "public_lastname": "Фернандеш",
+        "public_name": "Жедсон"
+      },
+      "player2": null,
+      "club": 1,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
