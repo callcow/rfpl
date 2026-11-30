@@ -545,6 +545,32 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67907,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 37,
+      "extra": null,
+      "player1": {
+        "id": 17750,
+        "name": "Вячеслав",
+        "lastname": "Якимов",
+        "nickname": "",
+        "keyword": "Yakimov-Vyacheslav",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 264,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
