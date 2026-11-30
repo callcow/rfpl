@@ -2976,7 +2976,7 @@
         "comments": "",
         "tvChannel1": 1,
         "tvChannel2": 2,
-        "countVideos": null,
+        "countVideos": 1,
         "winlineMatchTour": false,
         "fairplayClub1": 2,
         "fairplayClub2": 4
@@ -3000,7 +3000,7 @@
         "comments": "",
         "tvChannel1": 2,
         "tvChannel2": 0,
-        "countVideos": null,
+        "countVideos": 1,
         "winlineMatchTour": false,
         "fairplayClub1": 5,
         "fairplayClub2": 3
@@ -3048,7 +3048,7 @@
         "comments": "",
         "tvChannel1": 2,
         "tvChannel2": 0,
-        "countVideos": null,
+        "countVideos": 1,
         "winlineMatchTour": false,
         "fairplayClub1": 2,
         "fairplayClub2": 3
@@ -3072,7 +3072,7 @@
         "comments": "",
         "tvChannel1": 2,
         "tvChannel2": 0,
-        "countVideos": null,
+        "countVideos": 1,
         "winlineMatchTour": false,
         "fairplayClub1": 2,
         "fairplayClub2": 3
