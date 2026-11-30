@@ -807,6 +807,28 @@
       "deleted": null
     },
     {
+      "id": 171,
+      "type": "Photo",
+      "action": null,
+      "time": null,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": null,
+      "gameStateNumber": null,
+      "periodNumber": null,
+      "timeSlot": "HalfTime",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": {
+        "id": 171,
+        "title": "",
+        "description": "",
+        "author": "«Факел»"
+      },
+      "deleted": null
+    },
+    {
       "id": 67917,
       "type": "GamePeriodOpen",
       "action": null,
@@ -899,6 +921,32 @@
         "amplua": 3,
         "public_lastname": "Угальде",
         "public_name": "Манфред"
+      },
+      "player2": null,
+      "club": 1,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67921,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 50,
+      "extra": null,
+      "player1": {
+        "id": 25711,
+        "name": "Жозе Маркос",
+        "lastname": "Коста Мартинс",
+        "nickname": "Маркиньос",
+        "keyword": "Kosta-Martins-Zhoze-Markos",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
       },
       "player2": null,
       "club": 1,
