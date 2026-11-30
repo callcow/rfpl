@@ -1061,6 +1061,93 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67927,
+      "type": "EventAdded",
+      "action": "Substitution",
+      "time": 58,
+      "extra": null,
+      "player1": {
+        "id": 25838,
+        "name": "Белайди",
+        "lastname": "Пуси",
+        "nickname": "",
+        "keyword": "Pusi-Belajdi",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": {
+        "id": 22653,
+        "name": "Максим",
+        "lastname": "Турищев",
+        "nickname": "",
+        "keyword": "Turischev-Maksim",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "club": 264,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67928,
+      "type": "EventAdded",
+      "action": "Substitution",
+      "time": 58,
+      "extra": null,
+      "player1": {
+        "id": 16524,
+        "name": "Алексей",
+        "lastname": "Сутормин",
+        "nickname": "",
+        "keyword": "Sutormin-Aleksei",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": {
+        "id": 24740,
+        "name": "Абдула",
+        "lastname": "Багамаев",
+        "nickname": null,
+        "keyword": "Bagamaev-Abdula",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "club": 264,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67929,
+      "type": "EventAdded",
+      "action": "ShotOnTarget",
+      "time": 59,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": 264,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
