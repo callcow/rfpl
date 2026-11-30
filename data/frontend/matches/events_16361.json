@@ -1764,6 +1764,67 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67954,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 86,
+      "extra": null,
+      "player1": {
+        "id": 25228,
+        "name": "Мирлинд",
+        "lastname": "Даку",
+        "nickname": "",
+        "keyword": "Daku-Mirlind",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 1,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67955,
+      "type": "EventAdded",
+      "action": "Substitution",
+      "time": 88,
+      "extra": null,
+      "player1": {
+        "id": 25776,
+        "name": "Антон",
+        "lastname": "Ковалёв",
+        "nickname": "",
+        "keyword": "Kovalev-Anton",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": {
+        "id": 16586,
+        "name": "Игорь",
+        "lastname": "Юрганов",
+        "nickname": "",
+        "keyword": "Urganov-Igor",
+        "amplua": 1,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "club": 264,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
