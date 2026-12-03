@@ -1,6 +1,51 @@
 {
   "matchOfficials": [
     {
+      "id": 3599,
+      "position": "Главный судья",
+      "name": "Алексей",
+      "lastname": "Сухой"
+    },
+    {
+      "id": 4099,
+      "position": "Резервный судья",
+      "name": "Ян",
+      "lastname": "Бобровский"
+    },
+    {
+      "id": 2879,
+      "photo": "",
+      "position": "Помощник судьи",
+      "name": "Александр",
+      "lastname": "Богданов"
+    },
+    {
+      "id": 4157,
+      "photo": "",
+      "position": "Помощник судьи",
+      "name": "Михаил",
+      "lastname": "Иванов"
+    },
+    {
+      "id": 3361,
+      "position": "ВАР",
+      "name": "Сергей",
+      "lastname": "Иванов"
+    },
+    {
+      "id": 3827,
+      "position": "АВАР",
+      "name": "Евгений",
+      "lastname": "Кукуляк"
+    },
+    {
+      "id": 418,
+      "photo": "",
+      "position": "Инспектор",
+      "name": "Юрий",
+      "lastname": "Баскаков"
+    },
+    {
       "id": 764,
       "photo": "",
       "position": "Делегат",
@@ -24,7 +69,7 @@
   "stadiumLink": "",
   "attendance": null,
   "comments": "",
-  "weather": "5.6°C, Пасмурно, небольшой дождь",
+  "weather": "3.5°C, Пасмурно, дождь",
   "documents": {
     "protocol": null,
     "report": null,

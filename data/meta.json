@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T19:50:07.553287+00:00",
+  "last_updated": "2026-12-03T14:21:37.243796+00:00",
   "import_status": {
     "api_ok": true,
     "from_archive": [],
@@ -7,7 +7,7 @@
     "warnings": [
       "Матч 16363: нет ['winline', 'ticketsLink', 'broadcastLink', 'Главный судья (назначен только делегат)']",
       "Матч 16363: составы пустые (clubH: 0, clubA: 0)",
-      "Матч 16364: нет ['winline', 'ticketsLink', 'broadcastLink', 'Главный судья (назначен только делегат)']",
+      "Матч 16364: нет ['winline', 'ticketsLink', 'broadcastLink']",
       "Матч 16364: составы пустые (clubH: 0, clubA: 0)",
       "Матч 16365: нет ['winline', 'ticketsLink', 'broadcastLink', 'Главный судья (назначен только делегат)']",
       "Матч 16365: составы пустые (clubH: 0, clubA: 0)",
