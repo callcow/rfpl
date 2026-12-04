@@ -1203,6 +1203,67 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68014,
+      "type": "EventAdded",
+      "action": "Substitution",
+      "time": 65,
+      "extra": null,
+      "player1": {
+        "id": 23722,
+        "name": "Владислав",
+        "lastname": "Шитов",
+        "nickname": null,
+        "keyword": "Shitov-Vladislav",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": {
+        "id": 25051,
+        "name": "Михайло",
+        "lastname": "Баньяц",
+        "nickname": null,
+        "keyword": "Banyac-Mihaylo",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "club": 10,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68015,
+      "type": "EventAdded",
+      "action": "Offside",
+      "time": 65,
+      "extra": null,
+      "player1": {
+        "id": 23973,
+        "name": "Никита",
+        "lastname": "Салтыков",
+        "nickname": "",
+        "keyword": "Saltykov-Nikita",
+        "amplua": 2,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 10,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
