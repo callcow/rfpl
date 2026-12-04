@@ -3188,12 +3188,12 @@
         "id": 16364,
         "clubH": 125,
         "clubA": 10,
-        "goalH": null,
-        "goalA": null,
+        "goalH": 1,
+        "goalA": 1,
         "date": "2026-12-04UTC19:30:00",
         "matchDateStatus": true,
-        "status": 0,
-        "dateStartStatus": "-0001-11-30UTC00:00:00",
+        "status": 1,
+        "dateStartStatus": "2026-12-04UTC19:32:46",
         "city": "Каспийск",
         "stadium": "«Анжи-Арена»",
         "broadcastLink": "https://video.matchtv.ru/iframe/feed/start/na_0f37fd98d5270d4d17983530e019da24_hd/17_1044352/3f37fc03ae4bede7df50a61384c5e94f/4951967787?type_id=6&sr=13&width=100%25&height=100%25&disable_share=1",
@@ -3211,8 +3211,8 @@
         "tvChannel2": 0,
         "countVideos": null,
         "winlineMatchTour": false,
-        "fairplayClub1": null,
-        "fairplayClub2": null
+        "fairplayClub1": 0,
+        "fairplayClub2": 1
       },
       {
         "id": 16365,
@@ -3320,9 +3320,9 @@
         "videoReviewLink": "",
         "ticketsLink": "https://matchday.fcakron.ru/",
         "winline": {
-          "outcome1": 2.75,
-          "outcome2": 3.35,
-          "outcome3": 2.55,
+          "outcome1": 2.6,
+          "outcome2": 3.4,
+          "outcome3": 2.7,
           "link": "https://winline.ru/plus/17246535",
           "erid": "2W5zFH1jm6a"
         },

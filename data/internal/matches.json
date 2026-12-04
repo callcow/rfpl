@@ -1504,11 +1504,11 @@
       {
         "id": 16364,
         "date": "2026-12-04UTC19:30:00",
-        "status": 0,
+        "status": 1,
         "clubH": 125,
         "clubA": 10,
-        "goalH": null,
-        "goalA": null,
+        "goalH": 1,
+        "goalA": 1,
         "city": "Каспийск",
         "stadium": "«Анжи-Арена»"
       },
