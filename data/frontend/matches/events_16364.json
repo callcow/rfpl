@@ -774,6 +774,58 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 67994,
+      "type": "GamePeriodOpen",
+      "action": null,
+      "time": 45,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": null,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 67995,
+      "type": "EventAdded",
+      "action": "Substitution",
+      "time": 46,
+      "extra": null,
+      "player1": {
+        "id": 22620,
+        "name": "Никита",
+        "lastname": "Глушков",
+        "nickname": null,
+        "keyword": "Glushkov-Nikita-Sergeevich",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": {
+        "id": 25706,
+        "name": "Хуссем Эддин",
+        "lastname": "Мрезиг",
+        "nickname": "",
+        "keyword": "Mrezige-Husem-Edin",
+        "amplua": 2,
+        "public_lastname": "Мрезиг",
+        "public_name": "Хуссем"
+      },
+      "club": 125,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
