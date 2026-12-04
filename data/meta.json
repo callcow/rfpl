@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-04T16:23:57.346472+00:00",
+  "last_updated": "2026-12-04T16:27:13.974939+00:00",
   "import_status": {
     "api_ok": true,
     "from_archive": [],
     "errors": [],
     "warnings": [
-      "Матч 16363: getFullDataMatch не ответил",
+      "Матч 16363: нет ['winline', 'ticketsLink', 'broadcastLink']",
       "Матч 16363: составы пустые (clubH: 0, clubA: 0)",
       "Матч 16364: нет ['winline', 'ticketsLink', 'broadcastLink']",
       "Матч 16365: нет ['winline', 'ticketsLink', 'broadcastLink']",
@@ -14,7 +14,6 @@
       "Матч 16366: составы пустые (clubH: 0, clubA: 0)",
       "Матч 16367: нет ['winline', 'ticketsLink', 'broadcastLink']",
       "Матч 16367: составы пустые (clubH: 0, clubA: 0)",
-      "Матч 16367: getEvents не ответил",
       "Матч 16368: нет ['winline', 'ticketsLink', 'broadcastLink']",
       "Матч 16368: составы пустые (clubH: 0, clubA: 0)",
       "Матч 16369: нет ['winline', 'ticketsLink', 'broadcastLink']",
