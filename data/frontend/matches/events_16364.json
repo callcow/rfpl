@@ -776,6 +776,28 @@
       "deleted": null
     },
     {
+      "id": 173,
+      "type": "Photo",
+      "action": null,
+      "time": null,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": null,
+      "gameStateNumber": null,
+      "periodNumber": null,
+      "timeSlot": "HalfTime",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": {
+        "id": 173,
+        "title": "",
+        "description": "",
+        "author": "«Динамо» (Махачкала)"
+      },
+      "deleted": null
+    },
+    {
       "id": 67994,
       "type": "GamePeriodOpen",
       "action": null,
@@ -992,6 +1014,32 @@
       },
       "player2": null,
       "club": 10,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68006,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 58,
+      "extra": null,
+      "player1": {
+        "id": 26150,
+        "name": "Махмуджон",
+        "lastname": "Махамаджонов",
+        "nickname": "",
+        "keyword": "Makhamadjonov-Makhmudjon",
+        "amplua": 1,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 125,
       "gameStateNumber": null,
       "periodNumber": 2,
       "timeSlot": "SecondHalf",
