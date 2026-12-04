@@ -1,10 +1,8 @@
 {
-  "last_updated": "2026-12-04T18:17:10.369425+00:00",
+  "last_updated": "2026-12-04T18:18:18.142488+00:00",
   "import_status": {
-    "api_ok": false,
-    "from_archive": [
-      "init"
-    ],
+    "api_ok": true,
+    "from_archive": [],
     "errors": [],
     "warnings": [
       "Матч 16363: нет ['winline', 'ticketsLink', 'broadcastLink']",
