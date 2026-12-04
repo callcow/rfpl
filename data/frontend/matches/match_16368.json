@@ -1,6 +1,52 @@
 {
   "matchOfficials": [
     {
+      "id": 3854,
+      "position": "Главный судья",
+      "name": "Сергей",
+      "lastname": "Чебан"
+    },
+    {
+      "id": 4650,
+      "photo": "",
+      "position": "Резервный судья",
+      "name": "Семён",
+      "lastname": "Медведев"
+    },
+    {
+      "id": 3835,
+      "photo": "",
+      "position": "Помощник судьи",
+      "name": "Андрей",
+      "lastname": "Образко"
+    },
+    {
+      "id": 4110,
+      "photo": "",
+      "position": "Помощник судьи",
+      "name": "Екатерина",
+      "lastname": "Курочкина"
+    },
+    {
+      "id": 4192,
+      "position": "ВАР",
+      "name": "Роман",
+      "lastname": "Сафьян"
+    },
+    {
+      "id": 3914,
+      "position": "АВАР",
+      "name": "Павел",
+      "lastname": "Кукуян"
+    },
+    {
+      "id": 501,
+      "photo": "",
+      "position": "Инспектор",
+      "name": "Владимир",
+      "lastname": "Казьменко"
+    },
+    {
       "id": 587,
       "photo": "",
       "position": "Делегат",
