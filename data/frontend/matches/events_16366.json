@@ -398,6 +398,58 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68333,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 25,
+      "extra": null,
+      "player1": {
+        "id": 22655,
+        "name": "Кирилл",
+        "lastname": "Щетинин",
+        "nickname": "",
+        "keyword": "Schetinin-Kirill",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 702,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68334,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 26,
+      "extra": null,
+      "player1": {
+        "id": 23305,
+        "name": "Сергей",
+        "lastname": "Пиняев",
+        "nickname": "",
+        "keyword": "Pinyaev-Sergey",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 5,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
