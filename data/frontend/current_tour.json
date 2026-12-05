@@ -44,15 +44,15 @@
     {
       "id": 16366,
       "date": "2026-12-05UTC19:45:00",
-      "status": 3,
+      "status": 4,
       "clubH": 702,
       "clubA": 5,
       "goalH": 2,
       "goalA": 2,
       "city": "Грозный",
       "stadium": "«Ахмат Арена»",
-      "wid": 17246538,
-      "stream": "aHR0cHM6Ly9ibC52aWRlby5tYXRjaHR2LnJ1L21lZGlhL3BsYXlsaXN0L2ZyZWVfYTUzYTZhNTc4NTdlMjQzMTMwZjljMzZhZTg3ZGYzZDUvMTdfMTA0NDQxMi8xMDgwcDUwZnBzL2JiYTZjZTRiN2ZjMTM3NjY5MTg2ZDg3MTVmMTBjMTJhLzQ5NTIxNjkwMDIubTN1OD90eXBlX2lkPTYmc3I9MjYmd2lkdGg9MTAwJTI1JmhlaWdodD0xMDAlMjUmZGlzYWJsZV9zaGFyZT0xJmxpdmU9MTUmb2w9MSZib29rbWFrZXI9MSZzPWYxZDU5M2YxNjUzZDQ5ZGE3YWE0YWY0ZDUyYTBiY2Q2"
+      "wid": null,
+      "stream": null
     },
     {
       "id": 16367,
