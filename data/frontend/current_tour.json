@@ -57,15 +57,15 @@
     {
       "id": 16367,
       "date": "2026-12-05UTC15:15:00",
-      "status": 3,
+      "status": 4,
       "clubH": 808,
       "clubA": 2,
       "goalH": 7,
       "goalA": 3,
       "city": "Химки",
       "stadium": "«Арена Химки»",
-      "wid": 17246536,
-      "stream": "aHR0cHM6Ly9ibC52aWRlby5tYXRjaHR2LnJ1L21lZGlhL3BsYXlsaXN0L2ZyZWVfY2M1OTM0YjdlOTZmNDI3Zjc5NTQ1ODE5ZjAzZTY3NTkvMTdfMTA0NDM5MC8xMDgwcDUwZnBzL2VlNzEwM2FkMjUwODY5NTM2YjM1MTYzYzQyYWMxYjM4LzQ5NTIxNTI4MDIubTN1OD90eXBlX2lkPTYmc3I9MjYmd2lkdGg9MTAwJTI1JmhlaWdodD0xMDAlMjUmZGlzYWJsZV9zaGFyZT0xJmxpdmU9MTUmb2w9MSZib29rbWFrZXI9MSZzPWEzZjllZGY5ZGI1YjhmNjdmMjNiNTYxMWVmNTI4N2Qw"
+      "wid": null,
+      "stream": null
     },
     {
       "id": 16368,
