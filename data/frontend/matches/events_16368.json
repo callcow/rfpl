@@ -710,6 +710,58 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68077,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 34,
+      "extra": null,
+      "player1": {
+        "id": 25642,
+        "name": "Стефан",
+        "lastname": "Лончар",
+        "nickname": "",
+        "keyword": "Lonchar-Stefan",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 807,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68078,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 35,
+      "extra": null,
+      "player1": {
+        "id": 25550,
+        "name": "Хорди Эдуардо",
+        "lastname": "Томпсон Давила",
+        "nickname": "",
+        "keyword": "Tompson-Davila-Dzhordi-Eduardo",
+        "amplua": 3,
+        "public_lastname": "Томпсон",
+        "public_name": "Хорди"
+      },
+      "player2": null,
+      "club": 504,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
