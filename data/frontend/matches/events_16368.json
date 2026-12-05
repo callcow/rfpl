@@ -95,6 +95,32 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68052,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 5,
+      "extra": null,
+      "player1": {
+        "id": 26168,
+        "name": "Антон",
+        "lastname": "Лукашов",
+        "nickname": "",
+        "keyword": "Lukashou-Anton",
+        "amplua": 1,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 504,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
