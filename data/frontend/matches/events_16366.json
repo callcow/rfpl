@@ -2331,6 +2331,58 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68412,
+      "type": "EventAdded",
+      "action": "ShotOnTarget",
+      "time": 88,
+      "extra": null,
+      "player1": {
+        "id": 23305,
+        "name": "Сергей",
+        "lastname": "Пиняев",
+        "nickname": "",
+        "keyword": "Pinyaev-Sergey",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 5,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68413,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 89,
+      "extra": null,
+      "player1": {
+        "id": 25001,
+        "name": "Лукас",
+        "lastname": "Фассон дос Сантос",
+        "nickname": "Лукас Фассон",
+        "keyword": "Fasson-Dos-Santos-Lukas",
+        "amplua": 1,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 5,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
