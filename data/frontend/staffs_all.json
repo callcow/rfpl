@@ -182,5 +182,19 @@
     "lastname": "Овчинников",
     "citizenship": null,
     "club": null
+  },
+  "10032": {
+    "id": 10032,
+    "name": "Сергей",
+    "lastname": "Вахтеев",
+    "citizenship": null,
+    "club": null
+  },
+  "10011": {
+    "id": 10011,
+    "name": "Дмитрий",
+    "lastname": "Белоруков",
+    "citizenship": null,
+    "club": null
   }
 }
