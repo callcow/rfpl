@@ -788,6 +788,32 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68081,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 39,
+      "extra": null,
+      "player1": {
+        "id": 25707,
+        "name": "Жилсон",
+        "lastname": "Беншимол Тавареш",
+        "nickname": "",
+        "keyword": "Benchimol-Tavares-Zhilson",
+        "amplua": 3,
+        "public_lastname": "Беншимол",
+        "public_name": "Жилсон"
+      },
+      "player2": null,
+      "club": 807,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
