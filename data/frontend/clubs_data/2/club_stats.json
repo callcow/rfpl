@@ -1,7 +1,7 @@
 {
   "clubId": 2,
   "season": "Сезон 2026/27",
-  "updatedAt": "2026-12-05T14:27:37.056058+00:00",
+  "updatedAt": "2026-12-05T14:36:31.042562+00:00",
   "matchesPlayed": 17,
   "corners": 81,
   "halves": {
@@ -929,8 +929,8 @@
       "assists": 1,
       "yellowCards": 1,
       "redCards": 0,
-      "shots": 13,
-      "shotsOnTarget": 5,
+      "shots": 12,
+      "shotsOnTarget": 6,
       "fouls": 14,
       "corners": 0,
       "offsides": 1

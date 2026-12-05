@@ -3320,12 +3320,12 @@
         "id": 16369,
         "clubH": 3,
         "clubA": 444,
-        "goalH": null,
-        "goalA": null,
+        "goalH": 0,
+        "goalA": 0,
         "date": "2026-12-05UTC17:30:00",
         "matchDateStatus": true,
-        "status": 0,
-        "dateStartStatus": "-0001-11-30UTC00:00:00",
+        "status": 1,
+        "dateStartStatus": "2026-12-05UTC17:33:30",
         "city": "Санкт-Петербург",
         "stadium": "«Газпром Арена»",
         "broadcastLink": "https://video.matchtv.ru/iframe/feed/start/na_fc669c5179e93c4cc4a426b271e919eb_hd/17_1044400/b781f4536a832d03c64bf4de7c6ab764/4951971352?type_id=6&sr=13&width=100%25&height=100%25&disable_share=1",
@@ -3343,8 +3343,8 @@
         "tvChannel2": 2,
         "countVideos": null,
         "winlineMatchTour": false,
-        "fairplayClub1": null,
-        "fairplayClub2": null
+        "fairplayClub1": 0,
+        "fairplayClub2": 0
       },
       {
         "id": 16370,
