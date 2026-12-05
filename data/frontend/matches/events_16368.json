@@ -528,6 +528,58 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68070,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 27,
+      "extra": null,
+      "player1": {
+        "id": 24136,
+        "name": "Марат",
+        "lastname": "Бокоев",
+        "nickname": "",
+        "keyword": "Bokoev-Marat",
+        "amplua": 1,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 807,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68071,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 28,
+      "extra": null,
+      "player1": {
+        "id": 25249,
+        "name": "Ренат",
+        "lastname": "Голыбин",
+        "nickname": "",
+        "keyword": "Golybin-Renat",
+        "amplua": 2,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 504,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
