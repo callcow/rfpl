@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T16:28:12.354582+00:00",
+  "last_updated": "2026-12-05T16:29:53.687144+00:00",
   "import_status": {
     "api_ok": true,
     "from_archive": [],
@@ -14,6 +14,7 @@
       "Матч 16367: нет ['winline', 'ticketsLink', 'broadcastLink']",
       "Матч 16368: нет ['winline', 'ticketsLink', 'broadcastLink']",
       "Матч 16369: нет ['winline', 'ticketsLink', 'broadcastLink']",
+      "Матч 16369: завершён, но события пустые",
       "Матч 16370: нет ['winline', 'ticketsLink', 'broadcastLink']",
       "Матч 16370: составы пустые (clubH: 0, clubA: 0)"
     ],

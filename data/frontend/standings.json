@@ -2,23 +2,23 @@
   {
     "clubId": 3,
     "club": "Зенит",
-    "played": 16,
+    "played": 17,
     "won": 11,
-    "drawn": 1,
+    "drawn": 2,
     "lost": 4,
-    "goalsFor": 37,
-    "goalsAgainst": 19,
-    "points": 34,
-    "maxPoints": 48,
+    "goalsFor": 38,
+    "goalsAgainst": 20,
+    "points": 35,
+    "maxPoints": 51,
     "position": 1,
     "goalDiff": 18,
-    "pointsPercent": 70.8,
+    "pointsPercent": 68.6,
     "form": [
-      "w",
       "w",
       "d",
       "l",
-      "w"
+      "w",
+      "d"
     ]
   },
   {
@@ -110,6 +110,28 @@
     ]
   },
   {
+    "clubId": 444,
+    "club": "Балтика",
+    "played": 17,
+    "won": 6,
+    "drawn": 6,
+    "lost": 5,
+    "goalsFor": 21,
+    "goalsAgainst": 16,
+    "points": 24,
+    "maxPoints": 51,
+    "position": 6,
+    "goalDiff": 5,
+    "pointsPercent": 47.1,
+    "form": [
+      "w",
+      "l",
+      "w",
+      "w",
+      "d"
+    ]
+  },
+  {
     "clubId": 4,
     "club": "Рубин",
     "played": 16,
@@ -120,35 +142,13 @@
     "goalsAgainst": 19,
     "points": 24,
     "maxPoints": 48,
-    "position": 6,
+    "position": 7,
     "goalDiff": 1,
     "pointsPercent": 50.0,
     "form": [
       "l",
       "w",
       "w",
-      "w",
-      "w"
-    ]
-  },
-  {
-    "clubId": 444,
-    "club": "Балтика",
-    "played": 16,
-    "won": 6,
-    "drawn": 5,
-    "lost": 5,
-    "goalsFor": 20,
-    "goalsAgainst": 15,
-    "points": 23,
-    "maxPoints": 48,
-    "position": 7,
-    "goalDiff": 5,
-    "pointsPercent": 47.9,
-    "form": [
-      "d",
-      "w",
-      "l",
       "w",
       "w"
     ]
