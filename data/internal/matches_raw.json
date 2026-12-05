@@ -3284,9 +3284,9 @@
         "videoReviewLink": "",
         "ticketsLink": "https://rodina.moscow/tickets",
         "winline": {
-          "outcome1": 3.95,
+          "outcome1": 4.1,
           "outcome2": 4.1,
-          "outcome3": 1.81,
+          "outcome3": 1.77,
           "link": "https://winline.ru/plus/17246536",
           "erid": "2W5zFH4hjfG"
         },
@@ -3306,11 +3306,11 @@
         "goalA": 0,
         "date": "2026-12-05UTC13:00:00",
         "matchDateStatus": true,
-        "status": 2,
-        "dateStartStatus": "2026-12-05UTC13:49:05",
+        "status": 3,
+        "dateStartStatus": "2026-12-05UTC14:06:29",
         "city": "Самара",
         "stadium": "«Солидарность Самара Арена»",
-        "broadcastLink": "https://video.matchtv.ru/iframe/feed/start/na_740dfaeabd95d38d9647c52aca2ecae5_hd/17_1044384/1d1ceea972cde5a36f2c38d5d1dfd395/4951971322?type_id=6&sr=13&width=100%25&height=100%25&disable_share=1",
+        "broadcastLink": "https://video.matchtv.ru/iframe/feed/start/na_740dfaeabd95d38d9647c52aca2ecae5_hd/17_1044384/5fa6aa5f80ddab12ec1d38f7464c47c1/4952143173?type_id=6&sr=13&width=100%25&height=100%25&disable_share=1",
         "videoReviewLink": "",
         "ticketsLink": "https://matchday.fcakron.ru/",
         "winline": {
@@ -3326,7 +3326,7 @@
         "countVideos": null,
         "winlineMatchTour": false,
         "fairplayClub1": 2,
-        "fairplayClub2": 0
+        "fairplayClub2": 1
       },
       {
         "id": 16369,
@@ -3344,9 +3344,9 @@
         "videoReviewLink": "",
         "ticketsLink": "https://tickets.fc-zenit.ru/football/tickets/#zenit",
         "winline": {
-          "outcome1": 1.51,
-          "outcome2": 4.5,
-          "outcome3": 7,
+          "outcome1": 1.49,
+          "outcome2": 4.6,
+          "outcome3": 7.2,
           "link": "https://winline.ru/plus/17246537",
           "erid": "2W5zFHM1bm4"
         },
