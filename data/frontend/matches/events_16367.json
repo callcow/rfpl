@@ -1439,6 +1439,67 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68191,
+      "type": "EventAdded",
+      "action": "Goal",
+      "time": 66,
+      "extra": null,
+      "player1": {
+        "id": 24384,
+        "name": "Кирилл",
+        "lastname": "Глебов",
+        "nickname": "",
+        "keyword": "Glebov-Kirill",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": {
+        "id": 21797,
+        "name": "Иван",
+        "lastname": "Обляков",
+        "nickname": "",
+        "keyword": "Oblyakov-Ivan",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "club": 2,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68192,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 68,
+      "extra": null,
+      "player1": {
+        "id": 25848,
+        "name": "Кирилл",
+        "lastname": "Данилов",
+        "nickname": "",
+        "keyword": "Danilov-Kirill",
+        "amplua": 1,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 2,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
