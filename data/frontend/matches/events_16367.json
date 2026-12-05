@@ -219,6 +219,28 @@
       "deleted": null
     },
     {
+      "id": 176,
+      "type": "Photo",
+      "action": null,
+      "time": 14,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": null,
+      "gameStateNumber": null,
+      "periodNumber": null,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": {
+        "id": 176,
+        "title": "",
+        "description": "",
+        "author": "Анна Аксёнова / ПФК ЦСКА"
+      },
+      "deleted": null
+    },
+    {
       "id": 68145,
       "type": "EventAdded",
       "action": "Foul",
