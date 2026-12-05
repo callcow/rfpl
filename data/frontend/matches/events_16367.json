@@ -1569,6 +1569,32 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68196,
+      "type": "EventAdded",
+      "action": "YellowCard",
+      "time": 74,
+      "extra": null,
+      "player1": {
+        "id": 23484,
+        "name": "Владислав",
+        "lastname": "Тороп",
+        "nickname": "",
+        "keyword": "Torop-Vladislav",
+        "amplua": 0,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 2,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
