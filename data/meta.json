@@ -1,13 +1,8 @@
 {
-  "last_updated": "2026-12-05T11:56:24.130104+00:00",
+  "last_updated": "2026-12-05T11:59:14.613416+00:00",
   "import_status": {
-    "api_ok": false,
-    "from_archive": [
-      "init",
-      "getClubs",
-      "getStages",
-      "getMatches"
-    ],
+    "api_ok": true,
+    "from_archive": [],
     "errors": [],
     "warnings": [
       "Матч 16363: нет ['winline', 'ticketsLink', 'broadcastLink']",
@@ -19,7 +14,6 @@
       "Матч 16366: составы пустые (clubH: 0, clubA: 0)",
       "Матч 16367: нет ['winline', 'ticketsLink', 'broadcastLink']",
       "Матч 16368: нет ['winline', 'ticketsLink', 'broadcastLink']",
-      "Матч 16368: завершён, но события пустые",
       "Матч 16369: нет ['winline', 'ticketsLink', 'broadcastLink']",
       "Матч 16369: составы пустые (clubH: 0, clubA: 0)",
       "Матч 16370: нет ['winline', 'ticketsLink', 'broadcastLink']",
