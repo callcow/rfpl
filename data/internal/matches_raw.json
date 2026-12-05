@@ -3254,9 +3254,9 @@
         "videoReviewLink": "",
         "ticketsLink": "https://akhmat-arena.ru/2019-04-20-16-51-31?utm_source=premierliga&utm_medium=button&utm_campaign=site&utm_content=clubpage",
         "winline": {
-          "outcome1": 2.19,
-          "outcome2": 3.5,
-          "outcome3": 3.25,
+          "outcome1": 2.11,
+          "outcome2": 3.55,
+          "outcome3": 3.4,
           "link": "https://winline.ru/plus/17246538",
           "erid": "2W5zFHaMVJA"
         },
@@ -3324,11 +3324,11 @@
         "goalA": 0,
         "date": "2026-12-05UTC17:30:00",
         "matchDateStatus": true,
-        "status": 1,
-        "dateStartStatus": "2026-12-05UTC17:33:30",
+        "status": 3,
+        "dateStartStatus": "2026-12-05UTC18:37:53",
         "city": "Санкт-Петербург",
         "stadium": "«Газпром Арена»",
-        "broadcastLink": "https://video.matchtv.ru/iframe/feed/start/na_fc669c5179e93c4cc4a426b271e919eb_hd/17_1044400/b781f4536a832d03c64bf4de7c6ab764/4951971352?type_id=6&sr=13&width=100%25&height=100%25&disable_share=1",
+        "broadcastLink": "https://video.matchtv.ru/iframe/feed/start/na_fc669c5179e93c4cc4a426b271e919eb_hd/17_1044400/515d4ece17b5f13b2599c0d65d7cb08f/4952158229?type_id=6&sr=13&width=100%25&height=100%25&disable_share=1",
         "videoReviewLink": "",
         "ticketsLink": "https://tickets.fc-zenit.ru/football/tickets/#zenit",
         "winline": {
@@ -3343,8 +3343,8 @@
         "tvChannel2": 2,
         "countVideos": null,
         "winlineMatchTour": false,
-        "fairplayClub1": 3,
-        "fairplayClub2": 2
+        "fairplayClub1": 4,
+        "fairplayClub2": 3
       },
       {
         "id": 16370,

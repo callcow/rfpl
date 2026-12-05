@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T15:21:10.944619+00:00",
+  "last_updated": "2026-12-05T15:45:55.958976+00:00",
   "import_status": {
     "api_ok": false,
     "from_archive": [
@@ -10,30 +10,17 @@
     ],
     "errors": [],
     "warnings": [
-      "Матч 16363: getFullDataMatch не ответил",
-      "Матч 16363: getLineups не ответил",
-      "Матч 16363: getEvents не ответил",
-      "Матч 16364: getFullDataMatch не ответил",
-      "Матч 16364: getLineups не ответил",
-      "Матч 16364: getEvents не ответил",
-      "Матч 16365: getFullDataMatch не ответил",
-      "Матч 16365: getLineups не ответил",
-      "Матч 16365: getEvents не ответил",
-      "Матч 16366: getFullDataMatch не ответил",
-      "Матч 16366: getLineups не ответил",
-      "Матч 16366: getEvents не ответил",
-      "Матч 16367: getFullDataMatch не ответил",
-      "Матч 16367: getLineups не ответил",
-      "Матч 16367: getEvents не ответил",
-      "Матч 16368: getFullDataMatch не ответил",
-      "Матч 16368: getLineups не ответил",
-      "Матч 16368: getEvents не ответил",
-      "Матч 16369: getFullDataMatch не ответил",
-      "Матч 16369: getLineups не ответил",
-      "Матч 16369: getEvents не ответил",
-      "Матч 16370: getFullDataMatch не ответил",
-      "Матч 16370: getLineups не ответил",
-      "Матч 16370: getEvents не ответил"
+      "Матч 16363: нет ['winline', 'ticketsLink', 'broadcastLink']",
+      "Матч 16363: составы пустые (clubH: 0, clubA: 0)",
+      "Матч 16364: нет ['winline', 'ticketsLink', 'broadcastLink']",
+      "Матч 16365: нет ['winline', 'ticketsLink', 'broadcastLink']",
+      "Матч 16365: составы пустые (clubH: 0, clubA: 0)",
+      "Матч 16366: нет ['winline', 'ticketsLink', 'broadcastLink']",
+      "Матч 16367: нет ['winline', 'ticketsLink', 'broadcastLink']",
+      "Матч 16368: нет ['winline', 'ticketsLink', 'broadcastLink']",
+      "Матч 16369: нет ['winline', 'ticketsLink', 'broadcastLink']",
+      "Матч 16370: нет ['winline', 'ticketsLink', 'broadcastLink']",
+      "Матч 16370: составы пустые (clubH: 0, clubA: 0)"
     ],
     "current_season": "Сезон 2026/27"
   }
