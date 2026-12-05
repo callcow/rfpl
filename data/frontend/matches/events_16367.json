@@ -815,6 +815,32 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68168,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 45,
+      "extra": 1,
+      "player1": {
+        "id": 26001,
+        "name": "Энрике Фабиано",
+        "lastname": "до Кармо",
+        "nickname": "Энрике Кармо",
+        "keyword": "Henrique-Carmo",
+        "amplua": 2,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 2,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
