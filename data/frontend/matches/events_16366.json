@@ -320,6 +320,84 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68330,
+      "type": "EventAdded",
+      "action": "ShotOnTarget",
+      "time": 20,
+      "extra": null,
+      "player1": {
+        "id": 25904,
+        "name": "Келиано",
+        "lastname": "Мануэл",
+        "nickname": "",
+        "keyword": "Keliano-Manuel",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 702,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68331,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 21,
+      "extra": null,
+      "player1": {
+        "id": 25336,
+        "name": "Даниил",
+        "lastname": "Чевардин",
+        "nickname": "",
+        "keyword": "Chevardin-Daniil",
+        "amplua": 1,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 5,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68332,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 22,
+      "extra": null,
+      "player1": {
+        "id": 21530,
+        "name": "Александр",
+        "lastname": "Руденко",
+        "nickname": "",
+        "keyword": "Rudenko-Aleksandr-Aleksandrovich",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 5,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
