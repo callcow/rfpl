@@ -2279,6 +2279,58 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68410,
+      "type": "EventAdded",
+      "action": "ShotOnTarget",
+      "time": 84,
+      "extra": null,
+      "player1": {
+        "id": 21973,
+        "name": "Мохамед",
+        "lastname": "Конате",
+        "nickname": "",
+        "keyword": "Konate-Mohamed",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 702,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68411,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 85,
+      "extra": null,
+      "player1": {
+        "id": 23305,
+        "name": "Сергей",
+        "lastname": "Пиняев",
+        "nickname": "",
+        "keyword": "Pinyaev-Sergey",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 5,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
