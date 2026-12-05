@@ -1661,6 +1661,67 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68385,
+      "type": "EventAdded",
+      "action": "Offside",
+      "time": 60,
+      "extra": null,
+      "player1": {
+        "id": 23107,
+        "name": "Евгений",
+        "lastname": "Морозов",
+        "nickname": null,
+        "keyword": "Morozov-Evgeniy",
+        "amplua": 1,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 5,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68386,
+      "type": "EventAdded",
+      "action": "Substitution",
+      "time": 60,
+      "extra": null,
+      "player1": {
+        "id": 25593,
+        "name": "Данила",
+        "lastname": "Годяев",
+        "nickname": "",
+        "keyword": "Godyaev-Danila",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": {
+        "id": 24327,
+        "name": "Михаил",
+        "lastname": "Щетинин",
+        "nickname": null,
+        "keyword": "Schetinin-Mihail",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "club": 5,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
