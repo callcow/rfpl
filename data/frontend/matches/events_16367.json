@@ -2048,6 +2048,58 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68212,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 87,
+      "extra": null,
+      "player1": {
+        "id": 26124,
+        "name": "Магомедхабиб",
+        "lastname": "Абдусаламов",
+        "nickname": null,
+        "keyword": "Abdusalamov-Magomedhabib",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 808,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68213,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 87,
+      "extra": null,
+      "player1": {
+        "id": 22717,
+        "name": "Родриго",
+        "lastname": "Насименто Франса",
+        "nickname": "Родриго Бекао",
+        "keyword": "Nasimento-Fransa-Rodrigo",
+        "amplua": 1,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 808,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
