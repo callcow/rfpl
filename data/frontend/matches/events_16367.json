@@ -1821,7 +1821,16 @@
         "public_lastname": null,
         "public_name": null
       },
-      "player2": null,
+      "player2": {
+        "id": 26124,
+        "name": "Магомедхабиб",
+        "lastname": "Абдусаламов",
+        "nickname": null,
+        "keyword": "Abdusalamov-Magomedhabib",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
       "club": 808,
       "gameStateNumber": null,
       "periodNumber": 2,
