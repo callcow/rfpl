@@ -658,6 +658,58 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68075,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 33,
+      "extra": null,
+      "player1": {
+        "id": 25665,
+        "name": "Дмитрий",
+        "lastname": "Пестряков",
+        "nickname": "",
+        "keyword": "Pestryakov-Dmitriy",
+        "amplua": 1,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 807,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68076,
+      "type": "EventAdded",
+      "action": "ShotOnTarget",
+      "time": 33,
+      "extra": null,
+      "player1": {
+        "id": 25638,
+        "name": "Артём",
+        "lastname": "Шуманский",
+        "nickname": "",
+        "keyword": "Shumanskiy-Artem",
+        "amplua": 3,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 807,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
