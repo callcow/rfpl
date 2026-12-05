@@ -1540,8 +1540,8 @@
         "status": 1,
         "clubH": 808,
         "clubA": 2,
-        "goalH": 0,
-        "goalA": 0,
+        "goalH": 1,
+        "goalA": 1,
         "city": "Химки",
         "stadium": "«Арена Химки»"
       },

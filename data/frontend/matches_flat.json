@@ -1989,8 +1989,8 @@
     "awayId": 2,
     "home": "Родина",
     "away": "ЦСКА",
-    "goalH": 0,
-    "goalA": 0,
+    "goalH": 1,
+    "goalA": 1,
     "city": "Химки",
     "stadium": "«Арена Химки»"
   },
