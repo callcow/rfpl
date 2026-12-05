@@ -1839,6 +1839,137 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68205,
+      "type": "EventAdded",
+      "action": "Substitution",
+      "time": 83,
+      "extra": null,
+      "player1": {
+        "id": 24384,
+        "name": "Кирилл",
+        "lastname": "Глебов",
+        "nickname": "",
+        "keyword": "Glebov-Kirill",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": {
+        "id": 23123,
+        "name": "Тамерлан",
+        "lastname": "Мусаев",
+        "nickname": "",
+        "keyword": "Musaev-Tamerlan",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "club": 2,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68206,
+      "type": "EventAdded",
+      "action": "Substitution",
+      "time": 83,
+      "extra": null,
+      "player1": {
+        "id": 25741,
+        "name": "Лусиано Эмилио",
+        "lastname": "Гонду Санельи",
+        "nickname": "",
+        "keyword": "Gondu-Zanelli-Luchano-Emilio",
+        "amplua": 3,
+        "public_lastname": "Гонду",
+        "public_name": "Лусиано"
+      },
+      "player2": {
+        "id": 25896,
+        "name": "Имран",
+        "lastname": "Фиров",
+        "nickname": "",
+        "keyword": "Firov-Imran",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "club": 2,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68207,
+      "type": "EventAdded",
+      "action": "Substitution",
+      "time": 83,
+      "extra": null,
+      "player1": {
+        "id": 21471,
+        "name": "Артём",
+        "lastname": "Максименко",
+        "nickname": "",
+        "keyword": "Maksimenko-Artem",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": {
+        "id": 25000,
+        "name": "Кирилл",
+        "lastname": "Ушатов",
+        "nickname": "",
+        "keyword": "Ushatov-Kirill",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "club": 808,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68208,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 84,
+      "extra": null,
+      "player1": {
+        "id": 23123,
+        "name": "Тамерлан",
+        "lastname": "Мусаев",
+        "nickname": "",
+        "keyword": "Musaev-Tamerlan",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 2,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
