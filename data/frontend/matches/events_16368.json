@@ -190,6 +190,84 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68056,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 10,
+      "extra": null,
+      "player1": {
+        "id": 25249,
+        "name": "Ренат",
+        "lastname": "Голыбин",
+        "nickname": "",
+        "keyword": "Golybin-Renat",
+        "amplua": 2,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 504,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68057,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 11,
+      "extra": null,
+      "player1": {
+        "id": 26149,
+        "name": "Карлен",
+        "lastname": "Оганесян",
+        "nickname": "",
+        "keyword": "Hovhannisyan-Karlen",
+        "amplua": 3,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 807,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68058,
+      "type": "EventAdded",
+      "action": "YellowCard",
+      "time": 11,
+      "extra": null,
+      "player1": {
+        "id": 26149,
+        "name": "Карлен",
+        "lastname": "Оганесян",
+        "nickname": "",
+        "keyword": "Hovhannisyan-Karlen",
+        "amplua": 3,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 807,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
