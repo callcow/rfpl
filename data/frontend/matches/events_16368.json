@@ -1,7 +1,7 @@
 {
   "protocol": [
     {
-      "id": 112434,
+      "id": 112449,
       "type": 3,
       "time": 11,
       "extra": null,
@@ -23,7 +23,7 @@
       "ignore": false
     },
     {
-      "id": 112432,
+      "id": 112447,
       "type": 1,
       "time": 17,
       "extra": null,
@@ -45,7 +45,7 @@
       "ignore": null
     },
     {
-      "id": 112435,
+      "id": 112450,
       "type": 3,
       "time": 25,
       "extra": null,
@@ -67,7 +67,7 @@
       "ignore": false
     },
     {
-      "id": 112438,
+      "id": 112453,
       "type": 2,
       "time": 46,
       "extra": null,
@@ -97,7 +97,7 @@
       "ignore": false
     },
     {
-      "id": 112439,
+      "id": 112454,
       "type": 2,
       "time": 46,
       "extra": null,
@@ -127,7 +127,7 @@
       "ignore": false
     },
     {
-      "id": 112436,
+      "id": 112451,
       "type": 3,
       "time": 58,
       "extra": null,
@@ -149,7 +149,7 @@
       "ignore": false
     },
     {
-      "id": 112440,
+      "id": 112455,
       "type": 2,
       "time": 58,
       "extra": null,
@@ -179,7 +179,7 @@
       "ignore": false
     },
     {
-      "id": 112441,
+      "id": 112456,
       "type": 2,
       "time": 65,
       "extra": null,
@@ -209,7 +209,7 @@
       "ignore": false
     },
     {
-      "id": 112442,
+      "id": 112457,
       "type": 2,
       "time": 65,
       "extra": null,
@@ -239,7 +239,7 @@
       "ignore": false
     },
     {
-      "id": 112443,
+      "id": 112458,
       "type": 2,
       "time": 70,
       "extra": null,
@@ -269,7 +269,7 @@
       "ignore": false
     },
     {
-      "id": 112444,
+      "id": 112459,
       "type": 2,
       "time": 70,
       "extra": null,
@@ -299,7 +299,7 @@
       "ignore": false
     },
     {
-      "id": 112437,
+      "id": 112452,
       "type": 3,
       "time": 71,
       "extra": null,
@@ -321,7 +321,7 @@
       "ignore": false
     },
     {
-      "id": 112445,
+      "id": 112460,
       "type": 2,
       "time": 76,
       "extra": null,
@@ -351,7 +351,7 @@
       "ignore": false
     },
     {
-      "id": 112446,
+      "id": 112461,
       "type": 2,
       "time": 90,
       "extra": null,
@@ -381,7 +381,7 @@
       "ignore": false
     },
     {
-      "id": 112433,
+      "id": 112448,
       "type": 1,
       "time": 90,
       "extra": 1,
@@ -2413,16 +2413,7 @@
         "public_lastname": "Ценов",
         "public_name": "Эмил"
       },
-      "player2": {
-        "id": 25181,
-        "name": "Гедеон",
-        "lastname": "Гузина",
-        "nickname": "",
-        "keyword": "Guzina-Gedeon",
-        "amplua": 3,
-        "public_lastname": "",
-        "public_name": ""
-      },
+      "player2": null,
       "club": 504,
       "gameStateNumber": null,
       "periodNumber": 2,
@@ -2439,14 +2430,14 @@
       "time": 90,
       "extra": 2,
       "player1": {
-        "id": 25550,
-        "name": "Хорди Эдуардо",
-        "lastname": "Томпсон Давила",
+        "id": 25181,
+        "name": "Гедеон",
+        "lastname": "Гузина",
         "nickname": "",
-        "keyword": "Tompson-Davila-Dzhordi-Eduardo",
+        "keyword": "Guzina-Gedeon",
         "amplua": 3,
-        "public_lastname": "Томпсон",
-        "public_name": "Хорди"
+        "public_lastname": "",
+        "public_name": ""
       },
       "player2": null,
       "club": 504,
