@@ -1,7 +1,7 @@
 {
   "clubId": 3,
   "season": "Сезон 2026/27",
-  "updatedAt": "2026-12-05T17:00:49.328419+00:00",
+  "updatedAt": "2026-12-05T17:03:07.800249+00:00",
   "matchesPlayed": 17,
   "corners": 89,
   "halves": {
@@ -20,7 +20,7 @@
     "red1": 1,
     "red2": 2
   },
-  "avgHomeAttendance": 33801,
+  "avgHomeAttendance": 33802,
   "players": {
     "17758": {
       "id": 17758,
@@ -115,7 +115,7 @@
       "matchesInSquad": 17,
       "matchesStarted": 5,
       "matchesSubIn": 11,
-      "minutesPlayed": 667,
+      "minutesPlayed": 666,
       "captainMatches": 0,
       "goals": 1,
       "penaltyGoals": 0,
@@ -185,7 +185,7 @@
       "matchesInSquad": 16,
       "matchesStarted": 9,
       "matchesSubIn": 5,
-      "minutesPlayed": 862,
+      "minutesPlayed": 863,
       "captainMatches": 0,
       "goals": 0,
       "penaltyGoals": 0,
