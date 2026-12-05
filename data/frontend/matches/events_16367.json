@@ -780,6 +780,41 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68167,
+      "type": "EventAdded",
+      "action": "Goal",
+      "time": 45,
+      "extra": null,
+      "player1": {
+        "id": 24384,
+        "name": "Кирилл",
+        "lastname": "Глебов",
+        "nickname": "",
+        "keyword": "Glebov-Kirill",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": {
+        "id": 25834,
+        "name": "Мохаммед",
+        "lastname": "Аззи",
+        "nickname": "",
+        "keyword": "Azzi-Mohammed",
+        "amplua": 1,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "club": 2,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
