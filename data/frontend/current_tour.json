@@ -70,15 +70,15 @@
     {
       "id": 16368,
       "date": "2026-12-05UTC13:00:00",
-      "status": 3,
+      "status": 4,
       "clubH": 807,
       "clubA": 504,
       "goalH": 1,
-      "goalA": 0,
+      "goalA": 1,
       "city": "Самара",
       "stadium": "«Солидарность Самара Арена»",
-      "wid": 17246535,
-      "stream": "aHR0cHM6Ly9ibC52aWRlby5tYXRjaHR2LnJ1L21lZGlhL3BsYXlsaXN0L2ZyZWVfNzQwZGZhZWFiZDk1ZDM4ZDk2NDdjNTJhY2EyZWNhZTUvMTdfMTA0NDM4NC8xMDgwcDUwZnBzL2ExNzIwYWNkNGUyNDI2ODZmZjA1ZjU0OGVlNzA5MWI0LzQ5NTIxNDQ3MDIubTN1OD90eXBlX2lkPTYmc3I9MjYmd2lkdGg9MTAwJTI1JmhlaWdodD0xMDAlMjUmZGlzYWJsZV9zaGFyZT0xJmxpdmU9MTUmb2w9MSZib29rbWFrZXI9MSZzPTRhZGE1MjliMThhNzM5MzkwOGI3NjZhYzIzODA0Zjlm"
+      "wid": null,
+      "stream": null
     },
     {
       "id": 16369,

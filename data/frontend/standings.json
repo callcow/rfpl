@@ -198,6 +198,28 @@
     ]
   },
   {
+    "clubId": 504,
+    "club": "Оренбург",
+    "played": 17,
+    "won": 3,
+    "drawn": 9,
+    "lost": 5,
+    "goalsFor": 16,
+    "goalsAgainst": 19,
+    "points": 18,
+    "maxPoints": 51,
+    "position": 10,
+    "goalDiff": -3,
+    "pointsPercent": 35.3,
+    "form": [
+      "d",
+      "l",
+      "l",
+      "l",
+      "d"
+    ]
+  },
+  {
     "clubId": 5,
     "club": "Локомотив",
     "played": 16,
@@ -208,7 +230,7 @@
     "goalsAgainst": 22,
     "points": 17,
     "maxPoints": 48,
-    "position": 10,
+    "position": 11,
     "goalDiff": -3,
     "pointsPercent": 35.4,
     "form": [
@@ -217,28 +239,6 @@
       "l",
       "w",
       "w"
-    ]
-  },
-  {
-    "clubId": 504,
-    "club": "Оренбург",
-    "played": 16,
-    "won": 3,
-    "drawn": 8,
-    "lost": 5,
-    "goalsFor": 15,
-    "goalsAgainst": 18,
-    "points": 17,
-    "maxPoints": 48,
-    "position": 11,
-    "goalDiff": -3,
-    "pointsPercent": 35.4,
-    "form": [
-      "w",
-      "d",
-      "l",
-      "l",
-      "l"
     ]
   },
   {
@@ -310,23 +310,23 @@
   {
     "clubId": 807,
     "club": "Акрон",
-    "played": 16,
+    "played": 17,
     "won": 2,
-    "drawn": 6,
+    "drawn": 7,
     "lost": 8,
-    "goalsFor": 17,
-    "goalsAgainst": 30,
-    "points": 12,
-    "maxPoints": 48,
+    "goalsFor": 18,
+    "goalsAgainst": 31,
+    "points": 13,
+    "maxPoints": 51,
     "position": 15,
     "goalDiff": -13,
-    "pointsPercent": 25.0,
+    "pointsPercent": 25.5,
     "form": [
-      "w",
       "l",
       "l",
       "l",
-      "l"
+      "l",
+      "d"
     ]
   },
   {
