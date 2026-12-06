@@ -132,6 +132,28 @@
     ]
   },
   {
+    "clubId": 11,
+    "club": "Ростов",
+    "played": 17,
+    "won": 6,
+    "drawn": 6,
+    "lost": 5,
+    "goalsFor": 24,
+    "goalsAgainst": 22,
+    "points": 24,
+    "maxPoints": 51,
+    "position": 7,
+    "goalDiff": 2,
+    "pointsPercent": 47.1,
+    "form": [
+      "w",
+      "d",
+      "w",
+      "d",
+      "d"
+    ]
+  },
+  {
     "clubId": 4,
     "club": "Рубин",
     "played": 16,
@@ -142,7 +164,7 @@
     "goalsAgainst": 19,
     "points": 24,
     "maxPoints": 48,
-    "position": 7,
+    "position": 8,
     "goalDiff": 1,
     "pointsPercent": 50.0,
     "form": [
@@ -151,28 +173,6 @@
       "w",
       "w",
       "w"
-    ]
-  },
-  {
-    "clubId": 11,
-    "club": "Ростов",
-    "played": 16,
-    "won": 6,
-    "drawn": 5,
-    "lost": 5,
-    "goalsFor": 22,
-    "goalsAgainst": 20,
-    "points": 23,
-    "maxPoints": 48,
-    "position": 8,
-    "goalDiff": 2,
-    "pointsPercent": 47.9,
-    "form": [
-      "w",
-      "w",
-      "d",
-      "w",
-      "d"
     ]
   },
   {
@@ -332,22 +332,22 @@
   {
     "clubId": 264,
     "club": "Факел",
-    "played": 16,
+    "played": 17,
     "won": 2,
-    "drawn": 4,
+    "drawn": 5,
     "lost": 10,
-    "goalsFor": 11,
-    "goalsAgainst": 23,
-    "points": 10,
-    "maxPoints": 48,
+    "goalsFor": 13,
+    "goalsAgainst": 25,
+    "points": 11,
+    "maxPoints": 51,
     "position": 16,
     "goalDiff": -12,
-    "pointsPercent": 20.8,
+    "pointsPercent": 21.6,
     "form": [
       "l",
       "l",
-      "l",
       "w",
+      "d",
       "d"
     ]
   }
