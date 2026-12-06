@@ -1245,6 +1245,58 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68557,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 59,
+      "extra": null,
+      "player1": {
+        "id": 25798,
+        "name": "Пабло Сесар",
+        "lastname": "Солари Феррейра",
+        "nickname": "",
+        "keyword": "Solari-Ferreyra-Pablo-Cesar",
+        "amplua": 2,
+        "public_lastname": "Солари",
+        "public_name": "Пабло"
+      },
+      "player2": null,
+      "club": 1,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68558,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 60,
+      "extra": null,
+      "player1": {
+        "id": 24022,
+        "name": "Ярослав",
+        "lastname": "Гладышев",
+        "nickname": null,
+        "keyword": "Gladyshev-Yaroslav",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 7,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
