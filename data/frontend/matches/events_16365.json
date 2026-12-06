@@ -1143,6 +1143,75 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68654,
+      "type": "EventAdded",
+      "action": "Corner",
+      "time": 61,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": 584,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68655,
+      "type": "EventAdded",
+      "action": "Substitution",
+      "time": 61,
+      "extra": null,
+      "player1": {
+        "id": 25532,
+        "name": "Игнасио Антонио",
+        "lastname": "Сааведра Пино",
+        "nickname": "",
+        "keyword": "Saavedra-Pino-Ignasio-Antonio",
+        "amplua": 2,
+        "public_lastname": "Сааведра",
+        "public_name": "Игнасио"
+      },
+      "player2": {
+        "id": 25757,
+        "name": "Велдин",
+        "lastname": "Ходжа",
+        "nickname": "",
+        "keyword": "Hodzha-Veldin",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "club": 4,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68656,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 62,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": 584,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
