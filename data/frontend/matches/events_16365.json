@@ -901,6 +901,32 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68641,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 45,
+      "extra": 3,
+      "player1": {
+        "id": 25084,
+        "name": "Жоау Педру",
+        "lastname": "Фортеш Батчиеза",
+        "nickname": "Батчи",
+        "keyword": "Fortesh-Bashieza-Zhoao-Pedru",
+        "amplua": 2,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 584,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
