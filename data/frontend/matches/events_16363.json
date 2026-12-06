@@ -69,6 +69,32 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68510,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 5,
+      "extra": null,
+      "player1": {
+        "id": 25746,
+        "name": "Артур",
+        "lastname": "Гомес Лоуренсо",
+        "nickname": "",
+        "keyword": "Gomes-Lourenko-Artur",
+        "amplua": 3,
+        "public_lastname": "Гомес",
+        "public_name": "Артур"
+      },
+      "player2": null,
+      "club": 7,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }

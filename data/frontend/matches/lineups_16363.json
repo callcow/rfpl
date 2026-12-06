@@ -989,7 +989,7 @@
           "id": 25798,
           "amplua": 2,
           "captain": false,
-          "tacticPosition": 55,
+          "tacticPosition": 46,
           "startMinute": 0,
           "endMinute": null
         },
@@ -1005,7 +1005,7 @@
           "id": 25711,
           "amplua": 2,
           "captain": false,
-          "tacticPosition": 15,
+          "tacticPosition": 26,
           "startMinute": 0,
           "endMinute": null
         },
@@ -1013,7 +1013,7 @@
           "id": 23306,
           "amplua": 2,
           "captain": false,
-          "tacticPosition": 43,
+          "tacticPosition": 24,
           "startMinute": 0,
           "endMinute": null
         },
@@ -1037,7 +1037,7 @@
           "id": 22765,
           "amplua": 1,
           "captain": false,
-          "tacticPosition": 23,
+          "tacticPosition": 34,
           "startMinute": 0,
           "endMinute": null
         },
@@ -1045,7 +1045,7 @@
           "id": 25939,
           "amplua": 2,
           "captain": false,
-          "tacticPosition": 35,
+          "tacticPosition": 44,
           "startMinute": 0,
           "endMinute": null
         }
@@ -1148,7 +1148,7 @@
           "endMinute": null
         }
       ],
-      "tactic": "4-2-3-1",
+      "tactic": "4-3-3",
       "coaches": [
         {
           "id": 10012,
