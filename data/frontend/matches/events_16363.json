@@ -1581,6 +1581,28 @@
       "deleted": null
     },
     {
+      "id": 190,
+      "type": "Photo",
+      "action": null,
+      "time": 69,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": null,
+      "gameStateNumber": null,
+      "periodNumber": null,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": {
+        "id": 190,
+        "title": "",
+        "description": "",
+        "author": "«Спартак-Москва»"
+      },
+      "deleted": null
+    },
+    {
       "id": 68571,
       "type": "EventAdded",
       "action": "Substitution",
