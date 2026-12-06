@@ -2051,6 +2051,23 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68499,
+      "type": "EventAdded",
+      "action": "Corner",
+      "time": 90,
+      "extra": 1,
+      "player1": null,
+      "player2": null,
+      "club": 264,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
