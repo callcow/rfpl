@@ -233,6 +233,58 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68517,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 13,
+      "extra": null,
+      "player1": {
+        "id": 25056,
+        "name": "Роберто",
+        "lastname": "Фернандес Урбиета",
+        "nickname": "",
+        "keyword": "Fernandes-Urbieta-Roberto",
+        "amplua": 1,
+        "public_lastname": "Фернандес",
+        "public_name": "Роберто"
+      },
+      "player2": null,
+      "club": 7,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68518,
+      "type": "EventAdded",
+      "action": "YellowCard",
+      "time": 13,
+      "extra": null,
+      "player1": {
+        "id": 25056,
+        "name": "Роберто",
+        "lastname": "Фернандес Урбиета",
+        "nickname": "",
+        "keyword": "Fernandes-Urbieta-Roberto",
+        "amplua": 1,
+        "public_lastname": "Фернандес",
+        "public_name": "Роберто"
+      },
+      "player2": null,
+      "club": 7,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
