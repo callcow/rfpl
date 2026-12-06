@@ -1296,6 +1296,58 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68470,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 61,
+      "extra": null,
+      "player1": {
+        "id": 25780,
+        "name": "Альберт",
+        "lastname": "Габараев",
+        "nickname": "",
+        "keyword": "Gabaraev-Albert",
+        "amplua": 1,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 264,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68471,
+      "type": "EventAdded",
+      "action": "YellowCard",
+      "time": 61,
+      "extra": null,
+      "player1": {
+        "id": 25780,
+        "name": "Альберт",
+        "lastname": "Габараев",
+        "nickname": "",
+        "keyword": "Gabaraev-Albert",
+        "amplua": 1,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 264,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
