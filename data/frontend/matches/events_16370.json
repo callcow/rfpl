@@ -442,6 +442,32 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68439,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 28,
+      "extra": null,
+      "player1": {
+        "id": 26144,
+        "name": "Клейтон",
+        "lastname": "Сампайо Перейра",
+        "nickname": "Клейтон",
+        "keyword": "Clayton",
+        "amplua": 1,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 264,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
