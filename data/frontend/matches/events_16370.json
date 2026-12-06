@@ -1513,6 +1513,58 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68478,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 69,
+      "extra": null,
+      "player1": {
+        "id": 22521,
+        "name": "Андрей",
+        "lastname": "Лангович",
+        "nickname": "",
+        "keyword": "Langovich-Andrey",
+        "amplua": 1,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 11,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68479,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 70,
+      "extra": null,
+      "player1": {
+        "id": 26144,
+        "name": "Клейтон",
+        "lastname": "Сампайо Перейра",
+        "nickname": "Клейтон",
+        "keyword": "Clayton",
+        "amplua": 1,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 264,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
