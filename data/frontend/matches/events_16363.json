@@ -311,6 +311,32 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68520,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 19,
+      "extra": null,
+      "player1": {
+        "id": 25973,
+        "name": "Кристофер Морис",
+        "lastname": "Ву",
+        "nickname": "",
+        "keyword": "Wooh-Christopher-Maurice",
+        "amplua": 1,
+        "public_lastname": "Ву",
+        "public_name": "Кристофер"
+      },
+      "player2": null,
+      "club": 1,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
