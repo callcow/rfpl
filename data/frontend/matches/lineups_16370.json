@@ -1324,7 +1324,7 @@
           "captain": false,
           "tacticPosition": 46,
           "startMinute": 0,
-          "endMinute": null
+          "endMinute": 90
         },
         {
           "id": 21327,
@@ -1477,7 +1477,7 @@
           "amplua": 3,
           "captain": false,
           "tacticPosition": null,
-          "startMinute": null,
+          "startMinute": 90,
           "endMinute": null
         }
       ],
