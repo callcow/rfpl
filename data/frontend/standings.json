@@ -1,5 +1,27 @@
 [
   {
+    "clubId": 7,
+    "club": "Динамо М",
+    "played": 17,
+    "won": 11,
+    "drawn": 3,
+    "lost": 3,
+    "goalsFor": 27,
+    "goalsAgainst": 15,
+    "points": 36,
+    "maxPoints": 51,
+    "position": 1,
+    "goalDiff": 12,
+    "pointsPercent": 70.6,
+    "form": [
+      "w",
+      "w",
+      "d",
+      "d",
+      "w"
+    ]
+  },
+  {
     "clubId": 3,
     "club": "Зенит",
     "played": 17,
@@ -10,7 +32,7 @@
     "goalsAgainst": 20,
     "points": 35,
     "maxPoints": 51,
-    "position": 1,
+    "position": 2,
     "goalDiff": 18,
     "pointsPercent": 68.6,
     "form": [
@@ -22,47 +44,25 @@
     ]
   },
   {
-    "clubId": 7,
-    "club": "Динамо М",
-    "played": 16,
-    "won": 10,
-    "drawn": 3,
-    "lost": 3,
-    "goalsFor": 24,
-    "goalsAgainst": 14,
-    "points": 33,
-    "maxPoints": 48,
-    "position": 2,
-    "goalDiff": 10,
-    "pointsPercent": 68.8,
-    "form": [
-      "l",
-      "w",
-      "w",
-      "d",
-      "d"
-    ]
-  },
-  {
     "clubId": 1,
     "club": "Спартак",
-    "played": 16,
+    "played": 17,
     "won": 9,
     "drawn": 4,
-    "lost": 3,
-    "goalsFor": 28,
-    "goalsAgainst": 12,
+    "lost": 4,
+    "goalsFor": 29,
+    "goalsAgainst": 15,
     "points": 31,
-    "maxPoints": 48,
+    "maxPoints": 51,
     "position": 3,
-    "goalDiff": 16,
-    "pointsPercent": 64.6,
+    "goalDiff": 14,
+    "pointsPercent": 60.8,
     "form": [
-      "l",
       "w",
       "w",
       "d",
-      "d"
+      "d",
+      "l"
     ]
   },
   {

@@ -5,15 +5,15 @@
     {
       "id": 16363,
       "date": "2026-12-06UTC17:00:00",
-      "status": 3,
+      "status": 4,
       "clubH": 1,
       "clubA": 7,
       "goalH": 1,
       "goalA": 3,
       "city": "Москва",
       "stadium": "«Лукойл Арена»",
-      "wid": 17246540,
-      "stream": "aHR0cHM6Ly9ibC52aWRlby5tYXRjaHR2LnJ1L21lZGlhL3BsYXlsaXN0L2ZyZWVfZmNjZDJmZGQ3Y2ZiYWE1YjRjNDI4YjBkMmFhZDRhNzQvMTdfMTA0NDE2MS8yMTYwLzY2ZGFhNjZlYmM5Njk5MjJhZDIyNzU1ZjA4YWQxNzc3LzQ5NTIyNDY0MDIubTN1OD90eXBlX2lkPTYmc3I9MjYmd2lkdGg9MTAwJTI1JmhlaWdodD0xMDAlMjUmZGlzYWJsZV9zaGFyZT0xJmxpdmU9MTUmb2w9MSZib29rbWFrZXI9MSZzPTdmMjZkODQzOGU0MDM0NzJjZDFkMDA5Mzk3YTJkNWQ1"
+      "wid": null,
+      "stream": null
     },
     {
       "id": 16364,
