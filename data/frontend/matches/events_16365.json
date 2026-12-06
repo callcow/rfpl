@@ -86,6 +86,84 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68610,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 7,
+      "extra": null,
+      "player1": {
+        "id": 25991,
+        "name": "Андерсон",
+        "lastname": "Арройо Кордоба",
+        "nickname": "",
+        "keyword": "Arroyo-Cordoba-Anderson",
+        "amplua": 1,
+        "public_lastname": "Арройо",
+        "public_name": "Андерсон"
+      },
+      "player2": null,
+      "club": 4,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68611,
+      "type": "EventAdded",
+      "action": "AppointedPenalty",
+      "time": 8,
+      "extra": null,
+      "player1": {
+        "id": 25288,
+        "name": "Лукас Рене",
+        "lastname": "Оласа Катрофе",
+        "nickname": "",
+        "keyword": "Olasa-Katrofe-Lukas-Rene",
+        "amplua": 1,
+        "public_lastname": "Оласа",
+        "public_name": "Лукас"
+      },
+      "player2": null,
+      "club": 584,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": false,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68612,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 10,
+      "extra": null,
+      "player1": {
+        "id": 25084,
+        "name": "Жоау Педру",
+        "lastname": "Фортеш Батчиеза",
+        "nickname": "Батчи",
+        "keyword": "Fortesh-Bashieza-Zhoao-Pedru",
+        "amplua": 2,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 584,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
