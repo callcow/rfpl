@@ -513,6 +513,32 @@
       "deleted": null
     },
     {
+      "id": 68445,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 29,
+      "extra": null,
+      "player1": {
+        "id": 24266,
+        "name": "Виктор",
+        "lastname": "Мелёхин",
+        "nickname": null,
+        "keyword": "Melehin-Viktor",
+        "amplua": 1,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 11,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
       "id": 68442,
       "type": "EventAdded",
       "action": "Foul",
@@ -567,8 +593,34 @@
     {
       "id": 68444,
       "type": "EventAdded",
-      "action": "Foul",
+      "action": "Offside",
       "time": 33,
+      "extra": null,
+      "player1": {
+        "id": 23021,
+        "name": "Николай",
+        "lastname": "Гиоргобиани",
+        "nickname": "",
+        "keyword": "Giorgobiani-Nikolay",
+        "amplua": 2,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 264,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68446,
+      "type": "EventAdded",
+      "action": "Offside",
+      "time": 34,
       "extra": null,
       "player1": {
         "id": 23021,
