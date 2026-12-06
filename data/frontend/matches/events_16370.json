@@ -1834,6 +1834,49 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68491,
+      "type": "EventAdded",
+      "action": "Corner",
+      "time": 82,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": 264,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68492,
+      "type": "EventAdded",
+      "action": "Goal",
+      "time": 82,
+      "extra": null,
+      "player1": {
+        "id": 16238,
+        "name": "Равиль",
+        "lastname": "Нетфуллин",
+        "nickname": null,
+        "keyword": "Netfullin-Ravil",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 264,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
