@@ -283,17 +283,17 @@
       "deleted": null
     },
     {
-      "id": 68617,
+      "id": 68643,
       "type": "EventAdded",
-      "action": "Shot",
+      "action": "Foul",
       "time": 14,
       "extra": null,
       "player1": {
-        "id": 24749,
-        "name": "Никита",
-        "lastname": "Лобов",
+        "id": 23455,
+        "name": "Егор",
+        "lastname": "Тесленко",
         "nickname": "",
-        "keyword": "Lobov-Nikita",
+        "keyword": "Teslenko-Egor",
         "amplua": 1,
         "public_lastname": null,
         "public_name": null
