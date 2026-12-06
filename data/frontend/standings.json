@@ -44,6 +44,28 @@
     ]
   },
   {
+    "clubId": 584,
+    "club": "Краснодар",
+    "played": 17,
+    "won": 8,
+    "drawn": 7,
+    "lost": 2,
+    "goalsFor": 28,
+    "goalsAgainst": 20,
+    "points": 31,
+    "maxPoints": 51,
+    "position": 3,
+    "goalDiff": 8,
+    "pointsPercent": 60.8,
+    "form": [
+      "l",
+      "w",
+      "d",
+      "d",
+      "w"
+    ]
+  },
+  {
     "clubId": 1,
     "club": "Спартак",
     "played": 17,
@@ -54,7 +76,7 @@
     "goalsAgainst": 15,
     "points": 31,
     "maxPoints": 51,
-    "position": 3,
+    "position": 4,
     "goalDiff": 14,
     "pointsPercent": 60.8,
     "form": [
@@ -63,28 +85,6 @@
       "d",
       "d",
       "l"
-    ]
-  },
-  {
-    "clubId": 584,
-    "club": "Краснодар",
-    "played": 16,
-    "won": 7,
-    "drawn": 7,
-    "lost": 2,
-    "goalsFor": 27,
-    "goalsAgainst": 20,
-    "points": 28,
-    "maxPoints": 48,
-    "position": 4,
-    "goalDiff": 7,
-    "pointsPercent": 58.3,
-    "form": [
-      "d",
-      "l",
-      "w",
-      "d",
-      "d"
     ]
   },
   {
@@ -156,23 +156,23 @@
   {
     "clubId": 4,
     "club": "Рубин",
-    "played": 16,
+    "played": 17,
     "won": 6,
     "drawn": 6,
-    "lost": 4,
+    "lost": 5,
     "goalsFor": 20,
-    "goalsAgainst": 19,
+    "goalsAgainst": 20,
     "points": 24,
-    "maxPoints": 48,
+    "maxPoints": 51,
     "position": 8,
-    "goalDiff": 1,
-    "pointsPercent": 50.0,
+    "goalDiff": 0,
+    "pointsPercent": 47.1,
     "form": [
-      "l",
       "w",
       "w",
       "w",
-      "w"
+      "w",
+      "l"
     ]
   },
   {

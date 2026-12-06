@@ -3210,27 +3210,21 @@
         "goalA": 0,
         "date": "2026-12-06UTC19:30:00",
         "matchDateStatus": true,
-        "status": 3,
-        "dateStartStatus": "2026-12-06UTC20:44:06",
+        "status": 4,
+        "dateStartStatus": "2026-12-06UTC21:34:39",
         "city": "Краснодар",
         "stadium": "«Ozon Арена»",
         "broadcastLink": "https://video.matchtv.ru/iframe/feed/start/na_65006e5a7aa8fa71e23999bf484664e3_hd/17_1044479/f276cb12b49c2500a52cbdea54a31eb1/4952252535?type_id=6&sr=13&width=100%25&height=100%25&disable_share=1",
         "videoReviewLink": "",
         "ticketsLink": "https://fckrasnodar.ru/stadium/tickets/?utm_source=premierliga&utm_medium=button&utm_campaign=site&utm_content=clubpage#grafik-tab",
-        "winline": {
-          "outcome1": 1.75,
-          "outcome2": 3.75,
-          "outcome3": 5.2,
-          "link": "https://winline.ru/plus/17246541",
-          "erid": "2W5zFJATCn6"
-        },
+        "winline": null,
         "comments": "",
         "tvChannel1": 1,
         "tvChannel2": 2,
         "countVideos": null,
         "winlineMatchTour": false,
-        "fairplayClub1": 0,
-        "fairplayClub2": 0
+        "fairplayClub1": 1,
+        "fairplayClub2": 2
       },
       {
         "id": 16366,
