@@ -3338,12 +3338,12 @@
         "id": 16370,
         "clubH": 264,
         "clubA": 11,
-        "goalH": null,
-        "goalA": null,
+        "goalH": 0,
+        "goalA": 0,
         "date": "2026-12-06UTC14:30:00",
         "matchDateStatus": true,
-        "status": 0,
-        "dateStartStatus": "-0001-11-30UTC00:00:00",
+        "status": 1,
+        "dateStartStatus": "2026-12-06UTC14:31:55",
         "city": "Воронеж",
         "stadium": "«Факел»",
         "broadcastLink": "https://video.matchtv.ru/iframe/feed/start/na_db35fa2a84b0dd2797fb32ffb996a403_hd/17_1044457/9bc9edd98002b872184a6dc0e668713a/4951971396?type_id=6&sr=13&width=100%25&height=100%25&disable_share=1",
@@ -3361,8 +3361,8 @@
         "tvChannel2": 0,
         "countVideos": null,
         "winlineMatchTour": false,
-        "fairplayClub1": null,
-        "fairplayClub2": null
+        "fairplayClub1": 0,
+        "fairplayClub2": 0
       }
     ]
   },
