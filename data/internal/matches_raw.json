@@ -3158,12 +3158,12 @@
         "id": 16363,
         "clubH": 1,
         "clubA": 7,
-        "goalH": null,
-        "goalA": null,
+        "goalH": 0,
+        "goalA": 0,
         "date": "2026-12-06UTC17:00:00",
         "matchDateStatus": true,
-        "status": 0,
-        "dateStartStatus": "-0001-11-30UTC00:00:00",
+        "status": 1,
+        "dateStartStatus": "2026-12-06UTC17:07:27",
         "city": "Москва",
         "stadium": "«Лукойл Арена»",
         "broadcastLink": "https://video.matchtv.ru/iframe/feed/start/na_fccd2fdd7cfbaa5b4c428b0d2aad4a74_hd/17_1044161/1c55b4ffd53f405f434b48f0014fc2bd/4951971412?type_id=6&sr=13&width=100%25&height=100%25&disable_share=1",
@@ -3181,8 +3181,8 @@
         "tvChannel2": 0,
         "countVideos": null,
         "winlineMatchTour": true,
-        "fairplayClub1": null,
-        "fairplayClub2": null
+        "fairplayClub1": 0,
+        "fairplayClub2": 0
       },
       {
         "id": 16364,
