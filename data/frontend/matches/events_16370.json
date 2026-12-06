@@ -1461,6 +1461,58 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68476,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 66,
+      "extra": null,
+      "player1": {
+        "id": 25838,
+        "name": "Белайди",
+        "lastname": "Пуси",
+        "nickname": "",
+        "keyword": "Pusi-Belajdi",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 264,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68477,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 68,
+      "extra": null,
+      "player1": {
+        "id": 22653,
+        "name": "Максим",
+        "lastname": "Турищев",
+        "nickname": "",
+        "keyword": "Turischev-Maksim",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 264,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
