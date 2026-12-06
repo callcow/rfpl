@@ -1964,7 +1964,16 @@
       "action": "Foul",
       "time": 81,
       "extra": null,
-      "player1": null,
+      "player1": {
+        "id": 25347,
+        "name": "Жоао Пауло",
+        "lastname": "де Соуза Марес",
+        "nickname": "Бителло",
+        "keyword": "de-Souza-Mares-Zhoao-Paulo",
+        "amplua": 2,
+        "public_lastname": "",
+        "public_name": ""
+      },
       "player2": null,
       "club": 7,
       "gameStateNumber": null,
