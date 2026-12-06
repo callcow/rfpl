@@ -2,6 +2,28 @@
   "protocol": [],
   "broadcast": [
     {
+      "id": 188,
+      "type": "Photo",
+      "action": null,
+      "time": null,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": null,
+      "gameStateNumber": null,
+      "periodNumber": null,
+      "timeSlot": "BeforeMatch",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": {
+        "id": 188,
+        "title": "",
+        "description": "",
+        "author": "«Спартак-Москва»"
+      },
+      "deleted": null
+    },
+    {
       "id": 68507,
       "type": "GamePeriodOpen",
       "action": null,
@@ -1138,6 +1160,32 @@
       "player1": null,
       "player2": null,
       "club": 1,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68554,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 54,
+      "extra": null,
+      "player1": {
+        "id": 25072,
+        "name": "Николас",
+        "lastname": "Маричаль Перес",
+        "nickname": "",
+        "keyword": "Marichal-Peres-Nikolas",
+        "amplua": 1,
+        "public_lastname": "Маричаль",
+        "public_name": "Николас"
+      },
+      "player2": null,
+      "club": 7,
       "gameStateNumber": null,
       "periodNumber": 2,
       "timeSlot": "SecondHalf",
