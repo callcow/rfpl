@@ -1479,7 +1479,7 @@
           "captain": false,
           "tacticPosition": 31,
           "startMinute": 0,
-          "endMinute": null
+          "endMinute": 41
         }
       ],
       "reserve": [
@@ -1488,7 +1488,7 @@
           "amplua": 0,
           "captain": false,
           "tacticPosition": null,
-          "startMinute": null,
+          "startMinute": 41,
           "endMinute": null
         },
         {
