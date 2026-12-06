@@ -3339,7 +3339,7 @@
         "clubH": 264,
         "clubA": 11,
         "goalH": 1,
-        "goalA": 1,
+        "goalA": 2,
         "date": "2026-12-06UTC14:30:00",
         "matchDateStatus": true,
         "status": 3,
@@ -3361,7 +3361,7 @@
         "tvChannel2": 0,
         "countVideos": null,
         "winlineMatchTour": false,
-        "fairplayClub1": 2,
+        "fairplayClub1": 3,
         "fairplayClub2": 4
       }
     ]
