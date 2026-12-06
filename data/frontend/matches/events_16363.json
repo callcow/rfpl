@@ -847,6 +847,84 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68542,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 42,
+      "extra": null,
+      "player1": {
+        "id": 25383,
+        "name": "Манфред Алонсо",
+        "lastname": "Угальде Арсе",
+        "nickname": "",
+        "keyword": "Ugalde-Arse-Manfred-Alonso",
+        "amplua": 3,
+        "public_lastname": "Угальде",
+        "public_name": "Манфред"
+      },
+      "player2": null,
+      "club": 1,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68543,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 43,
+      "extra": null,
+      "player1": {
+        "id": 26089,
+        "name": "Виктор",
+        "lastname": "Парада Гонсалес",
+        "nickname": "",
+        "keyword": "Parada-Gonzalez-Victor",
+        "amplua": 1,
+        "public_lastname": "Парада",
+        "public_name": "Виктор"
+      },
+      "player2": null,
+      "club": 1,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68544,
+      "type": "EventAdded",
+      "action": "YellowCard",
+      "time": 43,
+      "extra": null,
+      "player1": {
+        "id": 26089,
+        "name": "Виктор",
+        "lastname": "Парада Гонсалес",
+        "nickname": "",
+        "keyword": "Parada-Gonzalez-Victor",
+        "amplua": 1,
+        "public_lastname": "Парада",
+        "public_name": "Виктор"
+      },
+      "player2": null,
+      "club": 1,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
