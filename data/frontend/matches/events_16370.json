@@ -407,6 +407,41 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68438,
+      "type": "EventAdded",
+      "action": "Substitution",
+      "time": 25,
+      "extra": null,
+      "player1": {
+        "id": 25144,
+        "name": "Матвей",
+        "lastname": "Бардачёв",
+        "nickname": "",
+        "keyword": "Bardachev-Matvey",
+        "amplua": 1,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": {
+        "id": 17100,
+        "name": "Юрий",
+        "lastname": "Журавлёв",
+        "nickname": null,
+        "keyword": "Zhuravlev-Urii",
+        "amplua": 1,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "club": 264,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
