@@ -1039,6 +1039,32 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68649,
+      "type": "EventAdded",
+      "action": "Offside",
+      "time": 54,
+      "extra": null,
+      "player1": {
+        "id": 26174,
+        "name": "Эдди Антони",
+        "lastname": "Сальседо Мора",
+        "nickname": "",
+        "keyword": "Salcedo-Mora-Eddie-Anthony",
+        "amplua": 3,
+        "public_lastname": "Сальседо",
+        "public_name": "Эдди"
+      },
+      "player2": null,
+      "club": 4,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
