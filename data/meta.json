@@ -1,12 +1,11 @@
 {
-  "last_updated": "2026-12-06T16:30:52.025430+00:00",
+  "last_updated": "2026-12-06T16:35:18.523432+00:00",
   "import_status": {
     "api_ok": true,
     "from_archive": [],
     "errors": [],
     "warnings": [
       "Матч 16363: нет ['winline', 'ticketsLink', 'broadcastLink']",
-      "Матч 16363: завершён, но события пустые",
       "Матч 16364: нет ['winline', 'ticketsLink', 'broadcastLink']",
       "Матч 16365: нет ['winline', 'ticketsLink', 'broadcastLink']",
       "Матч 16366: нет ['winline', 'ticketsLink', 'broadcastLink']",
