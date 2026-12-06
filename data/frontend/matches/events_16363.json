@@ -121,6 +121,58 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68512,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 7,
+      "extra": null,
+      "player1": {
+        "id": 25347,
+        "name": "Жоао Пауло",
+        "lastname": "де Соуза Марес",
+        "nickname": "Бителло",
+        "keyword": "de-Souza-Mares-Zhoao-Paulo",
+        "amplua": 2,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 7,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68513,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 8,
+      "extra": null,
+      "player1": {
+        "id": 22537,
+        "name": "Константин",
+        "lastname": "Тюкавин",
+        "nickname": "",
+        "keyword": "Tyukavin-Konstantin",
+        "amplua": 3,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 7,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
