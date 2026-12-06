@@ -43,6 +43,41 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68423,
+      "type": "EventAdded",
+      "action": "Goal",
+      "time": 4,
+      "extra": null,
+      "player1": {
+        "id": 23021,
+        "name": "Николай",
+        "lastname": "Гиоргобиани",
+        "nickname": "",
+        "keyword": "Giorgobiani-Nikolay",
+        "amplua": 2,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": {
+        "id": 24740,
+        "name": "Абдула",
+        "lastname": "Багамаев",
+        "nickname": null,
+        "keyword": "Bagamaev-Abdula",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "club": 264,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
