@@ -310,6 +310,28 @@
       "deleted": null
     },
     {
+      "id": 184,
+      "type": "Photo",
+      "action": null,
+      "time": 16,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": null,
+      "gameStateNumber": null,
+      "periodNumber": null,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": {
+        "id": 184,
+        "title": "",
+        "description": "",
+        "author": "«Факел»"
+      },
+      "deleted": null
+    },
+    {
       "id": 68433,
       "type": "EventAdded",
       "action": "Shot",
