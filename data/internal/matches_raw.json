@@ -3170,9 +3170,9 @@
         "videoReviewLink": "",
         "ticketsLink": "https://tickets.spartak.com/?utm_source=rpl&utm_medium=button&utm_campaign=tickets",
         "winline": {
-          "outcome1": 2.12,
+          "outcome1": 2.17,
           "outcome2": 3.75,
-          "outcome3": 3.2,
+          "outcome3": 3.3,
           "link": "https://winline.ru/plus/17246540",
           "erid": "2W5zFJ33GNN"
         },
@@ -3224,9 +3224,9 @@
         "videoReviewLink": "",
         "ticketsLink": "https://fckrasnodar.ru/stadium/tickets/?utm_source=premierliga&utm_medium=button&utm_campaign=site&utm_content=clubpage#grafik-tab",
         "winline": {
-          "outcome1": 1.72,
-          "outcome2": 3.8,
-          "outcome3": 4.8,
+          "outcome1": 1.75,
+          "outcome2": 3.75,
+          "outcome3": 5.2,
           "link": "https://winline.ru/plus/17246541",
           "erid": "2W5zFJATCn6"
         },
@@ -3257,7 +3257,7 @@
         "comments": "",
         "tvChannel1": 2,
         "tvChannel2": 0,
-        "countVideos": null,
+        "countVideos": 1,
         "winlineMatchTour": false,
         "fairplayClub1": 3,
         "fairplayClub2": 3
@@ -3281,7 +3281,7 @@
         "comments": "",
         "tvChannel1": 2,
         "tvChannel2": 0,
-        "countVideos": null,
+        "countVideos": 1,
         "winlineMatchTour": false,
         "fairplayClub1": 1,
         "fairplayClub2": 4
@@ -3305,7 +3305,7 @@
         "comments": "",
         "tvChannel1": 2,
         "tvChannel2": 0,
-        "countVideos": null,
+        "countVideos": 1,
         "winlineMatchTour": false,
         "fairplayClub1": 3,
         "fairplayClub2": 1
@@ -3329,7 +3329,7 @@
         "comments": "",
         "tvChannel1": 1,
         "tvChannel2": 2,
-        "countVideos": null,
+        "countVideos": 1,
         "winlineMatchTour": false,
         "fairplayClub1": 4,
         "fairplayClub2": 4
@@ -3350,9 +3350,9 @@
         "videoReviewLink": "",
         "ticketsLink": "https://lk.fakelfc.ru/login?from=http://fakelfc.ru",
         "winline": {
-          "outcome1": 3.45,
-          "outcome2": 3.15,
-          "outcome3": 2.24,
+          "outcome1": 3.5,
+          "outcome2": 2.95,
+          "outcome3": 2.34,
           "link": "https://winline.ru/plus/17246539",
           "erid": "2W5zFHudKxe"
         },
