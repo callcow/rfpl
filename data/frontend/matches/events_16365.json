@@ -1621,6 +1621,32 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68672,
+      "type": "EventAdded",
+      "action": "Shot",
+      "time": 80,
+      "extra": null,
+      "player1": {
+        "id": 22612,
+        "name": "Илья",
+        "lastname": "Вахания",
+        "nickname": "",
+        "keyword": "Vahaniya-Ilya",
+        "amplua": 1,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 584,
+      "gameStateNumber": null,
+      "periodNumber": 2,
+      "timeSlot": "SecondHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
