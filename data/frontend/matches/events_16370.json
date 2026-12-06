@@ -537,6 +537,58 @@
       "varCode": null,
       "photo": null,
       "deleted": null
+    },
+    {
+      "id": 68443,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 30,
+      "extra": null,
+      "player1": {
+        "id": 26129,
+        "name": "Ходейфа",
+        "lastname": "Эль-Мхассани",
+        "nickname": "",
+        "keyword": "Elmhassani-Hodaifa",
+        "amplua": 1,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 264,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68444,
+      "type": "EventAdded",
+      "action": "Foul",
+      "time": 33,
+      "extra": null,
+      "player1": {
+        "id": 23021,
+        "name": "Николай",
+        "lastname": "Гиоргобиани",
+        "nickname": "",
+        "keyword": "Giorgobiani-Nikolay",
+        "amplua": 2,
+        "public_lastname": "",
+        "public_name": ""
+      },
+      "player2": null,
+      "club": 264,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
     }
   ]
 }
