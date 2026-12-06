@@ -196,5 +196,12 @@
     "lastname": "Белоруков",
     "citizenship": null,
     "club": null
+  },
+  "10033": {
+    "id": 10033,
+    "name": "Виталий",
+    "lastname": "Корнеев",
+    "citizenship": null,
+    "club": null
   }
 }

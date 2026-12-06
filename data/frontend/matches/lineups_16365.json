@@ -1,15 +1,1465 @@
 {
   "protocol": {
-    "clubH": [],
-    "clubA": []
+    "clubH": {
+      "players": [
+        {
+          "id": 22841,
+          "lastname": "Агкацев",
+          "name": "Станислав",
+          "nickname": "",
+          "number": 1,
+          "keyword": "Agkacev-Stanislav",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 26151,
+          "lastname": "Родригес Гонсалес",
+          "name": "Алекс Майсон",
+          "nickname": "",
+          "number": 2,
+          "keyword": "Rodriguez-Gonzalez-Alex-Maizon",
+          "public_lastname": "Родригес",
+          "public_name": "Майсон"
+        },
+        {
+          "id": 25894,
+          "lastname": "Роша Мендес Жуниор",
+          "name": "Жубал",
+          "nickname": "Жубал",
+          "number": 5,
+          "keyword": "Rocha-Mendes-Junior-Jubal",
+          "public_lastname": "",
+          "public_name": ""
+        },
+        {
+          "id": 25087,
+          "lastname": "Гонсалвеш Перейра де Пина",
+          "name": "Кевин Ленини",
+          "nickname": "Кевин Пина",
+          "number": 6,
+          "keyword": "Gonsalvesh-Pereyra-de-Pina-Kevin-Lenini",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 24645,
+          "lastname": "Кордоба Копете",
+          "name": "Джон Андрес",
+          "nickname": "",
+          "number": 9,
+          "keyword": "Kordoba-Kopete-Dzhon-Andres",
+          "public_lastname": "Кордоба",
+          "public_name": "Джон"
+        },
+        {
+          "id": 17789,
+          "lastname": "Воробьёв",
+          "name": "Дмитрий",
+          "nickname": "",
+          "number": 10,
+          "keyword": "Vorobev-Dmitriy",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 25084,
+          "lastname": "Фортеш Батчиеза",
+          "name": "Жоау Педру",
+          "nickname": "Батчи",
+          "number": 11,
+          "keyword": "Fortesh-Bashieza-Zhoao-Pedru",
+          "public_lastname": "",
+          "public_name": ""
+        },
+        {
+          "id": 25288,
+          "lastname": "Оласа Катрофе",
+          "name": "Лукас Рене",
+          "nickname": "",
+          "number": 15,
+          "keyword": "Olasa-Katrofe-Lukas-Rene",
+          "public_lastname": "Оласа",
+          "public_name": "Лукас"
+        },
+        {
+          "id": 22612,
+          "lastname": "Вахания",
+          "name": "Илья",
+          "nickname": "",
+          "number": 40,
+          "keyword": "Vahaniya-Ilya",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 21519,
+          "lastname": "Уткин",
+          "name": "Даниил",
+          "nickname": "",
+          "number": 47,
+          "keyword": "Utkin-Daniil",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 21945,
+          "lastname": "Черников",
+          "name": "Александр",
+          "nickname": "",
+          "number": 53,
+          "keyword": "Chernikov-Aleksandr-Evgenevich",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 25313,
+          "lastname": "Тормена де Фариас",
+          "name": "Витор",
+          "nickname": "",
+          "number": 3,
+          "keyword": "Tormena-De-Farias-Vitor",
+          "public_lastname": "Тормена",
+          "public_name": "Витор"
+        },
+        {
+          "id": 23430,
+          "lastname": "Корякин",
+          "name": "Александр",
+          "nickname": null,
+          "number": 16,
+          "keyword": "Koryakin-Aleksandr",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 22971,
+          "lastname": "Пальцев",
+          "name": "Валентин",
+          "nickname": "",
+          "number": 17,
+          "keyword": "Palcev-Valentin",
+          "public_lastname": "",
+          "public_name": ""
+        },
+        {
+          "id": 9921,
+          "lastname": "Оздоев",
+          "name": "Магомед",
+          "nickname": "",
+          "number": 21,
+          "keyword": "Ozdoev-Magomed",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 24767,
+          "lastname": "Буркин",
+          "name": "Ефим",
+          "nickname": "",
+          "number": 27,
+          "keyword": "Burkin-Efim",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 24784,
+          "lastname": "Гусейнов",
+          "name": "Эльдар",
+          "nickname": "",
+          "photo": null,
+          "number": 29,
+          "keyword": "Guseynov-Eldar",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 26138,
+          "lastname": "Шаленко",
+          "name": "Дмитрий",
+          "nickname": "",
+          "number": 39,
+          "keyword": "Shalenko-Dmitriy",
+          "public_lastname": "",
+          "public_name": ""
+        },
+        {
+          "id": 11062,
+          "lastname": "Петров",
+          "name": "Сергей",
+          "nickname": "",
+          "number": 98,
+          "keyword": "Petrov-Sergey",
+          "public_lastname": null,
+          "public_name": null
+        }
+      ],
+      "main": [
+        {
+          "id": 22841,
+          "amplua": 0,
+          "captain": false
+        },
+        {
+          "id": 26151,
+          "amplua": 1,
+          "captain": false
+        },
+        {
+          "id": 25894,
+          "amplua": 1,
+          "captain": false
+        },
+        {
+          "id": 25087,
+          "amplua": 2,
+          "captain": false
+        },
+        {
+          "id": 24645,
+          "amplua": 3,
+          "captain": true
+        },
+        {
+          "id": 17789,
+          "amplua": 3,
+          "captain": false
+        },
+        {
+          "id": 25084,
+          "amplua": 2,
+          "captain": false
+        },
+        {
+          "id": 25288,
+          "amplua": 1,
+          "captain": false
+        },
+        {
+          "id": 22612,
+          "amplua": 1,
+          "captain": false
+        },
+        {
+          "id": 21519,
+          "amplua": 2,
+          "captain": false
+        },
+        {
+          "id": 21945,
+          "amplua": 2,
+          "captain": false
+        }
+      ],
+      "reserve": [
+        {
+          "id": 25313,
+          "amplua": 1,
+          "captain": false
+        },
+        {
+          "id": 23430,
+          "amplua": 0,
+          "captain": false
+        },
+        {
+          "id": 22971,
+          "amplua": 1,
+          "captain": false
+        },
+        {
+          "id": 9921,
+          "amplua": 2,
+          "captain": false
+        },
+        {
+          "id": 24767,
+          "amplua": 2,
+          "captain": false
+        },
+        {
+          "id": 24784,
+          "amplua": 3,
+          "captain": false
+        },
+        {
+          "id": 26138,
+          "amplua": 0,
+          "captain": false
+        },
+        {
+          "id": 11062,
+          "amplua": 1,
+          "captain": false
+        }
+      ],
+      "coaches": [
+        {
+          "id": 10033,
+          "photo": null,
+          "lastname": "Корнеев",
+          "name": "Виталий",
+          "position": "Тренер по физической подготовке",
+          "keyword": ""
+        }
+      ]
+    },
+    "clubA": {
+      "players": [
+        {
+          "id": 23455,
+          "lastname": "Тесленко",
+          "name": "Егор",
+          "nickname": "",
+          "number": 2,
+          "keyword": "Teslenko-Egor",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 25209,
+          "lastname": "Вуячич",
+          "name": "Игор",
+          "nickname": "",
+          "number": 5,
+          "keyword": "Vuyachich-Igor",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 25252,
+          "lastname": "Иву",
+          "name": "Угочукву Христас",
+          "nickname": "",
+          "number": 6,
+          "keyword": "Ivu-Ugochukvu-Hristas",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 24081,
+          "lastname": "Бабаев",
+          "name": "Ульви",
+          "nickname": "",
+          "number": 7,
+          "keyword": "Babaev-Ulvi",
+          "public_lastname": "",
+          "public_name": ""
+        },
+        {
+          "id": 25571,
+          "lastname": "Йочич",
+          "name": "Богдан",
+          "nickname": "",
+          "number": 8,
+          "keyword": "Yochich-Bogdan",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 26174,
+          "lastname": "Сальседо Мора",
+          "name": "Эдди Антони",
+          "nickname": "",
+          "number": 10,
+          "keyword": "Salcedo-Mora-Eddie-Anthony",
+          "public_lastname": "Сальседо",
+          "public_name": "Эдди"
+        },
+        {
+          "id": 25991,
+          "lastname": "Арройо Кордоба",
+          "name": "Андерсон",
+          "nickname": "",
+          "number": 12,
+          "keyword": "Arroyo-Cordoba-Anderson",
+          "public_lastname": "Арройо",
+          "public_name": "Андерсон"
+        },
+        {
+          "id": 25532,
+          "lastname": "Сааведра Пино",
+          "name": "Игнасио Антонио",
+          "nickname": "",
+          "number": 14,
+          "keyword": "Saavedra-Pino-Ignasio-Antonio",
+          "public_lastname": "Сааведра",
+          "public_name": "Игнасио"
+        },
+        {
+          "id": 21525,
+          "lastname": "Ставер",
+          "name": "Евгений",
+          "nickname": "",
+          "number": 38,
+          "keyword": "Staver-Evgeniy",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 23331,
+          "lastname": "Рожков",
+          "name": "Илья",
+          "nickname": "",
+          "number": 51,
+          "keyword": "Rozhkov-Ilya",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 24749,
+          "lastname": "Лобов",
+          "name": "Никита",
+          "nickname": "",
+          "number": 98,
+          "keyword": "Lobov-Nikita",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 25902,
+          "lastname": "Мальдонадо Мунгуйя",
+          "name": "Дениль Омар",
+          "nickname": "",
+          "number": 3,
+          "keyword": "Maldonado-Munguyya-Denil-Omar",
+          "public_lastname": "Мальдонадо",
+          "public_name": "Дениль"
+        },
+        {
+          "id": 26118,
+          "lastname": "Игнатьев",
+          "name": "Максим",
+          "nickname": null,
+          "number": 18,
+          "keyword": "Ignatev-Maksim",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 25757,
+          "lastname": "Ходжа",
+          "name": "Велдин",
+          "nickname": "",
+          "number": 22,
+          "keyword": "Hodzha-Veldin",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 9835,
+          "lastname": "Нигматуллин",
+          "name": "Артур",
+          "nickname": "",
+          "number": 25,
+          "keyword": "Nigmatullin-Artur",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 21352,
+          "lastname": "Грицаенко",
+          "name": "Алексей",
+          "nickname": "",
+          "number": 27,
+          "keyword": "Gricaenko-Aleksey",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 25994,
+          "lastname": "Сиве",
+          "name": "Жак Жюльен",
+          "nickname": "",
+          "number": 43,
+          "keyword": "Siwe-Jacques-Jullien",
+          "public_lastname": "Сиве",
+          "public_name": "Жак"
+        },
+        {
+          "id": 23206,
+          "lastname": "Моторин",
+          "name": "Даниил",
+          "nickname": "",
+          "number": 59,
+          "keyword": "Motorin-Daniil",
+          "public_lastname": "",
+          "public_name": ""
+        },
+        {
+          "id": 16964,
+          "lastname": "Кабутов",
+          "name": "Дмитрий",
+          "nickname": "",
+          "number": 70,
+          "keyword": "Kabutov-Dmitrii",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 25570,
+          "lastname": "Юкич",
+          "name": "Александар",
+          "nickname": "",
+          "number": 77,
+          "keyword": "Yukich-Aleksandar",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 23330,
+          "lastname": "Корец",
+          "name": "Никита",
+          "nickname": "",
+          "number": 86,
+          "keyword": "Korec-Nikita",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 25979,
+          "lastname": "Иванов",
+          "name": "Матвей",
+          "nickname": "",
+          "number": 89,
+          "keyword": "Ivanov-Matvey",
+          "public_lastname": "",
+          "public_name": ""
+        },
+        {
+          "id": 25410,
+          "lastname": "Шабанхаджай",
+          "name": "Дардан",
+          "nickname": "",
+          "number": 99,
+          "keyword": "Shabanhadzhay-Dardan",
+          "public_lastname": null,
+          "public_name": null
+        }
+      ],
+      "main": [
+        {
+          "id": 23455,
+          "amplua": 1,
+          "captain": false
+        },
+        {
+          "id": 25209,
+          "amplua": 1,
+          "captain": true
+        },
+        {
+          "id": 25252,
+          "amplua": 2,
+          "captain": false
+        },
+        {
+          "id": 24081,
+          "amplua": 2,
+          "captain": false
+        },
+        {
+          "id": 25571,
+          "amplua": 2,
+          "captain": false
+        },
+        {
+          "id": 26174,
+          "amplua": 3,
+          "captain": false
+        },
+        {
+          "id": 25991,
+          "amplua": 1,
+          "captain": false
+        },
+        {
+          "id": 25532,
+          "amplua": 2,
+          "captain": false
+        },
+        {
+          "id": 21525,
+          "amplua": 0,
+          "captain": false
+        },
+        {
+          "id": 23331,
+          "amplua": 1,
+          "captain": false
+        },
+        {
+          "id": 24749,
+          "amplua": 1,
+          "captain": false
+        }
+      ],
+      "reserve": [
+        {
+          "id": 25902,
+          "amplua": 1,
+          "captain": false
+        },
+        {
+          "id": 26118,
+          "amplua": 1,
+          "captain": false
+        },
+        {
+          "id": 25757,
+          "amplua": 2,
+          "captain": false
+        },
+        {
+          "id": 9835,
+          "amplua": 0,
+          "captain": false
+        },
+        {
+          "id": 21352,
+          "amplua": 1,
+          "captain": false
+        },
+        {
+          "id": 25994,
+          "amplua": 3,
+          "captain": false
+        },
+        {
+          "id": 23206,
+          "amplua": 3,
+          "captain": false
+        },
+        {
+          "id": 16964,
+          "amplua": 1,
+          "captain": false
+        },
+        {
+          "id": 25570,
+          "amplua": 2,
+          "captain": false
+        },
+        {
+          "id": 23330,
+          "amplua": 0,
+          "captain": false
+        },
+        {
+          "id": 25979,
+          "amplua": 2,
+          "captain": false
+        },
+        {
+          "id": 25410,
+          "amplua": 3,
+          "captain": false
+        }
+      ],
+      "coaches": [
+        {
+          "id": 6477,
+          "lastname": "Кузьмин",
+          "name": "Олег",
+          "position": "Главный тренер",
+          "keyword": ""
+        }
+      ]
+    }
   },
   "broadcast": {
     "hasTactic": false,
     "clubH": {
-      "coaches": []
+      "players": [
+        {
+          "id": 22841,
+          "lastname": "Агкацев",
+          "name": "Станислав",
+          "nickname": "",
+          "number": 1,
+          "keyword": "Agkacev-Stanislav",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 26151,
+          "lastname": "Родригес Гонсалес",
+          "name": "Алекс Майсон",
+          "nickname": "",
+          "number": 2,
+          "keyword": "Rodriguez-Gonzalez-Alex-Maizon",
+          "public_lastname": "Родригес",
+          "public_name": "Майсон"
+        },
+        {
+          "id": 25894,
+          "lastname": "Роша Мендес Жуниор",
+          "name": "Жубал",
+          "nickname": "Жубал",
+          "number": 5,
+          "keyword": "Rocha-Mendes-Junior-Jubal",
+          "public_lastname": "",
+          "public_name": ""
+        },
+        {
+          "id": 25087,
+          "lastname": "Гонсалвеш Перейра де Пина",
+          "name": "Кевин Ленини",
+          "nickname": "Кевин Пина",
+          "number": 6,
+          "keyword": "Gonsalvesh-Pereyra-de-Pina-Kevin-Lenini",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 24645,
+          "lastname": "Кордоба Копете",
+          "name": "Джон Андрес",
+          "nickname": "",
+          "number": 9,
+          "keyword": "Kordoba-Kopete-Dzhon-Andres",
+          "public_lastname": "Кордоба",
+          "public_name": "Джон"
+        },
+        {
+          "id": 17789,
+          "lastname": "Воробьёв",
+          "name": "Дмитрий",
+          "nickname": "",
+          "number": 10,
+          "keyword": "Vorobev-Dmitriy",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 25084,
+          "lastname": "Фортеш Батчиеза",
+          "name": "Жоау Педру",
+          "nickname": "Батчи",
+          "number": 11,
+          "keyword": "Fortesh-Bashieza-Zhoao-Pedru",
+          "public_lastname": "",
+          "public_name": ""
+        },
+        {
+          "id": 25288,
+          "lastname": "Оласа Катрофе",
+          "name": "Лукас Рене",
+          "nickname": "",
+          "number": 15,
+          "keyword": "Olasa-Katrofe-Lukas-Rene",
+          "public_lastname": "Оласа",
+          "public_name": "Лукас"
+        },
+        {
+          "id": 22612,
+          "lastname": "Вахания",
+          "name": "Илья",
+          "nickname": "",
+          "number": 40,
+          "keyword": "Vahaniya-Ilya",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 21519,
+          "lastname": "Уткин",
+          "name": "Даниил",
+          "nickname": "",
+          "number": 47,
+          "keyword": "Utkin-Daniil",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 21945,
+          "lastname": "Черников",
+          "name": "Александр",
+          "nickname": "",
+          "number": 53,
+          "keyword": "Chernikov-Aleksandr-Evgenevich",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 25313,
+          "lastname": "Тормена де Фариас",
+          "name": "Витор",
+          "nickname": "",
+          "number": 3,
+          "keyword": "Tormena-De-Farias-Vitor",
+          "public_lastname": "Тормена",
+          "public_name": "Витор"
+        },
+        {
+          "id": 23430,
+          "lastname": "Корякин",
+          "name": "Александр",
+          "nickname": null,
+          "number": 16,
+          "keyword": "Koryakin-Aleksandr",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 22971,
+          "lastname": "Пальцев",
+          "name": "Валентин",
+          "nickname": "",
+          "number": 17,
+          "keyword": "Palcev-Valentin",
+          "public_lastname": "",
+          "public_name": ""
+        },
+        {
+          "id": 9921,
+          "lastname": "Оздоев",
+          "name": "Магомед",
+          "nickname": "",
+          "number": 21,
+          "keyword": "Ozdoev-Magomed",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 24767,
+          "lastname": "Буркин",
+          "name": "Ефим",
+          "nickname": "",
+          "number": 27,
+          "keyword": "Burkin-Efim",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 24784,
+          "lastname": "Гусейнов",
+          "name": "Эльдар",
+          "nickname": "",
+          "photo": null,
+          "number": 29,
+          "keyword": "Guseynov-Eldar",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 26138,
+          "lastname": "Шаленко",
+          "name": "Дмитрий",
+          "nickname": "",
+          "number": 39,
+          "keyword": "Shalenko-Dmitriy",
+          "public_lastname": "",
+          "public_name": ""
+        },
+        {
+          "id": 11062,
+          "lastname": "Петров",
+          "name": "Сергей",
+          "nickname": "",
+          "number": 98,
+          "keyword": "Petrov-Sergey",
+          "public_lastname": null,
+          "public_name": null
+        }
+      ],
+      "main": [
+        {
+          "id": 22841,
+          "amplua": 0,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": 0,
+          "endMinute": null
+        },
+        {
+          "id": 26151,
+          "amplua": 1,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": 0,
+          "endMinute": null
+        },
+        {
+          "id": 25894,
+          "amplua": 1,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": 0,
+          "endMinute": null
+        },
+        {
+          "id": 25087,
+          "amplua": 2,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": 0,
+          "endMinute": null
+        },
+        {
+          "id": 24645,
+          "amplua": 3,
+          "captain": true,
+          "tacticPosition": null,
+          "startMinute": 0,
+          "endMinute": null
+        },
+        {
+          "id": 17789,
+          "amplua": 3,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": 0,
+          "endMinute": null
+        },
+        {
+          "id": 25084,
+          "amplua": 2,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": 0,
+          "endMinute": null
+        },
+        {
+          "id": 25288,
+          "amplua": 1,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": 0,
+          "endMinute": null
+        },
+        {
+          "id": 22612,
+          "amplua": 1,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": 0,
+          "endMinute": null
+        },
+        {
+          "id": 21519,
+          "amplua": 2,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": 0,
+          "endMinute": null
+        },
+        {
+          "id": 21945,
+          "amplua": 2,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": 0,
+          "endMinute": null
+        }
+      ],
+      "reserve": [
+        {
+          "id": 25313,
+          "amplua": 1,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": null,
+          "endMinute": null
+        },
+        {
+          "id": 23430,
+          "amplua": 0,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": null,
+          "endMinute": null
+        },
+        {
+          "id": 22971,
+          "amplua": 1,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": null,
+          "endMinute": null
+        },
+        {
+          "id": 9921,
+          "amplua": 2,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": null,
+          "endMinute": null
+        },
+        {
+          "id": 24767,
+          "amplua": 2,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": null,
+          "endMinute": null
+        },
+        {
+          "id": 24784,
+          "amplua": 3,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": null,
+          "endMinute": null
+        },
+        {
+          "id": 26138,
+          "amplua": 0,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": null,
+          "endMinute": null
+        },
+        {
+          "id": 11062,
+          "amplua": 1,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": null,
+          "endMinute": null
+        }
+      ],
+      "coaches": [
+        {
+          "id": 10033,
+          "photo": null,
+          "lastname": "Корнеев",
+          "name": "Виталий",
+          "position": "Тренер по физической подготовке",
+          "keyword": ""
+        }
+      ]
     },
     "clubA": {
-      "coaches": []
+      "players": [
+        {
+          "id": 23455,
+          "lastname": "Тесленко",
+          "name": "Егор",
+          "nickname": "",
+          "number": 2,
+          "keyword": "Teslenko-Egor",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 25209,
+          "lastname": "Вуячич",
+          "name": "Игор",
+          "nickname": "",
+          "number": 5,
+          "keyword": "Vuyachich-Igor",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 25252,
+          "lastname": "Иву",
+          "name": "Угочукву Христас",
+          "nickname": "",
+          "number": 6,
+          "keyword": "Ivu-Ugochukvu-Hristas",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 24081,
+          "lastname": "Бабаев",
+          "name": "Ульви",
+          "nickname": "",
+          "number": 7,
+          "keyword": "Babaev-Ulvi",
+          "public_lastname": "",
+          "public_name": ""
+        },
+        {
+          "id": 25571,
+          "lastname": "Йочич",
+          "name": "Богдан",
+          "nickname": "",
+          "number": 8,
+          "keyword": "Yochich-Bogdan",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 26174,
+          "lastname": "Сальседо Мора",
+          "name": "Эдди Антони",
+          "nickname": "",
+          "number": 10,
+          "keyword": "Salcedo-Mora-Eddie-Anthony",
+          "public_lastname": "Сальседо",
+          "public_name": "Эдди"
+        },
+        {
+          "id": 25991,
+          "lastname": "Арройо Кордоба",
+          "name": "Андерсон",
+          "nickname": "",
+          "number": 12,
+          "keyword": "Arroyo-Cordoba-Anderson",
+          "public_lastname": "Арройо",
+          "public_name": "Андерсон"
+        },
+        {
+          "id": 25532,
+          "lastname": "Сааведра Пино",
+          "name": "Игнасио Антонио",
+          "nickname": "",
+          "number": 14,
+          "keyword": "Saavedra-Pino-Ignasio-Antonio",
+          "public_lastname": "Сааведра",
+          "public_name": "Игнасио"
+        },
+        {
+          "id": 21525,
+          "lastname": "Ставер",
+          "name": "Евгений",
+          "nickname": "",
+          "number": 38,
+          "keyword": "Staver-Evgeniy",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 23331,
+          "lastname": "Рожков",
+          "name": "Илья",
+          "nickname": "",
+          "number": 51,
+          "keyword": "Rozhkov-Ilya",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 24749,
+          "lastname": "Лобов",
+          "name": "Никита",
+          "nickname": "",
+          "number": 98,
+          "keyword": "Lobov-Nikita",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 25902,
+          "lastname": "Мальдонадо Мунгуйя",
+          "name": "Дениль Омар",
+          "nickname": "",
+          "number": 3,
+          "keyword": "Maldonado-Munguyya-Denil-Omar",
+          "public_lastname": "Мальдонадо",
+          "public_name": "Дениль"
+        },
+        {
+          "id": 26118,
+          "lastname": "Игнатьев",
+          "name": "Максим",
+          "nickname": null,
+          "number": 18,
+          "keyword": "Ignatev-Maksim",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 25757,
+          "lastname": "Ходжа",
+          "name": "Велдин",
+          "nickname": "",
+          "number": 22,
+          "keyword": "Hodzha-Veldin",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 9835,
+          "lastname": "Нигматуллин",
+          "name": "Артур",
+          "nickname": "",
+          "number": 25,
+          "keyword": "Nigmatullin-Artur",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 21352,
+          "lastname": "Грицаенко",
+          "name": "Алексей",
+          "nickname": "",
+          "number": 27,
+          "keyword": "Gricaenko-Aleksey",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 25994,
+          "lastname": "Сиве",
+          "name": "Жак Жюльен",
+          "nickname": "",
+          "number": 43,
+          "keyword": "Siwe-Jacques-Jullien",
+          "public_lastname": "Сиве",
+          "public_name": "Жак"
+        },
+        {
+          "id": 23206,
+          "lastname": "Моторин",
+          "name": "Даниил",
+          "nickname": "",
+          "number": 59,
+          "keyword": "Motorin-Daniil",
+          "public_lastname": "",
+          "public_name": ""
+        },
+        {
+          "id": 16964,
+          "lastname": "Кабутов",
+          "name": "Дмитрий",
+          "nickname": "",
+          "number": 70,
+          "keyword": "Kabutov-Dmitrii",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 25570,
+          "lastname": "Юкич",
+          "name": "Александар",
+          "nickname": "",
+          "number": 77,
+          "keyword": "Yukich-Aleksandar",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 23330,
+          "lastname": "Корец",
+          "name": "Никита",
+          "nickname": "",
+          "number": 86,
+          "keyword": "Korec-Nikita",
+          "public_lastname": null,
+          "public_name": null
+        },
+        {
+          "id": 25979,
+          "lastname": "Иванов",
+          "name": "Матвей",
+          "nickname": "",
+          "number": 89,
+          "keyword": "Ivanov-Matvey",
+          "public_lastname": "",
+          "public_name": ""
+        },
+        {
+          "id": 25410,
+          "lastname": "Шабанхаджай",
+          "name": "Дардан",
+          "nickname": "",
+          "number": 99,
+          "keyword": "Shabanhadzhay-Dardan",
+          "public_lastname": null,
+          "public_name": null
+        }
+      ],
+      "main": [
+        {
+          "id": 23455,
+          "amplua": 1,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": 0,
+          "endMinute": null
+        },
+        {
+          "id": 25209,
+          "amplua": 1,
+          "captain": true,
+          "tacticPosition": null,
+          "startMinute": 0,
+          "endMinute": null
+        },
+        {
+          "id": 25252,
+          "amplua": 2,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": 0,
+          "endMinute": null
+        },
+        {
+          "id": 24081,
+          "amplua": 2,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": 0,
+          "endMinute": null
+        },
+        {
+          "id": 25571,
+          "amplua": 2,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": 0,
+          "endMinute": null
+        },
+        {
+          "id": 26174,
+          "amplua": 3,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": 0,
+          "endMinute": null
+        },
+        {
+          "id": 25991,
+          "amplua": 1,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": 0,
+          "endMinute": null
+        },
+        {
+          "id": 25532,
+          "amplua": 2,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": 0,
+          "endMinute": null
+        },
+        {
+          "id": 21525,
+          "amplua": 0,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": 0,
+          "endMinute": null
+        },
+        {
+          "id": 23331,
+          "amplua": 1,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": 0,
+          "endMinute": null
+        },
+        {
+          "id": 24749,
+          "amplua": 1,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": 0,
+          "endMinute": null
+        }
+      ],
+      "reserve": [
+        {
+          "id": 25902,
+          "amplua": 1,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": null,
+          "endMinute": null
+        },
+        {
+          "id": 26118,
+          "amplua": 1,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": null,
+          "endMinute": null
+        },
+        {
+          "id": 25757,
+          "amplua": 2,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": null,
+          "endMinute": null
+        },
+        {
+          "id": 9835,
+          "amplua": 0,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": null,
+          "endMinute": null
+        },
+        {
+          "id": 21352,
+          "amplua": 1,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": null,
+          "endMinute": null
+        },
+        {
+          "id": 25994,
+          "amplua": 3,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": null,
+          "endMinute": null
+        },
+        {
+          "id": 23206,
+          "amplua": 3,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": null,
+          "endMinute": null
+        },
+        {
+          "id": 16964,
+          "amplua": 1,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": null,
+          "endMinute": null
+        },
+        {
+          "id": 25570,
+          "amplua": 2,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": null,
+          "endMinute": null
+        },
+        {
+          "id": 23330,
+          "amplua": 0,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": null,
+          "endMinute": null
+        },
+        {
+          "id": 25979,
+          "amplua": 2,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": null,
+          "endMinute": null
+        },
+        {
+          "id": 25410,
+          "amplua": 3,
+          "captain": false,
+          "tacticPosition": null,
+          "startMinute": null,
+          "endMinute": null
+        }
+      ],
+      "coaches": [
+        {
+          "id": 6477,
+          "lastname": "Кузьмин",
+          "name": "Олег",
+          "position": "Главный тренер",
+          "keyword": ""
+        }
+      ]
     }
   }
 }
