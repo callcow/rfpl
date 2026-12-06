@@ -140,6 +140,28 @@
       "deleted": null
     },
     {
+      "id": 191,
+      "type": "Photo",
+      "action": null,
+      "time": 8,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": null,
+      "gameStateNumber": null,
+      "periodNumber": null,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": {
+        "id": 191,
+        "title": "",
+        "description": "",
+        "author": "Андрей Шрамко / «Краснодар»"
+      },
+      "deleted": null
+    },
+    {
       "id": 68612,
       "type": "EventAdded",
       "action": "Foul",
@@ -388,6 +410,28 @@
       "isPenaltyRealized": null,
       "varCode": null,
       "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 192,
+      "type": "Photo",
+      "action": null,
+      "time": 17,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": null,
+      "gameStateNumber": null,
+      "periodNumber": null,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": {
+        "id": 192,
+        "title": "",
+        "description": "",
+        "author": "Андрей Шрамко / «Краснодар»"
+      },
       "deleted": null
     },
     {
@@ -681,6 +725,32 @@
       "type": "EventAdded",
       "action": "Foul",
       "time": 37,
+      "extra": null,
+      "player1": {
+        "id": 24645,
+        "name": "Джон Андрес",
+        "lastname": "Кордоба Копете",
+        "nickname": "",
+        "keyword": "Kordoba-Kopete-Dzhon-Andres",
+        "amplua": 3,
+        "public_lastname": "Кордоба",
+        "public_name": "Джон"
+      },
+      "player2": null,
+      "club": 584,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68635,
+      "type": "EventAdded",
+      "action": "ShotOnTarget",
+      "time": 38,
       "extra": null,
       "player1": {
         "id": 24645,
