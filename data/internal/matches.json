@@ -1515,11 +1515,11 @@
       {
         "id": 16365,
         "date": "2026-12-06UTC19:30:00",
-        "status": 0,
+        "status": 1,
         "clubH": 584,
         "clubA": 4,
-        "goalH": null,
-        "goalA": null,
+        "goalH": 0,
+        "goalA": 0,
         "city": "Краснодар",
         "stadium": "«Ozon Арена»"
       },

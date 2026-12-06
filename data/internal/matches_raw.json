@@ -3206,12 +3206,12 @@
         "id": 16365,
         "clubH": 584,
         "clubA": 4,
-        "goalH": null,
-        "goalA": null,
+        "goalH": 0,
+        "goalA": 0,
         "date": "2026-12-06UTC19:30:00",
         "matchDateStatus": true,
-        "status": 0,
-        "dateStartStatus": "-0001-11-30UTC00:00:00",
+        "status": 1,
+        "dateStartStatus": "2026-12-06UTC19:38:53",
         "city": "Краснодар",
         "stadium": "«Ozon Арена»",
         "broadcastLink": "https://video.matchtv.ru/iframe/feed/start/na_65006e5a7aa8fa71e23999bf484664e3_hd/17_1044479/ed43a651027d6c4e312aa3d77365dafb/4951971426?type_id=6&sr=13&width=100%25&height=100%25&disable_share=1",
@@ -3229,8 +3229,8 @@
         "tvChannel2": 2,
         "countVideos": null,
         "winlineMatchTour": false,
-        "fairplayClub1": null,
-        "fairplayClub2": null
+        "fairplayClub1": 0,
+        "fairplayClub2": 0
       },
       {
         "id": 16366,

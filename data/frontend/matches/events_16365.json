@@ -1,4 +1,65 @@
 {
   "protocol": [],
-  "broadcast": []
+  "broadcast": [
+    {
+      "id": 68606,
+      "type": "GamePeriodOpen",
+      "action": null,
+      "time": 0,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": null,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68607,
+      "type": "EventAdded",
+      "action": "ShotOnTarget",
+      "time": 1,
+      "extra": null,
+      "player1": {
+        "id": 25252,
+        "name": "Угочукву Христас",
+        "lastname": "Иву",
+        "nickname": "",
+        "keyword": "Ivu-Ugochukvu-Hristas",
+        "amplua": 2,
+        "public_lastname": null,
+        "public_name": null
+      },
+      "player2": null,
+      "club": 4,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    },
+    {
+      "id": 68608,
+      "type": "EventAdded",
+      "action": "Corner",
+      "time": 1,
+      "extra": null,
+      "player1": null,
+      "player2": null,
+      "club": 4,
+      "gameStateNumber": null,
+      "periodNumber": 1,
+      "timeSlot": "FirstHalf",
+      "isPenaltyRealized": null,
+      "varCode": null,
+      "photo": null,
+      "deleted": null
+    }
+  ]
 }
