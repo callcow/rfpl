@@ -3173,7 +3173,7 @@
         "comments": "",
         "tvChannel1": 1,
         "tvChannel2": 0,
-        "countVideos": null,
+        "countVideos": 1,
         "winlineMatchTour": true,
         "fairplayClub1": 7,
         "fairplayClub2": 5
@@ -3221,10 +3221,10 @@
         "comments": "",
         "tvChannel1": 1,
         "tvChannel2": 2,
-        "countVideos": null,
+        "countVideos": 1,
         "winlineMatchTour": false,
         "fairplayClub1": 1,
-        "fairplayClub2": 2
+        "fairplayClub2": 3
       },
       {
         "id": 16366,
@@ -3341,7 +3341,7 @@
         "comments": "",
         "tvChannel1": 2,
         "tvChannel2": 0,
-        "countVideos": null,
+        "countVideos": 1,
         "winlineMatchTour": false,
         "fairplayClub1": 4,
         "fairplayClub2": 5
