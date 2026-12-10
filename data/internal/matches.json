@@ -1585,91 +1585,91 @@
     "matches": [
       {
         "id": 16373,
-        "date": "2027-02-28UTC00:00:00",
+        "date": "2027-02-28UTC19:45:00",
         "status": 0,
         "clubH": 7,
         "clubA": 4,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Москва",
+        "stadium": "«ВТБ Арена»"
       },
       {
         "id": 16374,
-        "date": "2027-02-28UTC00:00:00",
+        "date": "2027-02-27UTC13:00:00",
         "status": 0,
         "clubH": 10,
         "clubA": 5,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Самара",
+        "stadium": "«Солидарность Самара Арена»"
       },
       {
         "id": 16375,
-        "date": "2027-02-28UTC00:00:00",
+        "date": "2027-02-27UTC20:00:00",
         "status": 0,
         "clubH": 125,
         "clubA": 504,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Каспийск",
+        "stadium": "«Анжи-Арена»"
       },
       {
         "id": 16376,
-        "date": "2027-02-28UTC00:00:00",
+        "date": "2027-02-28UTC15:00:00",
         "status": 0,
         "clubH": 444,
         "clubA": 808,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Калининград",
+        "stadium": "«Ростех Арена»"
       },
       {
         "id": 16377,
-        "date": "2027-02-28UTC00:00:00",
+        "date": "2027-02-27UTC17:45:00",
         "status": 0,
         "clubH": 584,
         "clubA": 1,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Краснодар",
+        "stadium": "«Ozon Арена»"
       },
       {
         "id": 16378,
-        "date": "2027-02-28UTC00:00:00",
+        "date": "2027-03-01UTC19:45:00",
         "status": 0,
         "clubH": 702,
         "clubA": 807,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Грозный",
+        "stadium": "«Ахмат Арена»"
       },
       {
         "id": 16379,
-        "date": "2027-02-28UTC00:00:00",
+        "date": "2027-02-27UTC15:15:00",
         "status": 0,
         "clubH": 11,
         "clubA": 2,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Ростов-на-Дону",
+        "stadium": "«Ростов Арена»"
       },
       {
         "id": 16380,
-        "date": "2027-02-28UTC00:00:00",
+        "date": "2027-02-28UTC17:15:00",
         "status": 0,
         "clubH": 3,
         "clubA": 264,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Санкт-Петербург",
+        "stadium": "«Газпром Арена»"
       }
     ]
   },
@@ -1678,91 +1678,91 @@
     "matches": [
       {
         "id": 16385,
-        "date": "2027-03-07UTC00:00:00",
+        "date": "2027-03-06UTC19:30:00",
         "status": 0,
         "clubH": 125,
         "clubA": 264,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Каспийск",
+        "stadium": "«Анжи-Арена»"
       },
       {
         "id": 16386,
-        "date": "2027-03-07UTC00:00:00",
+        "date": "2027-03-08UTC19:00:00",
         "status": 0,
         "clubH": 11,
         "clubA": 444,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Ростов-на-Дону",
+        "stadium": "«Ростов Арена»"
       },
       {
         "id": 16387,
-        "date": "2027-03-07UTC00:00:00",
+        "date": "2027-03-07UTC17:45:00",
         "status": 0,
         "clubH": 5,
         "clubA": 2,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Москва",
+        "stadium": "«РЖД Арена»"
       },
       {
         "id": 16388,
-        "date": "2027-03-07UTC00:00:00",
+        "date": "2027-03-07UTC15:15:00",
         "status": 0,
         "clubH": 584,
         "clubA": 10,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Краснодар",
+        "stadium": "«Ozon Арена»"
       },
       {
         "id": 16389,
-        "date": "2027-03-07UTC00:00:00",
+        "date": "2027-03-07UTC20:00:00",
         "status": 0,
         "clubH": 702,
         "clubA": 4,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Грозный",
+        "stadium": "«Ахмат Арена»"
       },
       {
         "id": 16390,
-        "date": "2027-03-07UTC00:00:00",
+        "date": "2027-03-08UTC14:00:00",
         "status": 0,
         "clubH": 808,
         "clubA": 7,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Химки",
+        "stadium": "«Арена Химки»"
       },
       {
         "id": 16391,
-        "date": "2027-03-07UTC00:00:00",
+        "date": "2027-03-07UTC13:00:00",
         "status": 0,
         "clubH": 807,
         "clubA": 1,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Самара",
+        "stadium": "«Солидарность Самара Арена»"
       },
       {
         "id": 16392,
-        "date": "2027-03-07UTC00:00:00",
+        "date": "2027-03-08UTC16:30:00",
         "status": 0,
         "clubH": 3,
         "clubA": 504,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Санкт-Петербург",
+        "stadium": "«Газпром Арена»"
       }
     ]
   },
@@ -1771,91 +1771,91 @@
     "matches": [
       {
         "id": 16393,
-        "date": "2027-03-14UTC00:00:00",
+        "date": "2027-03-14UTC17:00:00",
         "status": 0,
         "clubH": 7,
         "clubA": 5,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Москва",
+        "stadium": "«ВТБ Арена»"
       },
       {
         "id": 16394,
-        "date": "2027-03-14UTC00:00:00",
+        "date": "2027-03-14UTC19:30:00",
         "status": 0,
         "clubH": 1,
         "clubA": 702,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Москва",
+        "stadium": "«Лукойл Арена»"
       },
       {
         "id": 16395,
-        "date": "2027-03-14UTC00:00:00",
+        "date": "2027-03-13UTC19:45:00",
         "status": 0,
         "clubH": 444,
         "clubA": 584,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Калининград",
+        "stadium": "«Ростех Арена»"
       },
       {
         "id": 16396,
-        "date": "2027-03-14UTC00:00:00",
+        "date": "2027-03-13UTC13:00:00",
         "status": 0,
         "clubH": 504,
         "clubA": 10,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Оренбург",
+        "stadium": "«Газовик»"
       },
       {
         "id": 16397,
-        "date": "2027-03-14UTC00:00:00",
+        "date": "2027-03-14UTC14:30:00",
         "status": 0,
         "clubH": 808,
         "clubA": 3,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Химки",
+        "stadium": "«Арена Химки»"
       },
       {
         "id": 16398,
-        "date": "2027-03-14UTC00:00:00",
+        "date": "2027-03-13UTC17:30:00",
         "status": 0,
         "clubH": 4,
         "clubA": 11,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Казань",
+        "stadium": "«Ак Барс Арена»"
       },
       {
         "id": 16399,
-        "date": "2027-03-14UTC00:00:00",
+        "date": "2027-03-12UTC19:00:00",
         "status": 0,
         "clubH": 807,
         "clubA": 125,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Самара",
+        "stadium": "«Солидарность Самара Арена»"
       },
       {
         "id": 16400,
-        "date": "2027-03-14UTC00:00:00",
+        "date": "2027-03-13UTC15:15:00",
         "status": 0,
         "clubH": 264,
         "clubA": 2,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Воронеж",
+        "stadium": "«Факел»"
       }
     ]
   },
@@ -1864,91 +1864,91 @@
     "matches": [
       {
         "id": 16401,
-        "date": "2027-03-21UTC00:00:00",
+        "date": "2027-03-20UTC13:00:00",
         "status": 0,
         "clubH": 10,
         "clubA": 702,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Самара",
+        "stadium": "«Солидарность Самара Арена»"
       },
       {
         "id": 16402,
-        "date": "2027-03-21UTC00:00:00",
+        "date": "2027-03-20UTC15:15:00",
         "status": 0,
         "clubH": 125,
         "clubA": 444,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Каспийск",
+        "stadium": "«Анжи-Арена»"
       },
       {
         "id": 16403,
-        "date": "2027-03-21UTC00:00:00",
+        "date": "2027-03-20UTC19:45:00",
         "status": 0,
         "clubH": 11,
         "clubA": 808,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Ростов-на-Дону",
+        "stadium": "«Ростов Арена»"
       },
       {
         "id": 16404,
-        "date": "2027-03-21UTC00:00:00",
+        "date": "2027-03-20UTC17:30:00",
         "status": 0,
         "clubH": 5,
         "clubA": 264,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Москва",
+        "stadium": "«РЖД Арена»"
       },
       {
         "id": 16405,
-        "date": "2027-03-21UTC00:00:00",
+        "date": "2027-03-21UTC19:30:00",
         "status": 0,
         "clubH": 584,
         "clubA": 7,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Краснодар",
+        "stadium": "«Ozon Арена»"
       },
       {
         "id": 16406,
-        "date": "2027-03-21UTC00:00:00",
+        "date": "2027-03-21UTC16:30:00",
         "status": 0,
         "clubH": 2,
         "clubA": 504,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Москва",
+        "stadium": "«ВЭБ Арена»"
       },
       {
         "id": 16407,
-        "date": "2027-03-21UTC00:00:00",
+        "date": "2027-03-21UTC14:00:00",
         "status": 0,
         "clubH": 4,
         "clubA": 1,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Казань",
+        "stadium": "«Ак Барс Арена»"
       },
       {
         "id": 16408,
-        "date": "2027-03-21UTC00:00:00",
+        "date": "2027-03-21UTC16:30:00",
         "status": 0,
         "clubH": 3,
         "clubA": 807,
         "goalH": null,
         "goalA": null,
-        "city": null,
-        "stadium": null
+        "city": "Санкт-Петербург",
+        "stadium": "«Газпром Арена»"
       }
     ]
   },

@@ -2043,7 +2043,7 @@
     "matchId": 16373,
     "tour": "Тур 18",
     "stageId": 2979,
-    "date": "2027-02-28UTC00:00:00",
+    "date": "2027-02-28UTC19:45:00",
     "status": 0,
     "homeId": 7,
     "awayId": 4,
@@ -2051,14 +2051,14 @@
     "away": "Рубин",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Москва",
+    "stadium": "«ВТБ Арена»"
   },
   {
     "matchId": 16374,
     "tour": "Тур 18",
     "stageId": 2979,
-    "date": "2027-02-28UTC00:00:00",
+    "date": "2027-02-27UTC13:00:00",
     "status": 0,
     "homeId": 10,
     "awayId": 5,
@@ -2066,14 +2066,14 @@
     "away": "Локомотив",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Самара",
+    "stadium": "«Солидарность Самара Арена»"
   },
   {
     "matchId": 16375,
     "tour": "Тур 18",
     "stageId": 2979,
-    "date": "2027-02-28UTC00:00:00",
+    "date": "2027-02-27UTC20:00:00",
     "status": 0,
     "homeId": 125,
     "awayId": 504,
@@ -2081,14 +2081,14 @@
     "away": "Оренбург",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Каспийск",
+    "stadium": "«Анжи-Арена»"
   },
   {
     "matchId": 16376,
     "tour": "Тур 18",
     "stageId": 2979,
-    "date": "2027-02-28UTC00:00:00",
+    "date": "2027-02-28UTC15:00:00",
     "status": 0,
     "homeId": 444,
     "awayId": 808,
@@ -2096,14 +2096,14 @@
     "away": "Родина",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Калининград",
+    "stadium": "«Ростех Арена»"
   },
   {
     "matchId": 16377,
     "tour": "Тур 18",
     "stageId": 2979,
-    "date": "2027-02-28UTC00:00:00",
+    "date": "2027-02-27UTC17:45:00",
     "status": 0,
     "homeId": 584,
     "awayId": 1,
@@ -2111,14 +2111,14 @@
     "away": "Спартак",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Краснодар",
+    "stadium": "«Ozon Арена»"
   },
   {
     "matchId": 16378,
     "tour": "Тур 18",
     "stageId": 2979,
-    "date": "2027-02-28UTC00:00:00",
+    "date": "2027-03-01UTC19:45:00",
     "status": 0,
     "homeId": 702,
     "awayId": 807,
@@ -2126,14 +2126,14 @@
     "away": "Акрон",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Грозный",
+    "stadium": "«Ахмат Арена»"
   },
   {
     "matchId": 16379,
     "tour": "Тур 18",
     "stageId": 2979,
-    "date": "2027-02-28UTC00:00:00",
+    "date": "2027-02-27UTC15:15:00",
     "status": 0,
     "homeId": 11,
     "awayId": 2,
@@ -2141,14 +2141,14 @@
     "away": "ЦСКА",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Ростов-на-Дону",
+    "stadium": "«Ростов Арена»"
   },
   {
     "matchId": 16380,
     "tour": "Тур 18",
     "stageId": 2979,
-    "date": "2027-02-28UTC00:00:00",
+    "date": "2027-02-28UTC17:15:00",
     "status": 0,
     "homeId": 3,
     "awayId": 264,
@@ -2156,14 +2156,14 @@
     "away": "Факел",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Санкт-Петербург",
+    "stadium": "«Газпром Арена»"
   },
   {
     "matchId": 16385,
     "tour": "Тур 19",
     "stageId": 2980,
-    "date": "2027-03-07UTC00:00:00",
+    "date": "2027-03-06UTC19:30:00",
     "status": 0,
     "homeId": 125,
     "awayId": 264,
@@ -2171,14 +2171,14 @@
     "away": "Факел",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Каспийск",
+    "stadium": "«Анжи-Арена»"
   },
   {
     "matchId": 16386,
     "tour": "Тур 19",
     "stageId": 2980,
-    "date": "2027-03-07UTC00:00:00",
+    "date": "2027-03-08UTC19:00:00",
     "status": 0,
     "homeId": 11,
     "awayId": 444,
@@ -2186,14 +2186,14 @@
     "away": "Балтика",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Ростов-на-Дону",
+    "stadium": "«Ростов Арена»"
   },
   {
     "matchId": 16387,
     "tour": "Тур 19",
     "stageId": 2980,
-    "date": "2027-03-07UTC00:00:00",
+    "date": "2027-03-07UTC17:45:00",
     "status": 0,
     "homeId": 5,
     "awayId": 2,
@@ -2201,14 +2201,14 @@
     "away": "ЦСКА",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Москва",
+    "stadium": "«РЖД Арена»"
   },
   {
     "matchId": 16388,
     "tour": "Тур 19",
     "stageId": 2980,
-    "date": "2027-03-07UTC00:00:00",
+    "date": "2027-03-07UTC15:15:00",
     "status": 0,
     "homeId": 584,
     "awayId": 10,
@@ -2216,14 +2216,14 @@
     "away": "Крылья Советов",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Краснодар",
+    "stadium": "«Ozon Арена»"
   },
   {
     "matchId": 16389,
     "tour": "Тур 19",
     "stageId": 2980,
-    "date": "2027-03-07UTC00:00:00",
+    "date": "2027-03-07UTC20:00:00",
     "status": 0,
     "homeId": 702,
     "awayId": 4,
@@ -2231,14 +2231,14 @@
     "away": "Рубин",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Грозный",
+    "stadium": "«Ахмат Арена»"
   },
   {
     "matchId": 16390,
     "tour": "Тур 19",
     "stageId": 2980,
-    "date": "2027-03-07UTC00:00:00",
+    "date": "2027-03-08UTC14:00:00",
     "status": 0,
     "homeId": 808,
     "awayId": 7,
@@ -2246,14 +2246,14 @@
     "away": "Динамо М",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Химки",
+    "stadium": "«Арена Химки»"
   },
   {
     "matchId": 16391,
     "tour": "Тур 19",
     "stageId": 2980,
-    "date": "2027-03-07UTC00:00:00",
+    "date": "2027-03-07UTC13:00:00",
     "status": 0,
     "homeId": 807,
     "awayId": 1,
@@ -2261,14 +2261,14 @@
     "away": "Спартак",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Самара",
+    "stadium": "«Солидарность Самара Арена»"
   },
   {
     "matchId": 16392,
     "tour": "Тур 19",
     "stageId": 2980,
-    "date": "2027-03-07UTC00:00:00",
+    "date": "2027-03-08UTC16:30:00",
     "status": 0,
     "homeId": 3,
     "awayId": 504,
@@ -2276,14 +2276,14 @@
     "away": "Оренбург",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Санкт-Петербург",
+    "stadium": "«Газпром Арена»"
   },
   {
     "matchId": 16393,
     "tour": "Тур 20",
     "stageId": 2981,
-    "date": "2027-03-14UTC00:00:00",
+    "date": "2027-03-14UTC17:00:00",
     "status": 0,
     "homeId": 7,
     "awayId": 5,
@@ -2291,14 +2291,14 @@
     "away": "Локомотив",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Москва",
+    "stadium": "«ВТБ Арена»"
   },
   {
     "matchId": 16394,
     "tour": "Тур 20",
     "stageId": 2981,
-    "date": "2027-03-14UTC00:00:00",
+    "date": "2027-03-14UTC19:30:00",
     "status": 0,
     "homeId": 1,
     "awayId": 702,
@@ -2306,14 +2306,14 @@
     "away": "Ахмат",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Москва",
+    "stadium": "«Лукойл Арена»"
   },
   {
     "matchId": 16395,
     "tour": "Тур 20",
     "stageId": 2981,
-    "date": "2027-03-14UTC00:00:00",
+    "date": "2027-03-13UTC19:45:00",
     "status": 0,
     "homeId": 444,
     "awayId": 584,
@@ -2321,14 +2321,14 @@
     "away": "Краснодар",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Калининград",
+    "stadium": "«Ростех Арена»"
   },
   {
     "matchId": 16396,
     "tour": "Тур 20",
     "stageId": 2981,
-    "date": "2027-03-14UTC00:00:00",
+    "date": "2027-03-13UTC13:00:00",
     "status": 0,
     "homeId": 504,
     "awayId": 10,
@@ -2336,14 +2336,14 @@
     "away": "Крылья Советов",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Оренбург",
+    "stadium": "«Газовик»"
   },
   {
     "matchId": 16397,
     "tour": "Тур 20",
     "stageId": 2981,
-    "date": "2027-03-14UTC00:00:00",
+    "date": "2027-03-14UTC14:30:00",
     "status": 0,
     "homeId": 808,
     "awayId": 3,
@@ -2351,14 +2351,14 @@
     "away": "Зенит",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Химки",
+    "stadium": "«Арена Химки»"
   },
   {
     "matchId": 16398,
     "tour": "Тур 20",
     "stageId": 2981,
-    "date": "2027-03-14UTC00:00:00",
+    "date": "2027-03-13UTC17:30:00",
     "status": 0,
     "homeId": 4,
     "awayId": 11,
@@ -2366,14 +2366,14 @@
     "away": "Ростов",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Казань",
+    "stadium": "«Ак Барс Арена»"
   },
   {
     "matchId": 16399,
     "tour": "Тур 20",
     "stageId": 2981,
-    "date": "2027-03-14UTC00:00:00",
+    "date": "2027-03-12UTC19:00:00",
     "status": 0,
     "homeId": 807,
     "awayId": 125,
@@ -2381,14 +2381,14 @@
     "away": "Динамо Мх",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Самара",
+    "stadium": "«Солидарность Самара Арена»"
   },
   {
     "matchId": 16400,
     "tour": "Тур 20",
     "stageId": 2981,
-    "date": "2027-03-14UTC00:00:00",
+    "date": "2027-03-13UTC15:15:00",
     "status": 0,
     "homeId": 264,
     "awayId": 2,
@@ -2396,14 +2396,14 @@
     "away": "ЦСКА",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Воронеж",
+    "stadium": "«Факел»"
   },
   {
     "matchId": 16401,
     "tour": "Тур 21",
     "stageId": 2982,
-    "date": "2027-03-21UTC00:00:00",
+    "date": "2027-03-20UTC13:00:00",
     "status": 0,
     "homeId": 10,
     "awayId": 702,
@@ -2411,14 +2411,14 @@
     "away": "Ахмат",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Самара",
+    "stadium": "«Солидарность Самара Арена»"
   },
   {
     "matchId": 16402,
     "tour": "Тур 21",
     "stageId": 2982,
-    "date": "2027-03-21UTC00:00:00",
+    "date": "2027-03-20UTC15:15:00",
     "status": 0,
     "homeId": 125,
     "awayId": 444,
@@ -2426,14 +2426,14 @@
     "away": "Балтика",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Каспийск",
+    "stadium": "«Анжи-Арена»"
   },
   {
     "matchId": 16403,
     "tour": "Тур 21",
     "stageId": 2982,
-    "date": "2027-03-21UTC00:00:00",
+    "date": "2027-03-20UTC19:45:00",
     "status": 0,
     "homeId": 11,
     "awayId": 808,
@@ -2441,14 +2441,14 @@
     "away": "Родина",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Ростов-на-Дону",
+    "stadium": "«Ростов Арена»"
   },
   {
     "matchId": 16404,
     "tour": "Тур 21",
     "stageId": 2982,
-    "date": "2027-03-21UTC00:00:00",
+    "date": "2027-03-20UTC17:30:00",
     "status": 0,
     "homeId": 5,
     "awayId": 264,
@@ -2456,14 +2456,14 @@
     "away": "Факел",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Москва",
+    "stadium": "«РЖД Арена»"
   },
   {
     "matchId": 16405,
     "tour": "Тур 21",
     "stageId": 2982,
-    "date": "2027-03-21UTC00:00:00",
+    "date": "2027-03-21UTC19:30:00",
     "status": 0,
     "homeId": 584,
     "awayId": 7,
@@ -2471,14 +2471,14 @@
     "away": "Динамо М",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Краснодар",
+    "stadium": "«Ozon Арена»"
   },
   {
     "matchId": 16406,
     "tour": "Тур 21",
     "stageId": 2982,
-    "date": "2027-03-21UTC00:00:00",
+    "date": "2027-03-21UTC16:30:00",
     "status": 0,
     "homeId": 2,
     "awayId": 504,
@@ -2486,14 +2486,14 @@
     "away": "Оренбург",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Москва",
+    "stadium": "«ВЭБ Арена»"
   },
   {
     "matchId": 16407,
     "tour": "Тур 21",
     "stageId": 2982,
-    "date": "2027-03-21UTC00:00:00",
+    "date": "2027-03-21UTC14:00:00",
     "status": 0,
     "homeId": 4,
     "awayId": 1,
@@ -2501,14 +2501,14 @@
     "away": "Спартак",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Казань",
+    "stadium": "«Ак Барс Арена»"
   },
   {
     "matchId": 16408,
     "tour": "Тур 21",
     "stageId": 2982,
-    "date": "2027-03-21UTC00:00:00",
+    "date": "2027-03-21UTC16:30:00",
     "status": 0,
     "homeId": 3,
     "awayId": 807,
@@ -2516,8 +2516,8 @@
     "away": "Акрон",
     "goalH": null,
     "goalA": null,
-    "city": null,
-    "stadium": null
+    "city": "Санкт-Петербург",
+    "stadium": "«Газпром Арена»"
   },
   {
     "matchId": 16409,
