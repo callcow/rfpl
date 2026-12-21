@@ -84,7 +84,16 @@
     "city": "Грозный",
     "logoRevert": null,
     "keyword": "akhmat",
-    "history": null
+    "history": [
+      {
+        "dateFrom": "2005-01-01",
+        "dateTo": "2017-06-30",
+        "name": "Терек",
+        "nameShort": "ТРК",
+        "logoRevert": null,
+        "color": "265F4F"
+      }
+    ]
   },
   {
     "id": 11,
@@ -94,7 +103,16 @@
     "city": "Ростов-на-Дону",
     "logoRevert": null,
     "keyword": "rostov",
-    "history": null
+    "history": [
+      {
+        "dateFrom": "2002-01-01",
+        "dateTo": "2002-12-31",
+        "name": "Ростсельмаш",
+        "nameShort": "РОС",
+        "logoRevert": null,
+        "color": "FEDD00"
+      }
+    ]
   },
   {
     "id": 10,
